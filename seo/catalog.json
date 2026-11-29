@@ -4198,6 +4198,19 @@
       "website": "https://www.acisport.it/"
     },
     {
+      "id": "ACLCornholeTV.us",
+      "name": "ACL Cornhole TV",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/lBIq2ZD.png",
+      "website": "https://streamstak.com/aclcornholetv/"
+    },
+    {
       "id": "ACNN.ng",
       "name": "ACNN",
       "country": "NG",
@@ -8154,6 +8167,19 @@
       "categories": [],
       "logo": "https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi",
       "website": "https://www.antv.gov.vn/"
+    },
+    {
+      "id": "ANoveTV.es",
+      "name": "A Nove TV",
+      "country": "ES",
+      "languages": [
+        "glg"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png",
+      "website": "http://anove.gal/"
     },
     {
       "id": "AnshunComprehensiveNewsChannel.cn",
@@ -14542,8 +14568,8 @@
       "website": null
     },
     {
-      "id": "Boomerang.th",
-      "name": "Boomerang",
+      "id": "Boom.th",
+      "name": "Boom",
       "country": "TH",
       "languages": [
         "tha"
@@ -14551,8 +14577,8 @@
       "categories": [
         "kids"
       ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
-      "website": null
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png",
+      "website": "http://www.boomerangthailand.tv/"
     },
     {
       "id": "BoonniyomTV.th",
@@ -15522,6 +15548,19 @@
       ],
       "logo": "https://i.imgur.com/OrCrtDA.png",
       "website": "https://www.bungotv.com/"
+    },
+    {
+      "id": "BurrianaTeVe.es",
+      "name": "BurrianaTeVe",
+      "country": "ES",
+      "languages": [
+        "cat"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/G3nIGHh.png",
+      "website": "https://www.burrianateve.com/"
     },
     {
       "id": "BursaTV.tr",
@@ -24398,6 +24437,17 @@
       "website": "https://conexionpositivaradio.com/"
     },
     {
+      "id": "ConexionTV.ve",
+      "name": "Conexion TV",
+      "country": "VE",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://intervenhosting.net/roku/conexiontv/conexiontv1.png",
+      "website": null
+    },
+    {
       "id": "CongoPlanetTelevision.cd",
       "name": "Congo Planet Television",
       "country": "CD",
@@ -29227,6 +29277,19 @@
       "website": "https://www.mvtv.co.th/channel/ramachannel"
     },
     {
+      "id": "DreamChannel.cm",
+      "name": "Dream Channel",
+      "country": "CM",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "culture"
+      ],
+      "logo": "https://i.ibb.co/2yCGTLP/download-65.jpg",
+      "website": "https://webtv.dreamtv.cm/"
+    },
+    {
       "id": "DreamTurk.tr",
       "name": "Dream Turk",
       "country": "TR",
@@ -31840,71 +31903,6 @@
       ],
       "logo": "https://i.imgur.com/8mdSWO4.jpg",
       "website": "http://www.espiritusantoyfuego.tv/"
-    },
-    {
-      "id": "ESPN2LatinAmerica.us",
-      "name": "ESPN 2 Latin America",
-      "country": "US",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
-      "website": "https://espn.com/"
-    },
-    {
-      "id": "ESPN3LatinAmerica.us",
-      "name": "ESPN 3 Latin America",
-      "country": "US",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-      "website": "http://espn.com/"
-    },
-    {
-      "id": "ESPN4LatinAmerica.us",
-      "name": "ESPN 4 Latin America",
-      "country": "US",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-      "website": "https://espn.com/"
-    },
-    {
-      "id": "ESPN5LatinAmerica.us",
-      "name": "ESPN 5 Latin America",
-      "country": "US",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png",
-      "website": "https://espn.com/"
-    },
-    {
-      "id": "ESPN6LatinAmerica.us",
-      "name": "ESPN 6 Latin America",
-      "country": "US",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
-      "website": "https://espn.com/"
     },
     {
       "id": "ESPN7LatinAmerica.us",
@@ -51199,6 +51197,19 @@
       "website": "http://maasranga.tv/"
     },
     {
+      "id": "MaawjTV.af",
+      "name": "Maawj TV",
+      "country": "AF",
+      "languages": [
+        "afg"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://maawj.tv/wp-content/uploads/2025/03/favicon.png",
+      "website": "https://maawj.tv/"
+    },
+    {
       "id": "MacGyver.us",
       "name": "MacGyver",
       "country": "US",
@@ -53496,6 +53507,19 @@
       ],
       "logo": "https://i.imgur.com/BAaR5T5.png",
       "website": "http://www.opencaster.com/mediatvperu"
+    },
+    {
+      "id": "MediaVisionLiveTV.in",
+      "name": "Media Vision Live TV",
+      "country": "IN",
+      "languages": [
+        "und"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
+      "website": null
     },
     {
       "id": "MediBizTV.in",
@@ -86028,6 +86052,20 @@
       "website": "https://www.sportplustv.kz/"
     },
     {
+      "id": "SportsFirstTV.us",
+      "name": "Sports First TV",
+      "country": "US",
+      "languages": [
+        "eng",
+        "spa"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/Vxnwrjm.png",
+      "website": "https://www.sportsfirsttv.com/"
+    },
+    {
       "id": "SportsGrid.us",
       "name": "SportsGrid",
       "country": "US",
@@ -86115,6 +86153,19 @@
         "series"
       ],
       "logo": "https://i.imgur.com/9y8VcBr.png",
+      "website": "https://squirreltv.es/"
+    },
+    {
+      "id": "Squirrel2.es",
+      "name": "Squirrel 2",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://i.imgur.com/BDv4ubA.png",
       "website": "https://squirreltv.es/"
     },
     {
@@ -89692,6 +89743,18 @@
       ],
       "logo": "https://i.imgur.com/8o3ClCV.png",
       "website": "https://pluto.tv/en/live-tv/teen-mom"
+    },
+    {
+      "id": "TEF.es",
+      "name": "TEF",
+      "country": "ES",
+      "languages": [
+        "cat",
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/WVVIDoA.png",
+      "website": "https://teftv.com/la-tef-en-directe/"
     },
     {
       "id": "TegarTVLampung.id",
@@ -97538,6 +97601,19 @@
       "website": null
     },
     {
+      "id": "TVCaravelas.br",
+      "name": "TV Caravelas",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/naVyW1Z.png",
+      "website": "https://www.tvcaravelas.com/"
+    },
+    {
       "id": "TVCARiB.sx",
       "name": "TVCARiB",
       "country": "SX",
@@ -104533,6 +104609,19 @@
       "website": null
     },
     {
+      "id": "VinxTV.es",
+      "name": "Vinx TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/6EGV2eo.png",
+      "website": "https://www.vinxtv.es/"
+    },
+    {
       "id": "VipaTV.th",
       "name": "Vipa TV",
       "country": "TH",
@@ -105913,6 +106002,19 @@
       ],
       "logo": "https://i.imgur.com/eQLRVFp.png",
       "website": "https://www.wayra.com/"
+    },
+    {
+      "id": "WayTV.pt",
+      "name": "Way TV",
+      "country": "PT",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.ibb.co/gdpvKpS/cropped-Asset-1.png",
+      "website": "https://www.waytv.pt/"
     },
     {
       "id": "WazobiaMaxTVNigeria.ng",
