@@ -4517,6 +4517,19 @@
       "website": "https://www.adultswim.com/"
     },
     {
+      "id": "AdultSwimAquaTeenHungerForce.us",
+      "name": "Adult Swim Aqua Teen Hunger Force",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://i.imgur.com/cvnniFH.png",
+      "website": "https://www.adultswim.com/videos/aqua-teen-hunger-force"
+    },
+    {
       "id": "AdventureEarth.de",
       "name": "Adventure Earth",
       "country": "DE",
@@ -4528,6 +4541,20 @@
       ],
       "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png",
       "website": "https://www.autentic.com/117/Channels.htm#adventure_earth"
+    },
+    {
+      "id": "AELatinAmerica.us",
+      "name": "A&E Latin America",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
+      "website": "https://www.historyplay.tv/"
     },
     {
       "id": "AeolosTV.gr",
@@ -5889,6 +5916,19 @@
       ],
       "logo": "https://i.imgur.com/vhMPYIW.png",
       "website": "https://www.alphacyprus.com.cy/live"
+    },
+    {
+      "id": "AlfathSonnahTV.eg",
+      "name": "Alfath Sonnah TV",
+      "country": "EG",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/7VYJStp.png",
+      "website": "https://alfath.tv/"
     },
     {
       "id": "AlfoldTV.hu",
@@ -7348,6 +7388,20 @@
       "website": "https://uk.amc.com/"
     },
     {
+      "id": "AMCLatinAmerica.us",
+      "name": "AMC Latin America",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "website": "http://www.amctv.la/"
+    },
+    {
       "id": "AMCSeriesLatinAmerica.us",
       "name": "AMC Series Latin America",
       "country": "US",
@@ -8015,6 +8069,19 @@
       "website": "https://lionsgatechannels.com/channel/anger-management"
     },
     {
+      "id": "AnGiangTV1.vn",
+      "name": "An Giang TV 1",
+      "country": "VN",
+      "languages": [
+        "vie"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/mgp6RAU.png",
+      "website": "https://angiangtv.vn/"
+    },
+    {
       "id": "AnhuiTV.cn",
       "name": "Anhui TV",
       "country": "CN",
@@ -8655,6 +8722,19 @@
       ],
       "logo": "https://i.imgur.com/SLqrEOz.png",
       "website": "https://anzoategui.tv/"
+    },
+    {
+      "id": "APara.tr",
+      "name": "A Para",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/GjHnq0c.png",
+      "website": "http://www.apara.com.tr/"
     },
     {
       "id": "apartTV.lu",
@@ -15104,7 +15184,7 @@
         "news"
       ],
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png",
-      "website": null
+      "website": "https://bstvnews.com/live-tv/"
     },
     {
       "id": "BSTV.pk",
@@ -17683,6 +17763,19 @@
       ],
       "logo": "https://i.imgur.com/iKLGBbA.png",
       "website": "http://14tv.live/"
+    },
+    {
+      "id": "CanalCdelZulia.ve",
+      "name": "Canal C del Zulia",
+      "country": "VE",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/ew44KOZ.png",
+      "website": "https://canalc.vercel.app"
     },
     {
       "id": "CanalCHD.co",
@@ -27340,6 +27433,19 @@
       "website": "https://deparinti.ro/"
     },
     {
+      "id": "DePeliculaLatinAmerica.mx",
+      "name": "De Pelicula Latin America",
+      "country": "MX",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://i.imgur.com/aksM8pa.png",
+      "website": "http://televisa-networks.ioncom.mx/portfolio/de-pelicula/"
+    },
+    {
       "id": "DerryTV17.us",
       "name": "DerryTV 17",
       "country": "US",
@@ -28229,6 +28335,21 @@
       "website": null
     },
     {
+      "id": "DisneyJrLatinAmerica.ar",
+      "name": "Disney Jr. Latin America",
+      "country": "AR",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "website": "https://www.disneylatino.com/"
+    },
+    {
       "id": "DisneyJunior.ro",
       "name": "Disney Junior",
       "country": "RO",
@@ -28266,6 +28387,20 @@
       ],
       "logo": "https://i.imgur.com/GGZ8BQ8.png",
       "website": "https://entertainment.dc.gov/page/district-columbia-network-dcn"
+    },
+    {
+      "id": "DistritoComedia.mx",
+      "name": "Distrito Comedia",
+      "country": "MX",
+      "languages": [
+        "eng",
+        "spa"
+      ],
+      "categories": [
+        "comedy"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png",
+      "website": "http://televisa-networks.com/programacion/distrito-comedia/"
     },
     {
       "id": "DistritoTV.es",
@@ -34013,6 +34148,20 @@
       "website": "https://filamtv.us"
     },
     {
+      "id": "FilmArts.ar",
+      "name": "Film & Arts",
+      "country": "AR",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://i.imgur.com/ukdmEKD.png",
+      "website": "https://www.filmandarts.tv/"
+    },
+    {
       "id": "Filmax.pk",
       "name": "Filmax",
       "country": "PK",
@@ -39296,7 +39445,8 @@
       "name": "HGTV",
       "country": "RO",
       "languages": [
-        "eng"
+        "eng",
+        "ron"
       ],
       "categories": [
         "lifestyle"
@@ -39592,6 +39742,20 @@
       "website": "https://tv2go.t-2.net/tv/epg/1000048"
     },
     {
+      "id": "History2LatinAmerica.us",
+      "name": "History 2 Latin America",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
+      "website": "http://www.historyplay.tv/history-2"
+    },
+    {
       "id": "HistoryAsia.us",
       "name": "History Asia",
       "country": "US",
@@ -39616,6 +39780,19 @@
       ],
       "logo": "https://i.imgur.com/ulHoqlP.png",
       "website": "https://www.historyhit.com/"
+    },
+    {
+      "id": "HistoryLatinAmerica.us",
+      "name": "History Latin America",
+      "country": "US",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "website": "https://www.historyplay.tv/"
     },
     {
       "id": "HistoryTV18.in",
@@ -52160,6 +52337,19 @@
       "website": "http://www.manoranjantv.com/ManoranjanTv.aspx"
     },
     {
+      "id": "MansudaeTelevision.kp",
+      "name": "Mansudae Television",
+      "country": "KP",
+      "languages": [
+        "kor"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/7xowUs2.png",
+      "website": null
+    },
+    {
       "id": "MantavyaNews.in",
       "name": "Mantavya News",
       "country": "IN",
@@ -53824,6 +54014,19 @@
       "website": "https://www.meialai.com/"
     },
     {
+      "id": "MeieTVMali.ml",
+      "name": "Meie TV Mali",
+      "country": "ML",
+      "languages": [
+        "fre"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://www.eglisemeiemali.org/wp-content/uploads/2024/01/logo-MEIE2023.png",
+      "website": "https://meietv.eglisemeiemali.org/"
+    },
+    {
       "id": "MekameleenTV.tr",
       "name": "Mekameleen TV",
       "country": "TR",
@@ -54604,6 +54807,21 @@
       ],
       "logo": "https://i.imgur.com/NmQglPa.png",
       "website": "https://mimitv.uz/"
+    },
+    {
+      "id": "MindanowNetwork.ph",
+      "name": "Mindanow Network",
+      "country": "PH",
+      "languages": [
+        "ceb",
+        "eng",
+        "tgl"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/xBlYirh.jpeg",
+      "website": "https://mindanownetwork.com/"
     },
     {
       "id": "MINFAVTV.pa",
@@ -65853,6 +66071,19 @@
       "website": "https://pascocountyfl.net/754/Watch-Live-Pasco-TV"
     },
     {
+      "id": "PasionesLatinAmerica.us",
+      "name": "Pasiones Latin America",
+      "country": "US",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/VGnbWjO.png",
+      "website": "http://latam.tvpasiones.com/"
+    },
+    {
       "id": "PatagoniaRadioTV.cl",
       "name": "Patagonia Radio TV",
       "country": "CL",
@@ -75482,6 +75713,19 @@
       "website": null
     },
     {
+      "id": "RaheNejatTV.us",
+      "name": "Rahe Nejat TV",
+      "country": "US",
+      "languages": [
+        "fas"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": null,
+      "website": "https://rahenejat.live/"
+    },
+    {
       "id": "Rai1.it",
       "name": "Rai 1",
       "country": "IT",
@@ -80172,6 +80416,19 @@
       "website": "http://tv-stream.ru/tv/rybalka-i-okhota"
     },
     {
+      "id": "RyongnamsanTelevision.kp",
+      "name": "Ryongnamsan Television",
+      "country": "KP",
+      "languages": [
+        "kor"
+      ],
+      "categories": [
+        "education"
+      ],
+      "logo": "https://i.imgur.com/1BHJjY4.png",
+      "website": null
+    },
+    {
       "id": "Ryzhiy.ru",
       "name": "Ryzhiy",
       "country": "RU",
@@ -84698,6 +84955,17 @@
       "website": "https://br.sonychannel.com/"
     },
     {
+      "id": "SonyChannelAndes.us",
+      "name": "Sony Channel Andes",
+      "country": "US",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+      "website": "https://la.sonychannel.com/"
+    },
+    {
       "id": "SonyKALHindi.us",
       "name": "Sony KAL Hindi",
       "country": "US",
@@ -85750,6 +86018,19 @@
       ],
       "logo": "https://i.imgur.com/ulGKX30.png",
       "website": "https://www.sportsgrid.com/live/"
+    },
+    {
+      "id": "SportsTelevision.kp",
+      "name": "Sports Television",
+      "country": "KP",
+      "languages": [
+        "kor"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/HvFpGeH.png",
+      "website": null
     },
     {
       "id": "SportTotalFM.ro",
@@ -90089,6 +90370,20 @@
       "website": "https://telegohelle.agglo-lenslievin.fr/"
     },
     {
+      "id": "TeleHit.mx",
+      "name": "TeleHit",
+      "country": "MX",
+      "languages": [
+        "eng",
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/NVxHxJn.png",
+      "website": "https://www.telehit.com/"
+    },
+    {
       "id": "Teleimpacto.do",
       "name": "Teleimpacto",
       "country": "DO",
@@ -94307,7 +94602,7 @@
         "general"
       ],
       "logo": "https://i.imgur.com/2bwPHgZ.png",
-      "website": null
+      "website": "https://toorotv.com/"
     },
     {
       "id": "TOPBarca.pl",
@@ -102372,6 +102667,19 @@
       "website": "http://unisultv.blogspot.com/"
     },
     {
+      "id": "Unitel.bo",
+      "name": "Unitel",
+      "country": "BO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
+      "website": "https://unitel.bo/"
+    },
+    {
       "id": "Unitel.pe",
       "name": "Unitel",
       "country": "PE",
@@ -103601,6 +103909,19 @@
       "website": "http://vepacotv.com.ve/"
     },
     {
+      "id": "VePlus.ve",
+      "name": "Ve Plus",
+      "country": "VE",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/uc3zqcP.png",
+      "website": "http://veplusgo.com/"
+    },
+    {
       "id": "Vera24.ru",
       "name": "Vera 24",
       "country": "RU",
@@ -103936,6 +104257,7 @@
       "name": "Viasat Explore",
       "country": "RO",
       "languages": [
+        "eng",
         "ron"
       ],
       "categories": [
@@ -103960,6 +104282,7 @@
       "name": "Viasat History",
       "country": "RO",
       "languages": [
+        "eng",
         "ron"
       ],
       "categories": [
@@ -103987,6 +104310,7 @@
       "name": "Viasat Nature",
       "country": "RO",
       "languages": [
+        "eng",
         "ron"
       ],
       "categories": [
