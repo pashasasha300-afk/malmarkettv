@@ -4530,6 +4530,188 @@
       "website": "https://www.adultswim.com/videos/aqua-teen-hunger-force"
     },
     {
+      "id": "AdultSwimBlackJesus.us",
+      "name": "Adult Swim Black Jesus",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://i.imgur.com/QWzEK8i.png",
+      "website": "https://www.adultswim.com/videos/black-jesus"
+    },
+    {
+      "id": "AdultSwimChannel5.us",
+      "name": "Adult Swim Channel 5",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/G9TyeCN.png",
+      "website": "https://www.adultswim.com/streams/channel-5"
+    },
+    {
+      "id": "AdultSwimDreamCorpLLC.us",
+      "name": "Adult Swim Dream Corp LLC",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "comedy"
+      ],
+      "logo": "https://i.imgur.com/TSuWOBP.png",
+      "website": "https://www.adultswim.com/videos/dream-corp-llc"
+    },
+    {
+      "id": "AdultSwimInfomercials.us",
+      "name": "Adult Swim Infomercials",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/gu8luP0.png",
+      "website": "https://www.adultswim.com/videos/infomercials/"
+    },
+    {
+      "id": "AdultSwimLastStreamOnTheLeft.us",
+      "name": "Adult Swim Last Stream On The Left",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/bnZCZD2.png",
+      "website": "https://www.adultswim.com/videos/last-stream-on-the-left"
+    },
+    {
+      "id": "AdultSwimMetalocalypse.us",
+      "name": "Adult Swim Metalocalypse",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/CaKq6Mt.png",
+      "website": "https://www.adultswim.com/videos/metalocalypse"
+    },
+    {
+      "id": "AdultSwimOffTheAir.us",
+      "name": "Adult Swim Off The Air",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "relax"
+      ],
+      "logo": "https://i.imgur.com/X2qhBpO.png",
+      "website": "https://www.adultswim.com/videos/off-the-air"
+    },
+    {
+      "id": "AdultSwimPrimal.us",
+      "name": "Adult Swim Primal",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://i.imgur.com/fRysIrL.png",
+      "website": "https://www.adultswim.com/videos/primal"
+    },
+    {
+      "id": "AdultSwimRickandMorty.us",
+      "name": "Adult Swim Rick and Morty",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://i.imgur.com/uPV5CT1.png",
+      "website": "https://www.adultswim.com/videos/rick-and-morty"
+    },
+    {
+      "id": "AdultSwimRobotChicken.us",
+      "name": "Adult Swim Robot Chicken",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://i.imgur.com/E6EJ14j.png",
+      "website": "https://www.adultswim.com/videos/robot-chicken"
+    },
+    {
+      "id": "AdultSwimSamuraiJack.us",
+      "name": "Adult Swim Samurai Jack",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://i.imgur.com/UOZ4VTH.png",
+      "website": "https://www.adultswim.com/videos/samurai-jack"
+    },
+    {
+      "id": "AdultSwimTheEricAndreShow.us",
+      "name": "Adult Swim The Eric Andre Show",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://i.imgur.com/47za7Yq.png",
+      "website": "https://www.adultswim.com/videos/the-eric-andre-show"
+    },
+    {
+      "id": "AdultSwimTheVentureBros.us",
+      "name": "Adult Swim The Venture Bros",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://i.imgur.com/ZwNmt8Y.png",
+      "website": "https://www.adultswim.com/videos/the-venture-bros"
+    },
+    {
+      "id": "AdultSwimYourPrettyFaceIsGoingToHell.us",
+      "name": "Adult Swim Your Pretty Face Is Going To Hell",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://i.imgur.com/uLoRE4F.png",
+      "website": "https://www.adultswim.com/videos/your-pretty-face-is-going-to-hell"
+    },
+    {
       "id": "AdventureEarth.de",
       "name": "Adventure Earth",
       "country": "DE",
@@ -6618,6 +6800,19 @@
       ],
       "logo": "https://i.imgur.com/GtQOKeW.png",
       "website": "https://www.almayadeen.net/"
+    },
+    {
+      "id": "Almeria24hTV.es",
+      "name": "Almeria 24h TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/GFjWtrV.png",
+      "website": "https://www.almeria24htv.com/es/"
     },
     {
       "id": "AlNajahNews.ps",
@@ -17817,6 +18012,19 @@
       "website": "https://mediaserver.com.co/canal-cine-dios/"
     },
     {
+      "id": "CanalCoinTV.es",
+      "name": "Canal Coin TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/3QPJIpa.png",
+      "website": "https://canalcoin.com/tv-directo/"
+    },
+    {
       "id": "CanalCosta.es",
       "name": "CanalCosta",
       "country": "ES",
@@ -18017,6 +18225,20 @@
       ],
       "logo": "https://i.imgur.com/OOB7nrS.png",
       "website": "https://www.gov.br/mec/pt-br/canal-educacao"
+    },
+    {
+      "id": "CanalExtremadura.es",
+      "name": "Canal Extremadura",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general",
+        "public"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png",
+      "website": "http://www.canalextremadura.es/"
     },
     {
       "id": "CanalFDR.br",
@@ -20877,7 +21099,7 @@
         "ell"
       ],
       "categories": [],
-      "logo": "https://www.channel8.gr/img/channel8.png",
+      "logo": "https://channel8.gr/assets/img/branding/Channel-8-Corporate-Identity-Default.svg",
       "website": "https://www.channel8.gr/index.php"
     },
     {
@@ -24435,6 +24657,19 @@
       "website": null
     },
     {
+      "id": "ConectatelTV.bo",
+      "name": "Conectatel TV",
+      "country": "BO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/eLf026p.jpeg",
+      "website": null
+    },
+    {
       "id": "ConectaTV.mx",
       "name": "Conecta TV",
       "country": "MX",
@@ -25552,6 +25787,19 @@
       ],
       "logo": "https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional.png",
       "website": "https://ctvbolivia.com/"
+    },
+    {
+      "id": "CTV.in",
+      "name": "CTV",
+      "country": "IN",
+      "languages": [
+        "hin"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
+      "website": null
     },
     {
       "id": "CTV.us",
@@ -29589,6 +29837,19 @@
       ],
       "logo": "https://i.imgur.com/3N2C60N.png",
       "website": "https://www.drybarcomedy.com/"
+    },
+    {
+      "id": "DTPlay.bo",
+      "name": "DT Play",
+      "country": "BO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/2nVIjho.png",
+      "website": "https://deportetotal.com.bo/dtplay/"
     },
     {
       "id": "DTV.pe",
@@ -35399,6 +35660,19 @@
       "website": "https://freespeech.org/"
     },
     {
+      "id": "FreeStuff.us",
+      "name": "Free Stuff",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://31u.duckdns.org/logo",
+      "website": "https://378833.xyz"
+    },
+    {
       "id": "FrequenceNovelas.fr",
       "name": "Frequence Novelas",
       "country": "FR",
@@ -35816,7 +36090,7 @@
       "categories": [
         "general"
       ],
-      "logo": "https://i.imgur.com/fTG99xh.png",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/db/Galaxy4_2026.svg/revision/latest?cb=20260903131001",
       "website": "https://galaxy4.network4.hu/"
     },
     {
@@ -40939,6 +41213,19 @@
       "website": "https://huda.tv/"
     },
     {
+      "id": "HuelvaConectaTV.es",
+      "name": "Huelva Conecta TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://huelvaconecta.com/wp-content/uploads/2026/09/cropped-logoweb200x200.png",
+      "website": "https://huelvaconecta.com"
+    },
+    {
       "id": "HuilaTV.co",
       "name": "Huila TV",
       "country": "CO",
@@ -44762,6 +45049,17 @@
       ],
       "logo": "https://jtbsclassic.dpdns.org/logo.png",
       "website": "https://jtbsclassic.dpdns.org/"
+    },
+    {
+      "id": "JubbalandTV.so",
+      "name": "Jubbaland TV",
+      "country": "SO",
+      "languages": [
+        "som"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/SEgEYjV.png",
+      "website": "http://jubalandtv.net/"
     },
     {
       "id": "JudgeFaith.us",
@@ -53629,6 +53927,19 @@
       "website": "https://mdtelevision.com/"
     },
     {
+      "id": "ME24Tamil.in",
+      "name": "ME24 Tamil",
+      "country": "IN",
+      "languages": [
+        "tam"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://yt3.googleusercontent.com/S0VbxZv3csKk0_O9fcExcgWKssT1nUlHXT1uiyIuIlCYCu4_1EtJ4kJlgx4Gtwwa5Rbe0f2l=s900-c-k-c0x00ffffff-no-rj",
+      "website": null
+    },
+    {
       "id": "Medi1TVAfrique.ma",
       "name": "Medi1TV Afrique",
       "country": "MA",
@@ -53960,6 +54271,19 @@
       ],
       "logo": "https://i.imgur.com/zK1YcpJ.png",
       "website": "https://megatvjaen.pe/"
+    },
+    {
+      "id": "MegaTVYacuiba.bo",
+      "name": "MegaTV Yacuiba",
+      "country": "BO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/wAw2XJJ.png",
+      "website": null
     },
     {
       "id": "MegavisionCanal19.sv",
@@ -61887,6 +62211,19 @@
       "website": "https://www.novosadska.tv/"
     },
     {
+      "id": "NovosilkyTV.ua",
+      "name": "Novosilky TV",
+      "country": "UA",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
+      "website": null
+    },
+    {
       "id": "NOW.tr",
       "name": "NOW",
       "country": "TR",
@@ -64781,7 +65118,7 @@
       "categories": [
         "general"
       ],
-      "logo": "https://upload.wikimedia.org/wikipedia/el/thumb/e/e5/Open_TV_logo.png/960px-Open_TV_logo.png",
+      "logo": "https://opentv-static.siliconweb.com/images/Mac-512pt.png",
       "website": "https://www.tvopen.gr/"
     },
     {
@@ -73929,19 +74266,6 @@
       "website": "https://www.mavtv.com/platforms/"
     },
     {
-      "id": "Racingcom.au",
-      "name": "Racing.com",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/Q55HX1O.png",
-      "website": "http://www.racing.com/"
-    },
-    {
       "id": "RadarTasikmalayaTV.id",
       "name": "Radar Tasikmalaya TV",
       "country": "ID",
@@ -77449,6 +77773,19 @@
       ],
       "logo": "https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540",
       "website": "https://www.republicworld.com/"
+    },
+    {
+      "id": "RepublikaNewsTV.ro",
+      "name": "RepublikaNews TV",
+      "country": "RO",
+      "languages": [
+        "ron"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/01/RepublikaNewsTVPloie%C8%99ti.svg/revision/latest?cb=20250125132926",
+      "website": "https://republikanews.ro"
     },
     {
       "id": "ResurrectionTV.gh",
@@ -81008,6 +81345,17 @@
       ],
       "logo": "https://i.imgur.com/3IhYd7G.jpg",
       "website": "https://salsagordatelevision.blogspot.com/"
+    },
+    {
+      "id": "SalTelevision.es",
+      "name": "Sal Television",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/7ewYJ4Y.jpg",
+      "website": "https://saltv.es/"
     },
     {
       "id": "Salto1.nl",
@@ -88011,6 +88359,130 @@
       "website": null
     },
     {
+      "id": "SuspilneCherkasy.ua",
+      "name": "Suspilne. Cherkasy",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/VghLoDS.png",
+      "website": "https://ck.suspilne.media/"
+    },
+    {
+      "id": "SuspilneChernihiv.ua",
+      "name": "Suspilne. Chernihiv",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/WBChVXj.png",
+      "website": "https://cn.suspilne.media/"
+    },
+    {
+      "id": "SuspilneChernivtsi.ua",
+      "name": "Suspilne. Chernivtsi",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/mzYRGp2.png",
+      "website": "https://cv.suspilne.media/"
+    },
+    {
+      "id": "SuspilneDnipro.ua",
+      "name": "Suspilne. Dnipro",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/nMHd9FK.png",
+      "website": "https://dp.suspilne.media/"
+    },
+    {
+      "id": "SuspilneIvanoFrankivsk.ua",
+      "name": "Suspilne. Ivano-Frankivsk",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/ApKFK5p.png",
+      "website": "https://if.suspilne.media/"
+    },
+    {
+      "id": "SuspilneKharkiv.ua",
+      "name": "Suspilne. Kharkiv",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/D00PIKE.png",
+      "website": "https://kh.suspilne.media/"
+    },
+    {
+      "id": "SuspilneKhmelnytskyi.ua",
+      "name": "Suspilne. Khmelnytskyi",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/uoTcTbU.png",
+      "website": "https://km.suspilne.media/"
+    },
+    {
+      "id": "SuspilneKropyvnytskyi.ua",
+      "name": "Suspilne. Kropyvnytskyi",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/zzYJr87.png",
+      "website": "https://kr.suspilne.media/"
+    },
+    {
+      "id": "SuspilneKrym.ua",
+      "name": "Suspilne. Krym",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/m7znCes.png",
+      "website": "https://crimea.suspilne.media/"
+    },
+    {
+      "id": "SuspilneKultura.ua",
+      "name": "Suspilne. Kultura",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "culture"
+      ],
+      "logo": "https://i.imgur.com/hHMJV8e.png",
+      "website": "https://suspilne.media/culture/"
+    },
+    {
       "id": "SuspilneKyiv.ua",
       "name": "Suspilne. Kyiv",
       "country": "UA",
@@ -88022,6 +88494,171 @@
       ],
       "logo": "https://i.imgur.com/MeR1dJw.png",
       "website": "https://central.suspilne.media/"
+    },
+    {
+      "id": "SuspilneLutsk.ua",
+      "name": "Suspilne. Lutsk",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/QIin5nZ.png",
+      "website": "https://vo.suspilne.media/"
+    },
+    {
+      "id": "SuspilneLviv.ua",
+      "name": "Suspilne. Lviv",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/1fBopUs.png",
+      "website": "https://lv.suspilne.media/"
+    },
+    {
+      "id": "SuspilneMykolaiv.ua",
+      "name": "Suspilne. Mykolaiv",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/bdOmdT4.png",
+      "website": "https://mk.suspilne.media/"
+    },
+    {
+      "id": "SuspilneOdesa.ua",
+      "name": "Suspilne. Odesa",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/giTdUK9.png",
+      "website": "https://od.suspilne.media/"
+    },
+    {
+      "id": "SuspilnePoltava.ua",
+      "name": "Suspilne. Poltava",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/xT5TsKN.png",
+      "website": "https://pl.suspilne.media/"
+    },
+    {
+      "id": "SuspilneRivne.ua",
+      "name": "Suspilne. Rivne",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/GlwZw2S.png",
+      "website": "https://rv.suspilne.media/"
+    },
+    {
+      "id": "SuspilneSport.ua",
+      "name": "Suspilne. Sport",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/16IhU0M.png",
+      "website": "https://suspilne.media/sport/"
+    },
+    {
+      "id": "SuspilneSumy.ua",
+      "name": "Suspilne. Sumy",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/U5GQiUz.png",
+      "website": "https://sm.suspilne.media/"
+    },
+    {
+      "id": "SuspilneTernopil.ua",
+      "name": "Suspilne. Ternopil",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/rxXyCY7.png",
+      "website": "https://te.suspilne.media/"
+    },
+    {
+      "id": "SuspilneUzhhorod.ua",
+      "name": "Suspilne. Uzhhorod",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/5zYTBJ1.png",
+      "website": "https://uz.suspilne.media/"
+    },
+    {
+      "id": "SuspilneVinnytsia.ua",
+      "name": "Suspilne. Vinnytsia",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/g84PWbj.png",
+      "website": "https://vn.suspilne.media/"
+    },
+    {
+      "id": "SuspilneZaporizhzhya.ua",
+      "name": "Suspilne. Zaporizhzhya",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/SZWteS9.png",
+      "website": "https://zp.suspilne.media/"
+    },
+    {
+      "id": "SuspilneZhytomyr.ua",
+      "name": "Suspilne. Zhytomyr",
+      "country": "UA",
+      "languages": [
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/lCv1Xaq.png",
+      "website": "https://zt.suspilne.media/"
     },
     {
       "id": "SutelTV.mk",
@@ -94747,6 +95384,17 @@
       "website": "http://mitorococo.blogspot.com/"
     },
     {
+      "id": "Torrevision.es",
+      "name": "Torrevision",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/3Kb01OO.png",
+      "website": "https://www.torrevisiontelevision.es/"
+    },
+    {
       "id": "TortuesNinjaTV.us",
       "name": "Tortues Ninja TV",
       "country": "US",
@@ -96178,6 +96826,17 @@
       ],
       "logo": "https://i.imgur.com/e6esjLZ.jpg",
       "website": "https://tuuniversotv.net/"
+    },
+    {
+      "id": "TuyaLaJandaTelevision.es",
+      "name": "Tuya La Janda Television",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png",
+      "website": "https://tuyatv.com/"
     },
     {
       "id": "TV1.bg",
@@ -108437,6 +109096,19 @@
       ],
       "logo": "https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcinecla.png",
       "website": null
+    },
+    {
+      "id": "ZeeCinema.in",
+      "name": "Zee Cinema",
+      "country": "IN",
+      "languages": [
+        "hin"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540",
+      "website": "https://zeecinema.zee5.com/"
     },
     {
       "id": "ZeeComedyNation.in",
