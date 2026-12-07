@@ -764,12 +764,6 @@
       "lng": -76
     },
     {
-      "code": "PF",
-      "name": "French Polynesia",
-      "lat": -15,
-      "lng": -140
-    },
-    {
       "code": "PG",
       "name": "Papua New Guinea",
       "lat": -6,
@@ -4899,6 +4893,17 @@
       "website": "https://afontovo.ru/"
     },
     {
+      "id": "AfortunadasTV.es",
+      "name": "Afortunadas TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/geVZYUA.png",
+      "website": "https://afortunadastv.com/"
+    },
+    {
       "id": "AfraFilm.ir",
       "name": "Afra Film",
       "country": "IR",
@@ -5354,6 +5359,19 @@
       ],
       "logo": "https://i.imgur.com/dyJyuXc.png",
       "website": "https://www.ahoratv.com/"
+    },
+    {
+      "id": "AhoraTV.es",
+      "name": "Ahora TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/pJjzVb2.png",
+      "website": "https://www.ahoratelevision.es/"
     },
     {
       "id": "AhsanTV.id",
@@ -8216,6 +8234,19 @@
       "website": "http://www.andyharyana.com/"
     },
     {
+      "id": "ANews.tr",
+      "name": "A News",
+      "country": "TR",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/6tWCzTp.png",
+      "website": "https://www.anews.com.tr/"
+    },
+    {
       "id": "AngelTV.in",
       "name": "Angel TV",
       "country": "IN",
@@ -8723,6 +8754,19 @@
       "website": "https://www.antenauno.com/"
     },
     {
+      "id": "ANTENNA2000sMovies.ru",
+      "name": "ANTENNA 2000s Movies",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
       "id": "Antenna2TV.it",
       "name": "Antenna 2 TV",
       "country": "IT",
@@ -8734,6 +8778,357 @@
       ],
       "logo": "https://i.imgur.com/kNrzk3X.png",
       "website": "https://players.fluidstream.it/Antenna2TV/"
+    },
+    {
+      "id": "ANTENNA70sMovies.ru",
+      "name": "ANTENNA 70s Movies",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "classic"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNA80sMovies.ru",
+      "name": "ANTENNA 80s Movies",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "classic"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAActionComedy.ru",
+      "name": "ANTENNA Action Comedy",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "comedy"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAAdventure.ru",
+      "name": "ANTENNA Adventure",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAAmoral.ru",
+      "name": "ANTENNA Amoral",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAAnime.ru",
+      "name": "ANTENNA Anime",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNACartoons.ru",
+      "name": "ANTENNA Cartoons",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "animation"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAChinaHongKong.ru",
+      "name": "ANTENNA China & Hong Kong",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAComedy.ru",
+      "name": "ANTENNA Comedy",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "comedy"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNACrime.ru",
+      "name": "ANTENNA Crime",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNADetective.ru",
+      "name": "ANTENNA Detective",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNADisasterMovies.ru",
+      "name": "ANTENNA Disaster Movies",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAEpicsLegends.ru",
+      "name": "ANTENNA Epics & Legends",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAFamily.ru",
+      "name": "ANTENNA Family",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "family"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAFantasy.ru",
+      "name": "ANTENNA Fantasy",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAGermanCinema.ru",
+      "name": "ANTENNA German Cinema",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAHistoryMovies.ru",
+      "name": "ANTENNA History Movies",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAHollywoodClassics.ru",
+      "name": "ANTENNA Hollywood Classics",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "classic"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAHorror.ru",
+      "name": "ANTENNA Horror",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAHorrorComedy.ru",
+      "name": "ANTENNA Horror Comedy",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "comedy"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAKids.ru",
+      "name": "ANTENNA Kids",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAKoreanCinema.ru",
+      "name": "ANTENNA Korean Cinema",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAMafiaGangsters.ru",
+      "name": "ANTENNA Mafia & Gangsters",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAMartialArts.ru",
+      "name": "ANTENNA Martial Arts",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAMonstersZombies.ru",
+      "name": "ANTENNA Monsters & Zombies",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNANewReleases.ru",
+      "name": "ANTENNA New Releases",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNANoir.ru",
+      "name": "ANTENNA Noir",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "classic"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png",
+      "website": "https://antenna-tv.com"
     },
     {
       "id": "AntennaSicilia.it",
@@ -8787,6 +9182,32 @@
       ],
       "logo": null,
       "website": "https://antennatre.medianordest.it/"
+    },
+    {
+      "id": "ANTENNAWar.ru",
+      "name": "ANTENNA War",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png",
+      "website": "https://antenna-tv.com"
+    },
+    {
+      "id": "ANTENNAWesterns.ru",
+      "name": "ANTENNA Westerns",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png",
+      "website": "https://antenna-tv.com"
     },
     {
       "id": "AntenneKaernten.at",
@@ -11518,7 +11939,7 @@
       ],
       "categories": [],
       "logo": "https://i.imgur.com/JGLy1Pm.png",
-      "website": "http://baanbaantv73.com/"
+      "website": "https://www.baanbaantv.com/"
     },
     {
       "id": "BabAlHara.sa",
@@ -12381,6 +12802,19 @@
       "website": "https://www.bbcchannels.com/"
     },
     {
+      "id": "BBCFood.us",
+      "name": "BBC Food",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "cooking"
+      ],
+      "logo": "https://i.imgur.com/kcmHcSx.png",
+      "website": "https://pluto.tv/en/live-tv/bbc-food"
+    },
+    {
       "id": "BBCFour.uk",
       "name": "BBC Four",
       "country": "UK",
@@ -12957,6 +13391,21 @@
       ],
       "logo": "https://i.imgur.com/0DUprIW.png",
       "website": "https://www.belrtl.be/"
+    },
+    {
+      "id": "BelsatTV.pl",
+      "name": "Belsat TV",
+      "country": "PL",
+      "languages": [
+        "bel",
+        "rus",
+        "ukr"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/qJyjSR6.png",
+      "website": "https://belsat.eu/"
     },
     {
       "id": "BendicionChannel.co",
@@ -15683,6 +16132,19 @@
       "website": "https://www.buin.cl/senal-online/"
     },
     {
+      "id": "BujaTV.bi",
+      "name": "Buja TV",
+      "country": "BI",
+      "languages": [
+        "run"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/uUTyqNO.png",
+      "website": "https://bujamedia.com/"
+    },
+    {
       "id": "BukeddeTV1.ug",
       "name": "Bukedde TV 1",
       "country": "UG",
@@ -17406,6 +17868,17 @@
       ],
       "logo": "https://i.imgur.com/XyiNvbY.png",
       "website": "https://canal4teleaire.com.ar/"
+    },
+    {
+      "id": "Canal4Tenerife.es",
+      "name": "Canal 4 Tenerife",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/Egymir4.png",
+      "website": "https://www.canal4tenerife.tv/"
     },
     {
       "id": "Canal4VillaDolores.ar",
@@ -22237,7 +22710,7 @@
         "entertainment"
       ],
       "logo": "https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw",
-      "website": "https://cineramatv.com/"
+      "website": "https://cineramatvbo.com/"
     },
     {
       "id": "CineRetrobyPlutoTV.de",
@@ -22982,6 +23455,19 @@
       ],
       "logo": "https://play-lh.googleusercontent.com/eO1Si1pAb0f-4E5ZTHqOCvIrcVEtNBOgex-Y6lRQTYaV04mbjQpm4oJKmv42CIM5L12bdbmH6Voh7dXZk6ZW=w240-h480",
       "website": null
+    },
+    {
+      "id": "CiudadanoRadio.cl",
+      "name": "Ciudadano Radio",
+      "country": "CL",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png",
+      "website": "https://ciudadanoradio.cl/"
     },
     {
       "id": "CiudadesdelOcioTV.es",
@@ -29048,6 +29534,19 @@
       "website": "https://dmax.it/"
     },
     {
+      "id": "DMAX.tr",
+      "name": "DMAX",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "lifestyle"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
+      "website": "https://www.dmax.com.tr/"
+    },
+    {
       "id": "DMF.de",
       "name": "DMF",
       "country": "DE",
@@ -29337,6 +29836,19 @@
       ],
       "logo": "https://i.imgur.com/fW15la1.png",
       "website": "https://don24.ru/tv/"
+    },
+    {
+      "id": "DondeDieuTV.ng",
+      "name": "Don de Dieu TV",
+      "country": "NG",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://fan-club-cine.dondedieu.live/assets/logo-tsA66aHQ.jpg",
+      "website": "https://fan-club-cine.dondedieu.live/television"
     },
     {
       "id": "DongguanComprehensiveNewsChannel.cn",
@@ -33140,7 +33652,7 @@
       "categories": [
         "news"
       ],
-      "logo": "https://www.eurotv.gr/wp-content/uploads/2018/03/ima-euro-channel-190-x-400.png",
+      "logo": "https://www.eurotv.gr/assets/logo-dark-96.webp",
       "website": "https://www.eurotv.gr/"
     },
     {
@@ -34373,7 +34885,8 @@
       "country": "NL",
       "languages": [
         "eng",
-        "pol"
+        "pol",
+        "rus"
       ],
       "categories": [
         "sports"
@@ -37540,6 +38053,19 @@
       "categories": [],
       "logo": "https://i.imgur.com/eaLIJzK.png",
       "website": "https://goiena.eus/"
+    },
+    {
+      "id": "GoierriIrratiTelebista.es",
+      "name": "Goierri Irrati Telebista",
+      "country": "ES",
+      "languages": [
+        "eus"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/AHOYcAq.png",
+      "website": "http://www.gitb.eus/"
     },
     {
       "id": "GolazoNetwork.us",
@@ -41145,6 +41671,47 @@
         "series"
       ],
       "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png",
+      "website": "http://htvc.vn"
+    },
+    {
+      "id": "HTVCPlus.vn",
+      "name": "HTVC Plus",
+      "country": "VN",
+      "languages": [
+        "vie"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.ibb.co/BVckCtnc/IMG-2902.png",
+      "website": "http://htvc.vn"
+    },
+    {
+      "id": "HTVCPureVietnamese.vn",
+      "name": "HTVC Pure Vietnamese",
+      "country": "VN",
+      "languages": [
+        "vie"
+      ],
+      "categories": [
+        "culture",
+        "entertainment"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png",
+      "website": "http://htvc.vn"
+    },
+    {
+      "id": "HTVCTravelandLife.vn",
+      "name": "HTVC Travel and Life",
+      "country": "VN",
+      "languages": [
+        "vie"
+      ],
+      "categories": [
+        "lifestyle",
+        "travel"
+      ],
+      "logo": "https://i.ibb.co/wrLsstBH/IMG-2901.jpg",
       "website": "http://htvc.vn"
     },
     {
@@ -47242,19 +47809,6 @@
       "website": "https://www.knal4quiche.com/"
     },
     {
-      "id": "KnessetChannel.il",
-      "name": "Knesset Channel",
-      "country": "IL",
-      "languages": [
-        "heb"
-      ],
-      "categories": [
-        "legislative"
-      ],
-      "logo": "https://i.imgur.com/QXB1jv8.png",
-      "website": "https://main.knesset.gov.il/"
-    },
-    {
       "id": "KNewsIndia.in",
       "name": "K News India",
       "country": "IN",
@@ -47871,6 +48425,19 @@
       ],
       "logo": "https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png",
       "website": "https://www.ktv.go.kr/"
+    },
+    {
+      "id": "KTV.rs",
+      "name": "KTV",
+      "country": "RS",
+      "languages": [
+        "ser"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png",
+      "website": "https://www.ktv.rs/televizija-uzivo/"
     },
     {
       "id": "KTV.ug",
@@ -61046,20 +61613,6 @@
       "website": "https://nicetvkenya.com/"
     },
     {
-      "id": "Nickelodeon.de",
-      "name": "Nickelodeon",
-      "country": "DE",
-      "languages": [
-        "deu",
-        "eng"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/E84jnP8.png",
-      "website": "http://www.nick.de/"
-    },
-    {
       "id": "Nickelodeon.fr",
       "name": "Nickelodeon",
       "country": "FR",
@@ -65752,6 +66305,19 @@
       "website": "https://p2mtv.com/"
     },
     {
+      "id": "Pac12Insider.us",
+      "name": "Pac-12 Insider",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/736QREy.png",
+      "website": "https://pac-12.com/"
+    },
+    {
       "id": "PaciContemporaryChannel.it",
       "name": "Paci Contemporary Channel",
       "country": "IT",
@@ -66008,7 +66574,7 @@
       "categories": [
         "general"
       ],
-      "logo": "https://panerexos.rudd-adhara.ts.net/panerextv-icon.jpeg",
+      "logo": null,
       "website": null
     },
     {
@@ -72263,6 +72829,17 @@
       "website": null
     },
     {
+      "id": "PPPTV.ke",
+      "name": "PPP TV",
+      "country": "KE",
+      "languages": [
+        "eng"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/m0Qdisc.png",
+      "website": "https://www.pppfan.com/tv"
+    },
+    {
       "id": "PragNews.in",
       "name": "Prag News",
       "country": "IN",
@@ -77018,97 +77595,6 @@
       ],
       "logo": "https://i.imgur.com/HZDRG0K.png",
       "website": "https://noticias.r7.com/record-news/"
-    },
-    {
-      "id": "RecordRS.br",
-      "name": "Record RS",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/JLQWoNc.png",
-      "website": "https://www.recordtvrs.com.br/"
-    },
-    {
-      "id": "RecordTVBelem.br",
-      "name": "RecordTV Belem",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/gEEiN10.png",
-      "website": "http://recordtv.r7.com/"
-    },
-    {
-      "id": "RecordTVBrasilia.br",
-      "name": "RecordTV Brasilia",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/PZMas8Y.png",
-      "website": "http://noticias.r7.com/brasilia"
-    },
-    {
-      "id": "RecordTVGoias.br",
-      "name": "RecordTV Goias",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/Fdoax1M.png",
-      "website": "http://recordtvgoias.com.br/"
-    },
-    {
-      "id": "RecordTVItapoan.br",
-      "name": "RecordTV Itapoan",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/13/Logotipo_da_RecordTV_Itapoan.png/500px-Logotipo_da_RecordTV_Itapoan.png",
-      "website": "http://rederecord.r7.com/"
-    },
-    {
-      "id": "RecordTVRio.br",
-      "name": "RecordTV Rio",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/c/ce/Logotipo_da_RecordTV_Rio.png/500px-Logotipo_da_RecordTV_Rio.png",
-      "website": "http://recordtvrio.com.br/"
-    },
-    {
-      "id": "RecordTVSaoPaulo.br",
-      "name": "RecordTV Sao Paulo",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
-      "website": "http://recordtv.r7.com/"
     },
     {
       "id": "RedADvenirTV.bo",
@@ -85416,19 +85902,6 @@
       "website": null
     },
     {
-      "id": "SonySportsTen3Hindi.in",
-      "name": "Sony Sports Ten 3 Hindi",
-      "country": "IN",
-      "languages": [
-        "hin"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-      "website": "https://www.sonysportsnetwork.com/"
-    },
-    {
       "id": "SoonaTV.co",
       "name": "Soona TV",
       "country": "CO",
@@ -86529,20 +87002,6 @@
       ],
       "logo": "https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg",
       "website": "https://srk.tv/"
-    },
-    {
-      "id": "SSport2.tr",
-      "name": "S Sport 2",
-      "country": "TR",
-      "languages": [
-        "eng",
-        "tur"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/2jIItAy.png",
-      "website": "https://www.ssport.tv/"
     },
     {
       "id": "Stadium.us",
@@ -89340,17 +89799,6 @@
       "website": null
     },
     {
-      "id": "TaiwanPlusTV.tw",
-      "name": "Taiwan Plus TV",
-      "country": "TW",
-      "languages": [
-        "eng"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/SfcZyqm.png",
-      "website": "https://www.taiwanplus.com"
-    },
-    {
       "id": "TakbeerTV.uk",
       "name": "Takbeer TV",
       "country": "UK",
@@ -91366,6 +91814,20 @@
       ],
       "logo": "https://i.imgur.com/WhgySAk.png",
       "website": "https://telemicro.com.do/"
+    },
+    {
+      "id": "Telemino.es",
+      "name": "Telemino",
+      "country": "ES",
+      "languages": [
+        "glg",
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/8hWehAQ.png",
+      "website": "https://www.teleminho.com/"
     },
     {
       "id": "TeleMistretta.it",
@@ -94487,6 +94949,19 @@
       "website": "https://tivi6.com.tr/"
     },
     {
+      "id": "TivibuSpor.tr",
+      "name": "Tivibu Spor",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/qvrKQY3.png",
+      "website": "https://www.tivibu.com.tr/"
+    },
+    {
       "id": "TIVTelevision.ar",
       "name": "TIV Television",
       "country": "AR",
@@ -94969,20 +95444,6 @@
       ],
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "website": null
-    },
-    {
-      "id": "TNTV.pf",
-      "name": "TNTV",
-      "country": "PF",
-      "languages": [
-        "fra",
-        "tah"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/e5eVHam.png",
-      "website": "https://www.tntv.pf/"
     },
     {
       "id": "TNVPlanet.ru",
@@ -95931,7 +96392,7 @@
         "ron"
       ],
       "categories": [],
-      "logo": "https://i.imgur.com/mOPEttN.png",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/9/91/Trinitas_TV_%282018%29.svg/revision/latest?cb=20210506192259",
       "website": "https://www.trinitas.tv/"
     },
     {
@@ -99324,7 +99785,7 @@
       "categories": [
         "general"
       ],
-      "logo": "https://i.imgur.com/H8Tgl7m.png",
+      "logo": "https://i.imgur.com/H9AZgJq.png",
       "website": "http://www.tvi.iol.pt/"
     },
     {
@@ -100095,19 +100556,6 @@
       "website": "https://tvmar.tv/"
     },
     {
-      "id": "TVMax.pa",
-      "name": "TVMax",
-      "country": "PA",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/XcrkfGh.png",
-      "website": "https://www.tvmax-9.com/"
-    },
-    {
       "id": "TVMAX.pe",
       "name": "TV MAX",
       "country": "PE",
@@ -100286,19 +100734,6 @@
       ],
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg",
       "website": "https://www.vivalivetv.com/channel/tvn"
-    },
-    {
-      "id": "TVN.pa",
-      "name": "TVN",
-      "country": "PA",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/tGeHwxd.png",
-      "website": "https://www.tvn-2.com/"
     },
     {
       "id": "TVN24.do",
@@ -105977,7 +106412,7 @@
       "categories": [
         "general"
       ],
-      "logo": "https://upload.wikimedia.org/wikipedia/pt/e/ef/V%2BTVI_Logo.png",
+      "logo": "https://i.imgur.com/HHHCHCT.png",
       "website": "https://tvi.iol.pt/vmais/"
     },
     {
@@ -108486,6 +108921,20 @@
       ],
       "logo": "https://i.imgur.com/IXC8PXf.png",
       "website": null
+    },
+    {
+      "id": "YouTV.vn",
+      "name": "YouTV",
+      "country": "VN",
+      "languages": [
+        "vie"
+      ],
+      "categories": [
+        "entertainment",
+        "family"
+      ],
+      "logo": "https://i.imgur.com/H8is0Qt.png",
+      "website": "https://youtv.vn/"
     },
     {
       "id": "YOYInternational.id",
