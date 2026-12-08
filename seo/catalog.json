@@ -1400,19 +1400,6 @@
       "website": "https://www.mediasetplay.mediaset.it/20mediaset"
     },
     {
-      "id": "20MinutesTV.fr",
-      "name": "20 Minutes TV",
-      "country": "FR",
-      "languages": [
-        "fra"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/960px-20_Minutes_TV_IDF_logo_%282023%29.png",
-      "website": "https://20minutes.tv"
-    },
-    {
       "id": "247BoxTV.ir",
       "name": "247 Box TV",
       "country": "IR",
@@ -5270,6 +5257,20 @@
       "website": "https://agro-tv.ro/"
     },
     {
+      "id": "AgroTV.tr",
+      "name": "Agro TV",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "education",
+        "outdoor"
+      ],
+      "logo": "https://i.imgur.com/ls9NLa4.png",
+      "website": "https://www.agrotv.com.tr/"
+    },
+    {
       "id": "AgroTVMoldova.md",
       "name": "Agro TV Moldova",
       "country": "MD",
@@ -5306,7 +5307,7 @@
         "general"
       ],
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg",
-      "website": "https://www.vivalivetv.com/channel/aguila-tv"
+      "website": "https://aguilatvrd.com/"
     },
     {
       "id": "AHaber.tr",
@@ -10766,8 +10767,8 @@
       "website": "https://whiplash.cc/"
     },
     {
-      "id": "ATMRozrywkaREWORK.pl",
-      "name": "ATM Rozrywka REWORK",
+      "id": "ATMRozrywka.pl",
+      "name": "ATM Rozrywka",
       "country": "PL",
       "languages": [
         "pol"
@@ -10775,8 +10776,8 @@
       "categories": [
         "entertainment"
       ],
-      "logo": "https://i.ibb.co/B5BfmQNs/ATM.jpg",
-      "website": "https://grupaatmrr.org.pl/"
+      "logo": "https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg",
+      "website": "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8"
     },
     {
       "id": "ATNBangla.bd",
@@ -13702,6 +13703,17 @@
       "website": "https://pluto.tv/live-tv/bet-comedy-movies/details"
     },
     {
+      "id": "Beteve.es",
+      "name": "Beteve",
+      "country": "ES",
+      "languages": [
+        "cat"
+      ],
+      "categories": [],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png",
+      "website": "http://beteve.cat/"
+    },
+    {
       "id": "BethelTV.pe",
       "name": "Bethel TV",
       "country": "PE",
@@ -15285,6 +15297,33 @@
       "website": "https://www.boricuatv.net/"
     },
     {
+      "id": "BotflixKids.us",
+      "name": "Botflix Kids",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+      "website": "https://botflixkids.com/"
+    },
+    {
+      "id": "BotflixNewsNetwork.us",
+      "name": "Botflix News Network",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "website": "https://botflix.tv/watch/bnn"
+    },
+    {
       "id": "BotflixRadioo.us",
       "name": "Botflix Radioo",
       "country": "US",
@@ -16701,7 +16740,7 @@
       ],
       "categories": [],
       "logo": "https://i.imgur.com/BvQzwSp.png",
-      "website": null
+      "website": "https://calvarytv.in/"
     },
     {
       "id": "CAM10TV.cm",
@@ -18094,6 +18133,19 @@
       "website": "https://www.chapintv.com/"
     },
     {
+      "id": "Canal70.do",
+      "name": "Canal 70",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://imgur.com/LfcHA2d.jpg",
+      "website": "https://gia.tv/watchssh101.php?sn=cnal70tv"
+    },
+    {
       "id": "Canal79LaCosta.ar",
       "name": "Canal 79 La Costa",
       "country": "AR",
@@ -19284,6 +19336,19 @@
       "categories": [],
       "logo": "https://i.imgur.com/FknQYSp.png",
       "website": "https://tvsurvision.cl/"
+    },
+    {
+      "id": "CanalTaronjaAnoia.es",
+      "name": "Canal Taronja Anoia",
+      "country": "ES",
+      "languages": [
+        "cat"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/RP8VcqZ.png",
+      "website": "https://www.canaltaronja.cat/anoia/"
     },
     {
       "id": "CanalTDC.ar",
@@ -27934,6 +27999,19 @@
       "website": "https://pluto.tv/en/live-tv/degrassi"
     },
     {
+      "id": "DejatedeHistoriasTV.es",
+      "name": "Dejate de Historias TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/Vortgm7.png",
+      "website": "https://dejatedehistorias.es/"
+    },
+    {
       "id": "DejTV.ir",
       "name": "Dej TV",
       "country": "IR",
@@ -28720,19 +28798,6 @@
       "website": "https://www.digi24.ro/"
     },
     {
-      "id": "DigiSport1.ro",
-      "name": "Digi Sport 1",
-      "country": "RO",
-      "languages": [
-        "ron"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/5zMxDYq.png",
-      "website": "http://digisport.ro/"
-    },
-    {
       "id": "DigitalChannel.bj",
       "name": "Digital Channel",
       "country": "BJ",
@@ -29187,20 +29252,6 @@
       ],
       "logo": "https://i.imgur.com/2AqKAMy.png",
       "website": "http://www.di-tv.net/diretta-streaming/ditv-80/"
-    },
-    {
-      "id": "Diva.ro",
-      "name": "Diva",
-      "country": "RO",
-      "languages": [
-        "eng",
-        "ron"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/bgBZgW0.png",
-      "website": "http://www.divaromania.tv/"
     },
     {
       "id": "DivyaDarshanTV.np",
@@ -34922,6 +34973,19 @@
       "website": "https://filamtv.us"
     },
     {
+      "id": "FilinfoTV.bf",
+      "name": "Filinfo TV",
+      "country": "BF",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/KG93Tvn.png",
+      "website": "https://filinfos.net/"
+    },
+    {
       "id": "FilmArts.ar",
       "name": "Film & Arts",
       "country": "AR",
@@ -40638,6 +40702,17 @@
       "website": "http://oe3.orf.at/"
     },
     {
+      "id": "HiTV.vn",
+      "name": "HiTV",
+      "country": "VN",
+      "languages": [
+        "vie"
+      ],
+      "categories": [],
+      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png",
+      "website": "https://hitv.com.vn/"
+    },
+    {
       "id": "HiYAH.us",
       "name": "Hi-YAH!",
       "country": "US",
@@ -42429,6 +42504,23 @@
       "categories": [],
       "logo": "https://i.imgur.com/GBeBWNR.png",
       "website": "http://www.myholyfieldtv.com/"
+    },
+    {
+      "id": "iHypnosisTV.uk",
+      "name": "iHypnosis TV",
+      "country": "UK",
+      "languages": [
+        "ces",
+        "eng"
+      ],
+      "categories": [
+        "education",
+        "lifestyle",
+        "music",
+        "relax"
+      ],
+      "logo": "https://tv.ihypnosis.org.uk/logo.png",
+      "website": "https://ihypnosis.org.uk"
     },
     {
       "id": "IIPCTV.ca",
@@ -46516,6 +46608,19 @@
       "website": null
     },
     {
+      "id": "KanEducational.il",
+      "name": "Kan Educational",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "education"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png",
+      "website": "https://www.kankids.org.il/"
+    },
+    {
       "id": "KanizsaTV.hu",
       "name": "Kanizsa TV",
       "country": "HU",
@@ -47107,6 +47212,19 @@
       ],
       "logo": "https://i.imgur.com/S79uof0.png",
       "website": null
+    },
+    {
+      "id": "Keshet12.il",
+      "name": "Keshet 12",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/fY3eakc.png",
+      "website": "https://www.mako.co.il/tv"
     },
     {
       "id": "KetchupTV.us",
@@ -47809,6 +47927,19 @@
       "website": "https://www.knal4quiche.com/"
     },
     {
+      "id": "KnessetChannel.il",
+      "name": "Knesset Channel",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "legislative"
+      ],
+      "logo": "https://i.imgur.com/QXB1jv8.png",
+      "website": "https://main.knesset.gov.il/"
+    },
+    {
       "id": "KNewsIndia.in",
       "name": "K News India",
       "country": "IN",
@@ -48069,7 +48200,7 @@
       "categories": [
         "general"
       ],
-      "logo": "https://kontrachannel.gr/images/kontrachannel24.png",
+      "logo": "https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",
       "website": "https://kontrachannel.gr/"
     },
     {
@@ -52976,7 +53107,7 @@
         "general"
       ],
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg",
-      "website": "https://www.vivalivetv.com/channel/manaclar-television"
+      "website": "https://manaclartelevision.com/transmision-en-vivo/"
     },
     {
       "id": "ManaEgliseOnline.pt",
@@ -68407,6 +68538,20 @@
       "website": "http://playtv.com.br/"
     },
     {
+      "id": "PleasantProgramming.us",
+      "name": "Pleasant Programming",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "music",
+        "relax"
+      ],
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "website": "https://botflix.tv/watch/pleasant"
+    },
+    {
       "id": "PlenaTV.br",
       "name": "Plena TV",
       "country": "BR",
@@ -72535,6 +72680,17 @@
       "website": null
     },
     {
+      "id": "PopularTVCantabria.es",
+      "name": "Popular TV Cantabria",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/amgBFmH.png",
+      "website": "https://populartvcantabria.com/"
+    },
+    {
       "id": "PopUp.uk",
       "name": "Pop Up",
       "country": "UK",
@@ -76341,19 +76497,6 @@
       "website": "http://www.roriente.org/site/"
     },
     {
-      "id": "RadioTVSerieA.it",
-      "name": "Radio TV Serie A",
-      "country": "IT",
-      "languages": [
-        "ita"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://www.legaseriea.it/assets/radiotv-logo.svg",
-      "website": null
-    },
-    {
       "id": "RadioUNIACC.cl",
       "name": "Radio UNIACC",
       "country": "CL",
@@ -79779,7 +79922,7 @@
         "general"
       ],
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
-      "website": "https://www.tvdominicana.net/livetv/watch/r-television/38"
+      "website": "https://www.rteve.com/"
     },
     {
       "id": "RTenEspanol.ru",
@@ -85124,6 +85267,19 @@
       "website": "https://www.smartradio.ro/"
     },
     {
+      "id": "SmartTV.ro",
+      "name": "Smart TV",
+      "country": "RO",
+      "languages": [
+        "ron"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/3QUH7WS.png",
+      "website": "https://smartv.media/"
+    },
+    {
       "id": "SmashRadioTT.tt",
       "name": "Smash Radio TT",
       "country": "TT",
@@ -89721,6 +89877,17 @@
       ],
       "logo": "https://dtil.tmsimg.com/assets/s143292_ld_h15_aa.png?lock=720x540",
       "website": null
+    },
+    {
+      "id": "Tac12.es",
+      "name": "Tac12",
+      "country": "ES",
+      "languages": [
+        "cat"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/XHOVbSu.png",
+      "website": "https://www.tac12.tv/directe/index.html"
     },
     {
       "id": "TaevasTV7.fi",
@@ -95662,6 +95829,19 @@
       "website": "http://www.tooncast.tv/"
     },
     {
+      "id": "TooncastBrasil.br",
+      "name": "Tooncast Brasil",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "website": null
+    },
+    {
       "id": "ToonGoggles.us",
       "name": "ToonGoggles",
       "country": "US",
@@ -98189,6 +98369,20 @@
       "website": "https://tvaliancasc.com.br/"
     },
     {
+      "id": "TVAlmassora.es",
+      "name": "TV Almassora",
+      "country": "ES",
+      "languages": [
+        "cat",
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/syeJXGh.png",
+      "website": "https://www.tvalmassora.com/"
+    },
+    {
       "id": "TVAlternativa.br",
       "name": "TV Alternativa",
       "country": "BR",
@@ -99735,6 +99929,17 @@
       "categories": [],
       "logo": "https://i.imgur.com/8PErNBT.png",
       "website": "https://www.redemassa.com.br/"
+    },
+    {
+      "id": "TVHellin.es",
+      "name": "TV Hellin",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://televisionhellin.com/wp-content/uploads/2021/08/logotipo-tvhellinonline.png",
+      "website": "https://televisionhellin.com/tv-en-directo/"
     },
     {
       "id": "TVHigueyDigital.do",
@@ -105247,6 +105452,19 @@
       ],
       "logo": "https://i.imgur.com/jNJkLHl.png",
       "website": "https://skazka-tv.com/"
+    },
+    {
+      "id": "VH010.us",
+      "name": "VH010",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "website": "https://botflix.tv/watch/vh010"
     },
     {
       "id": "VH1QueensofReality.us",
