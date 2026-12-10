@@ -1307,19 +1307,6 @@
       "website": "https://www.1almere.nl/"
     },
     {
-      "id": "1HDMusicTelevision.ru",
-      "name": "1HD Music Television",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/4Ww7CsR.png",
-      "website": "https://1hd.ru/"
-    },
-    {
       "id": "1KZNTV.za",
       "name": "1KZN TV",
       "country": "ZA",
@@ -7599,24 +7586,6 @@
       "website": "https://watch.plex.tv/live-tv/channel/amc-en-espanol"
     },
     {
-      "id": "AMCEurope.uk",
-      "name": "AMC Europe",
-      "country": "UK",
-      "languages": [
-        "bul",
-        "eng",
-        "pol",
-        "por",
-        "spa",
-        "ukr"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "website": "https://uk.amc.com/"
-    },
-    {
       "id": "AMCLatinAmerica.us",
       "name": "AMC Latin America",
       "country": "US",
@@ -9531,21 +9500,6 @@
       "website": "http://oraltv.kz/"
     },
     {
-      "id": "Aqlvoy.uz",
-      "name": "Aqlvoy",
-      "country": "UZ",
-      "languages": [
-        "eng",
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/ekF5cAi.png",
-      "website": "https://aqlvoy.uz/"
-    },
-    {
       "id": "Aqtobe.kz",
       "name": "Aqtobe",
       "country": "KZ",
@@ -9984,19 +9938,6 @@
       ],
       "logo": "https://arputharyesutv.net/wp-content/uploads/2022/07/AR-LOGO-PNG.png",
       "website": "https://arputharyesutv.net/"
-    },
-    {
-      "id": "Arsenal.ru",
-      "name": "Arsenal",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://i.imgur.com/DBpVeb0.png",
-      "website": "https://arsenal-tv.tv/"
     },
     {
       "id": "arte.de",
@@ -10963,6 +10904,19 @@
       "website": "https://www.atvavrupa.tv/"
     },
     {
+      "id": "ATVColombia.co",
+      "name": "ATV Colombia",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/C4KVCRp.jpeg",
+      "website": "http://atvcolombia.com/"
+    },
+    {
       "id": "ATVSat.us",
       "name": "ATVSat",
       "country": "US",
@@ -11240,19 +11194,6 @@
       ],
       "logo": "https://i.imgur.com/ebf2uc7.png",
       "website": "https://www.automoto-lachaine.fr/"
-    },
-    {
-      "id": "AutoPlus.ru",
-      "name": "Auto Plus",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "auto"
-      ],
-      "logo": "https://i.imgur.com/sVc8cFt.png",
-      "website": "https://www.autoplustv.ru/"
     },
     {
       "id": "AVAFamily.ir",
@@ -12261,19 +12202,6 @@
       "categories": [],
       "logo": "https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",
       "website": "https://balatontelevizio.hu/"
-    },
-    {
-      "id": "BalcanMusicTV.ro",
-      "name": "Balcan Music TV",
-      "country": "RO",
-      "languages": [
-        "ron"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215",
-      "website": null
     },
     {
       "id": "BalchiTV.aw",
@@ -14914,19 +14842,6 @@
       ],
       "logo": "https://i.imgur.com/mcNjuuO.png",
       "website": "https://www.bokradio.co.za/"
-    },
-    {
-      "id": "Bolajon.uz",
-      "name": "Bolajon",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/s7o0ifu.png",
-      "website": "https://www.mtrk.uz/uz/tv/bolajon/"
     },
     {
       "id": "BolEntertainment.pk",
@@ -18418,6 +18333,19 @@
       "website": null
     },
     {
+      "id": "CanalC.co",
+      "name": "Canal C",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/0ff3XdX.png",
+      "website": "https://www.canalccali.co/"
+    },
+    {
       "id": "CanalCalimaTV.co",
       "name": "Canal Calima TV",
       "country": "CO",
@@ -18442,6 +18370,19 @@
       ],
       "logo": "https://i.imgur.com/zAYtbYi.png",
       "website": "https://www.canalcapital.gov.co/"
+    },
+    {
+      "id": "CanalCartagena.co",
+      "name": "Canal Cartagena",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/1GSOBQO.png",
+      "website": "https://canalcartagena.com/"
     },
     {
       "id": "CanalCatorce.do",
@@ -18880,19 +18821,6 @@
       "website": "http://canalluz.org/"
     },
     {
-      "id": "CanalLuzTelevision.es",
-      "name": "Canal Luz Television",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/H3JzQ1G.jpg",
-      "website": "https://canalluztelevision.es/"
-    },
-    {
       "id": "CanalMacau.mo",
       "name": "Canal Macau",
       "country": "MO",
@@ -19111,19 +19039,6 @@
       ],
       "logo": "https://i.imgur.com/Z7aKJCt.png",
       "website": "https://www.playgt.net/canalpeniel"
-    },
-    {
-      "id": "CanalPlus.fr",
-      "name": "Canal+",
-      "country": "FR",
-      "languages": [
-        "fra"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/5HcyMnW.png",
-      "website": "https://www.canalplus.com/"
     },
     {
       "id": "CanalProvincial.ar",
@@ -20147,29 +20062,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "website": "http://www.cartoonnetwork.com/"
-    },
-    {
-      "id": "CartoonNetworkCEE.uk",
-      "name": "Cartoon Network CEE",
-      "country": "UK",
-      "languages": [
-        "bul",
-        "ces",
-        "dan",
-        "deu",
-        "eng",
-        "fra",
-        "hun",
-        "pol",
-        "ron",
-        "rus"
-      ],
-      "categories": [
-        "animation",
-        "kids"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "website": null
     },
     {
       "id": "CartoonNetworkLatinAmerica.us",
@@ -22658,19 +22550,6 @@
       "website": null
     },
     {
-      "id": "Cinema.ru",
-      "name": "Cinema",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/b5e9qUA.png",
-      "website": "https://cinetv.ru/"
-    },
-    {
       "id": "CinemaratonPlus.ro",
       "name": "Cinemaraton Plus",
       "country": "RO",
@@ -24088,20 +23967,6 @@
       "website": "https://cmctv.com/cmc-usa/index.html"
     },
     {
-      "id": "CMMTV.es",
-      "name": "CMM TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general",
-        "public"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/CMMedia.svg/960px-CMMedia.svg.png",
-      "website": "https://www.cmmedia.es/"
-    },
-    {
       "id": "CMTEqualPlay.us",
       "name": "CMT Equal Play",
       "country": "US",
@@ -24886,19 +24751,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
       "website": "https://www.comedycentral.fr/"
-    },
-    {
-      "id": "ComedyCentral.ro",
-      "name": "Comedy Central",
-      "country": "RO",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "comedy"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
-      "website": "http://www.comedycentral.com.ro/"
     },
     {
       "id": "ComedyCentral.se",
@@ -25998,6 +25850,19 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
       "website": "http://www.citvasia.com/"
+    },
+    {
+      "id": "CristiaccionPlus.co",
+      "name": "Cristiaccion Plus",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/bfVfNsw.png",
+      "website": "https://cristiaccion.org/"
     },
     {
       "id": "CristoTV.gt",
@@ -27154,20 +27019,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png",
       "website": "https://www.daserste.de/"
-    },
-    {
-      "id": "DasturxonTV.uz",
-      "name": "Dasturxon TV",
-      "country": "UZ",
-      "languages": [
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/APM2ej5.jpeg",
-      "website": null
     },
     {
       "id": "Dateline247.us",
@@ -28468,32 +28319,6 @@
       "website": "http://reflect-detroit-vod.cablecast.tv/CablecastPublicSite/?channel=4"
     },
     {
-      "id": "Detskiy.ru",
-      "name": "Detskiy",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://mt.media/upload/iblock/c22/pndw8yi2jwgppdrjikm3eusqp8087kr3.png",
-      "website": null
-    },
-    {
-      "id": "Detskoekino.ru",
-      "name": "Detskoe kino",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/dJqFRhQ.png",
-      "website": null
-    },
-    {
       "id": "DetvoraPlus.ru",
       "name": "Detvora+",
       "country": "RU",
@@ -28837,19 +28662,6 @@
       "website": "http://www.dijlah.tv/"
     },
     {
-      "id": "Dikij.ru",
-      "name": "Dikij",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "outdoor"
-      ],
-      "logo": "https://i.imgur.com/VDXDiPC.png",
-      "website": "https://dikoe.tv/channels/telekanal-dikij.html"
-    },
-    {
       "id": "DIM.ua",
       "name": "DIM",
       "country": "UA",
@@ -28942,19 +28754,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "website": "https://discoverychannel.it/"
-    },
-    {
-      "id": "DiscoveryChannel.ro",
-      "name": "Discovery Channel",
-      "country": "RO",
-      "languages": [
-        "ron"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-      "website": "http://www.discovery.ro/"
     },
     {
       "id": "DiscoveryChannelLatinAmerica.us",
@@ -29688,20 +29487,6 @@
       "website": "https://pluto.tv/live-tv/doc-martin-ca/details"
     },
     {
-      "id": "Doctor.ru",
-      "name": "Doctor",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "education",
-        "lifestyle"
-      ],
-      "logo": "https://i.imgur.com/VNirxxn.png",
-      "website": "https://doc-tv.ru/"
-    },
-    {
       "id": "DoctorWhoClassic.us",
       "name": "Doctor Who Classic",
       "country": "US",
@@ -30308,19 +30093,6 @@
       "website": null
     },
     {
-      "id": "Drive.ru",
-      "name": "Drive",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "auto"
-      ],
-      "logo": "https://i.imgur.com/FnuwfSC.png",
-      "website": "http://tv-stream.ru/channels"
-    },
-    {
       "id": "DroneTV.us",
       "name": "DroneTV",
       "country": "US",
@@ -30479,19 +30251,6 @@
       "website": "https://www.streemfire.com/duckhuntingtv"
     },
     {
-      "id": "DuckTV.ro",
-      "name": "Duck TV",
-      "country": "RO",
-      "languages": [
-        "ron"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607",
-      "website": "https://www.ducktv.tv/"
-    },
-    {
       "id": "ducktv.sk",
       "name": "ducktv",
       "country": "SK",
@@ -30619,19 +30378,6 @@
       ],
       "logo": "https://i.imgur.com/dtrTfZC.png",
       "website": "https://dunyanews.tv/"
-    },
-    {
-      "id": "Dunyoboylab.uz",
-      "name": "Dunyo bo'ylab",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/KArB5U6.png",
-      "website": "https://www.mtrk.uz/uz/tv/dunyo/"
     },
     {
       "id": "DurangaldekoTelebista.es",
@@ -31538,6 +31284,19 @@
       ],
       "logo": "https://i.imgur.com/ZSktjGB.png",
       "website": "http://www.iglesiadelcamino.org/tv/"
+    },
+    {
+      "id": "ElCanalco.co",
+      "name": "ElCanal.co",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/gSZcZO5.png",
+      "website": "https://elcanal.co/"
     },
     {
       "id": "ElCentroTV.cl",
@@ -34408,19 +34167,6 @@
       "website": "https://farajadtv.com/"
     },
     {
-      "id": "FargonaMTRK.uz",
-      "name": "Farg'ona MTRK",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/RYjQOfo.jpeg",
-      "website": null
-    },
-    {
       "id": "FarmodaTV.iq",
       "name": "FarmodaTV",
       "country": "IQ",
@@ -35582,19 +35328,6 @@
       "website": "https://folx.network/folx-slovenija-music-television/"
     },
     {
-      "id": "FONMusic.ru",
-      "name": "FON Music",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/tXABQDE.png",
-      "website": "https://fonmusic.ru/"
-    },
-    {
       "id": "FonteTV.br",
       "name": "Fonte TV",
       "country": "BR",
@@ -36353,19 +36086,6 @@
       ],
       "logo": "https://i.imgur.com/YOr1Oac.png",
       "website": "https://www.facetas-deportivas.com.bo/facetas-tv-al-vuvo/"
-    },
-    {
-      "id": "FTV.uz",
-      "name": "FTV",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/7lpISyN.jpg",
-      "website": "https://www.uzreport.news/"
     },
     {
       "id": "FuboSportsNetwork.us",
@@ -37677,19 +37397,6 @@
       ],
       "logo": "https://i.imgur.com/br9TNG8.png",
       "website": "https://gitelevision.com/"
-    },
-    {
-      "id": "GlazamiTurista.ru",
-      "name": "Glazami Turista",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "travel"
-      ],
-      "logo": "https://i.imgur.com/GXJKWdy.png",
-      "website": "https://www.glazamiturista.ru/"
     },
     {
       "id": "Glendale11AZ.us",
@@ -41828,8 +41535,8 @@
       "website": "https://huda.tv/"
     },
     {
-      "id": "HuelvaConectaTV.es",
-      "name": "Huelva Conecta TV",
+      "id": "HuelvaTV.es",
+      "name": "Huelva TV",
       "country": "ES",
       "languages": [
         "spa"
@@ -41837,8 +41544,8 @@
       "categories": [
         "general"
       ],
-      "logo": "https://huelvaconecta.com/wp-content/uploads/2026/09/cropped-logoweb200x200.png",
-      "website": "https://huelvaconecta.com"
+      "logo": "https://i.imgur.com/hEnpvKj.png",
+      "website": "http://huelvatv.com/directo/"
     },
     {
       "id": "HuilaTV.co",
@@ -43337,17 +43044,6 @@
       ],
       "logo": "https://assets.antenaplay.ro/2026/05/07/aUyRzOHx0tkHM6SXjA9K.png",
       "website": "https://antenaplay.ro/live/in-puii-mei-live"
-    },
-    {
-      "id": "InsaytTV.ru",
-      "name": "Insayt TV",
-      "country": "RU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/slLuRel.png",
-      "website": "https://operators.1tvch.ru/channels/insait-tv"
     },
     {
       "id": "InsideCrime.us",
@@ -46178,6 +45874,19 @@
       "website": "https://www.kaludecolombia.com/kalu-tv"
     },
     {
+      "id": "KamemeTV.ke",
+      "name": "Kameme TV",
+      "country": "KE",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/z0yttDX.png",
+      "website": "https://www.kamemetv.co.ke/"
+    },
+    {
       "id": "Kan11.il",
       "name": "Kan 11",
       "country": "IL",
@@ -46661,19 +46370,6 @@
       ],
       "logo": "https://i.imgur.com/Q1PYwkZ.png",
       "website": "https://kapitaltv.ro/"
-    },
-    {
-      "id": "KapitanFantastika.ru",
-      "name": "Kapitan Fantastika",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/K3PSHiT.png",
-      "website": "http://kapitanfan.ru/"
     },
     {
       "id": "KaposTV.hu",
@@ -47571,19 +47267,6 @@
       "website": "https://www.nastroykino.ru/kinomiks/"
     },
     {
-      "id": "Kinopokaz.ru",
-      "name": "Kinopokaz",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/nNjMyAq.png",
-      "website": "http://www.kinopokaz.tv/"
-    },
-    {
       "id": "Kinopremyera.ru",
       "name": "Kinopremyera",
       "country": "RU",
@@ -47634,19 +47317,6 @@
       ],
       "logo": "https://i.imgur.com/ZRaWqxj.png",
       "website": "https://www.nastroykino.ru/kinosvidanie/"
-    },
-    {
-      "id": "Kinoteatr.uz",
-      "name": "Kinoteatr",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/emH1BgC.png",
-      "website": "https://www.mtrk.uz/uz/tv/kinoteatr/"
     },
     {
       "id": "KinoTV.ru",
@@ -48663,19 +48333,6 @@
       ],
       "logo": "https://i.imgur.com/l4oX0gf.png",
       "website": null
-    },
-    {
-      "id": "Kuhnya.ru",
-      "name": "Kuhnya",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "cooking"
-      ],
-      "logo": "https://cdn2.red-media.ru/wp-content/uploads/2016/08/Kuhnya-mediakit.png",
-      "website": "https://www.kuhnyatv.ru/"
     },
     {
       "id": "KulinarTV.ru",
@@ -52431,19 +52088,6 @@
       "website": "https://madani.tv/"
     },
     {
-      "id": "Madaniyatvamarifat.uz",
-      "name": "Madaniyat va ma'rifat",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/eeNLXCP.png",
-      "website": "https://www.mtrk.uz/uz/tv/madaniyat/"
-    },
-    {
       "id": "MadDogandMerrill.us",
       "name": "Mad Dog and Merrill",
       "country": "US",
@@ -52745,17 +52389,6 @@
       "website": "http://mahabad.irib.ir/tv"
     },
     {
-      "id": "Mahalla.uz",
-      "name": "Mahalla",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/GtABiJI.png",
-      "website": "https://www.mtrk.uz/uz/tv/mahalla/"
-    },
-    {
       "id": "MahaMovie.in",
       "name": "Maha Movie",
       "country": "IN",
@@ -52965,20 +52598,6 @@
       "website": "https://makkal.tv/"
     },
     {
-      "id": "MakonTV.uz",
-      "name": "Makon TV",
-      "country": "UZ",
-      "languages": [
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/vCc0ED1.png",
-      "website": "https://makon.tv/"
-    },
-    {
       "id": "MalaiMurasuTV.in",
       "name": "Malai Murasu TV",
       "country": "IN",
@@ -53016,19 +52635,6 @@
       ],
       "logo": "https://i.imgur.com/0Vzg2OR.png",
       "website": "https://malive.nl/"
-    },
-    {
-      "id": "Mama.ru",
-      "name": "Mama",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/kmMIjjf.png",
-      "website": "https://mama.tlum.ru/"
     },
     {
       "id": "ManaChurchOnline.pt",
@@ -55777,19 +55383,6 @@
       "website": "http://www.trkmillet.ru/"
     },
     {
-      "id": "Milliy.uz",
-      "name": "Milliy",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/v4FBm26.png",
-      "website": null
-    },
-    {
       "id": "MiMiTV.uz",
       "name": "MiMi TV",
       "country": "UZ",
@@ -55951,19 +55544,6 @@
       ],
       "logo": "https://i.imgur.com/AqWaJT8.png",
       "website": "https://mirtv.ru/"
-    },
-    {
-      "id": "Mir24.ru",
-      "name": "Mir 24",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/dj9c8Yd.png",
-      "website": "https://mir24.tv/"
     },
     {
       "id": "MiracleChannel.se",
@@ -56644,6 +56224,19 @@
       ],
       "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
       "website": "https://mojtv.wns.live/"
+    },
+    {
+      "id": "MolahitsTV.es",
+      "name": "Molahits TV",
+      "country": "ES",
+      "languages": [
+        "cat"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/FYcLtqT.png",
+      "website": "https://www.molatv.cat/"
     },
     {
       "id": "Moldova1.md",
@@ -58661,19 +58254,6 @@
       "website": "https://muz-tv.ru/"
     },
     {
-      "id": "MuzTVUzbekistan.uz",
-      "name": "Muz TV Uzbekistan",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://s8.vcdn.biz/static/f/6010782281/image.jpg",
-      "website": null
-    },
-    {
       "id": "Muzvar.ua",
       "name": "Muzvar",
       "country": "UA",
@@ -58713,20 +58293,6 @@
       "website": null
     },
     {
-      "id": "MuzykaPervogo.ru",
-      "name": "Muzyka Pervogo",
-      "country": "RU",
-      "languages": [
-        "rus",
-        "ukr"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/U0vKj3P.png",
-      "website": "https://www.muz1.tv/"
-    },
-    {
       "id": "MVSTV.mx",
       "name": "MVS TV",
       "country": "MX",
@@ -58751,19 +58317,6 @@
       ],
       "logo": "https://i.imgur.com/GjXfuSh.png",
       "website": null
-    },
-    {
-      "id": "MY5.uz",
-      "name": "MY5",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/bjlzu5k.png",
-      "website": "https://my5.media/"
     },
     {
       "id": "MyanmarInternationalTV.mm",
@@ -59321,19 +58874,6 @@
       "website": null
     },
     {
-      "id": "NasheNovoeKino.ru",
-      "name": "Nashe Novoe Kino",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/IOxIsPj.png",
-      "website": "https://www.nastroykino.ru/nashe-novoe-kino/"
-    },
-    {
       "id": "NashuaETV.us",
       "name": "Nashua ETV",
       "country": "US",
@@ -59703,32 +59243,6 @@
       ],
       "logo": "https://dominicanchannels.com/wp-content/uploads/navarrete.png",
       "website": "https://dominicanchannels.com/navarrete-television/"
-    },
-    {
-      "id": "Navo.uz",
-      "name": "Navo",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/7dZ64y9.png",
-      "website": "https://www.mtrk.uz/uz/tv/navo/"
-    },
-    {
-      "id": "NavoiyMTRK.uz",
-      "name": "Navoiy MTRK",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/qa4VlYh.png",
-      "website": null
     },
     {
       "id": "NaxatraNewsHindi.in",
@@ -61756,19 +61270,6 @@
       "website": "https://www.nickelodeon.pt/"
     },
     {
-      "id": "NickelodeonCIS.kz",
-      "name": "Nickelodeon CIS",
-      "country": "KZ",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/E84jnP8.png",
-      "website": null
-    },
-    {
       "id": "NickelodeonClasico.us",
       "name": "Nickelodeon Clasico",
       "country": "US",
@@ -61887,19 +61388,6 @@
       ],
       "logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png",
       "website": "https://pluto.tv/live-tv/nick-pluto-tv-ptv1/details"
-    },
-    {
-      "id": "NickJr.ru",
-      "name": "Nick Jr.",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
-      "website": "https://jr.nickelodeon.ru/"
     },
     {
       "id": "NickJrClub.de",
@@ -63843,19 +63331,6 @@
       "website": "https://pluto.tv/live-tv/numeros/details"
     },
     {
-      "id": "NurafshonTV.uz",
-      "name": "Nurafshon TV",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/MMdNyBU.jpeg",
-      "website": null
-    },
-    {
       "id": "NusantaraTV.id",
       "name": "Nusantara TV",
       "country": "ID",
@@ -64288,19 +63763,6 @@
       "website": null
     },
     {
-      "id": "Ohotnikirybolov.ru",
-      "name": "Ohotnik i rybolov",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "outdoor"
-      ],
-      "logo": "https://i.imgur.com/Bj1jI7F.png",
-      "website": "https://oirtv.ru/"
-    },
-    {
       "id": "OireachtasTV.ie",
       "name": "Oireachtas TV",
       "country": "IE",
@@ -64442,20 +63904,6 @@
       ],
       "logo": "https://i.imgur.com/NPbfgQC.png",
       "website": null
-    },
-    {
-      "id": "Okhotairybalka.ru",
-      "name": "Okhota i rybalka",
-      "country": "RU",
-      "languages": [
-        "eng",
-        "rus"
-      ],
-      "categories": [
-        "outdoor"
-      ],
-      "logo": "https://i.imgur.com/nZwBaeW.png",
-      "website": "http://ohotarybalka.tv/"
     },
     {
       "id": "OKKaiserslautern.de",
@@ -65094,20 +64542,6 @@
       ],
       "logo": "https://i.ibb.co/Jw0J5fnW/IMG-2509.png",
       "website": "https://vtvcab.vn"
-    },
-    {
-      "id": "Onda15TV.es",
-      "name": "Onda 15 TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music",
-        "news"
-      ],
-      "logo": "https://i.imgur.com/mUrZz9O.png",
-      "website": "https://onda15.es/radio/onlinetv"
     },
     {
       "id": "OndaAlgeciras.es",
@@ -66353,46 +65787,6 @@
       ],
       "logo": "https://oxygenmusic.hu/static/media/logo.png",
       "website": "https://oxygenmusic.hu"
-    },
-    {
-      "id": "Ozbekiston.uz",
-      "name": "O'zbekiston",
-      "country": "UZ",
-      "languages": [
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/QUIIhTD.png",
-      "website": "https://www.mtrk.uz/uz/tv/ozbekiston/"
-    },
-    {
-      "id": "Ozbekiston24.uz",
-      "name": "O'zbekiston 24",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/VRFhKbw.png",
-      "website": "http://uzbekistan24.uz/"
-    },
-    {
-      "id": "OzbekistonTarixi.uz",
-      "name": "O'zbekiston Tarixi",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://i.imgur.com/iTTd3Ir.png",
-      "website": "https://www.uztv.tv/channels/uzbekiston-tarix"
     },
     {
       "id": "OzonoTV.pe",
@@ -67731,19 +67125,6 @@
       "website": "http://pepperstv.com/"
     },
     {
-      "id": "Pequeradio.es",
-      "name": "Pequeradio",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/BNqZwxS.png",
-      "website": "https://www.pequeradio.es/"
-    },
-    {
       "id": "PequesTV.pe",
       "name": "Peques TV",
       "country": "PE",
@@ -68371,6 +67752,19 @@
       ],
       "logo": "https://i.imgur.com/hfXoJIY.png",
       "website": "http://www.lolotv.lv/"
+    },
+    {
+      "id": "PirineusTV.es",
+      "name": "Pirineus TV",
+      "country": "ES",
+      "languages": [
+        "cat"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/8b5znGY.png",
+      "website": "https://www.pirineustv.cat/"
     },
     {
       "id": "Pitaara.in",
@@ -73181,17 +72575,6 @@
       "website": "https://www.presumiendomexico.com.mx/"
     },
     {
-      "id": "Priklyucheniya.ru",
-      "name": "Priklyucheniya",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/qQ6pPPQ.png",
-      "website": "http://xn--e1afbgfnji0e9cp.tv/"
-    },
-    {
       "id": "Prima.ru",
       "name": "Prima",
       "country": "RU",
@@ -74243,19 +73626,6 @@
       "website": "https://www.qaf.tv/"
     },
     {
-      "id": "Qaraqalpaqstan.uz",
-      "name": "Qaraqalpaqstan",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/G3qrUJh.png",
-      "website": "https://www.uztv.tv/channels/qaraqalpaqstan"
-    },
-    {
       "id": "QatarTelevision.qa",
       "name": "Qatar Television",
       "country": "QA",
@@ -74319,21 +73689,6 @@
       ],
       "logo": "https://i.imgur.com/oI8g396.png",
       "website": "https://qazaqstan.tv/"
-    },
-    {
-      "id": "QazaqstanInternational.kz",
-      "name": "Qazaqstan International",
-      "country": "KZ",
-      "languages": [
-        "eng",
-        "kaz",
-        "rus"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=",
-      "website": "https://qazaqstan.tv/live"
     },
     {
       "id": "QazSport.kz",
@@ -78257,19 +77612,6 @@
       "website": "https://remontytv.pl/"
     },
     {
-      "id": "RenessansTV.uz",
-      "name": "Renessans TV",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/cVlcqCX.png",
-      "website": null
-    },
-    {
       "id": "Rengoni.in",
       "name": "Rengoni",
       "country": "IN",
@@ -78529,19 +77871,6 @@
       "categories": [],
       "logo": "https://upload.wikimedia.org/wikipedia/it/d/df/Logo_Rete_Veneta.png",
       "website": null
-    },
-    {
-      "id": "Retro.ru",
-      "name": "Retro",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "classic"
-      ],
-      "logo": "https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/69.png",
-      "website": "https://tv-stream.ru/tv/retro"
     },
     {
       "id": "RetroCartoon.br",
@@ -79423,19 +78752,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/XwCeHlC.png",
       "website": "https://rodja.tv/"
-    },
-    {
-      "id": "RodnoeKino.ru",
-      "name": "Rodnoe Kino",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/H70LxoZ.png",
-      "website": "https://www.nastroykino.ru/rodnoe-kino/"
     },
     {
       "id": "RojavaTV.sy",
@@ -81421,19 +80737,6 @@
       "website": null
     },
     {
-      "id": "Ryzhiy.ru",
-      "name": "Ryzhiy",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/acrU2IE.png",
-      "website": "http://www.ryzhiy.tv/"
-    },
-    {
       "id": "S1.ru",
       "name": "S1",
       "country": "RU",
@@ -82000,6 +81303,19 @@
       ],
       "logo": "https://i.imgur.com/3IhYd7G.jpg",
       "website": "https://salsagordatelevision.blogspot.com/"
+    },
+    {
+      "id": "SalsaLatinaFM.co",
+      "name": "Salsa Latina FM",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/uDJPCju.png",
+      "website": "https://salsalatinafm.com/"
     },
     {
       "id": "SalTelevision.es",
@@ -82805,6 +82121,19 @@
       "categories": [],
       "logo": "https://i.imgur.com/cKQIK4i.png",
       "website": "https://www.sat7turk.com/"
+    },
+    {
+      "id": "SatelCanal4.co",
+      "name": "Satel Canal 4",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/DCBjzd6.png",
+      "website": "https://satelcanal4.com/"
     },
     {
       "id": "SathiyamTV.in",
@@ -83779,31 +83108,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/sTOQLYl.png",
       "website": "http://trksever.ru/"
-    },
-    {
-      "id": "SevillaFCTV.es",
-      "name": "Sevilla FC TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/yujGVbm.png",
-      "website": null
-    },
-    {
-      "id": "SevimliTV.uz",
-      "name": "Sevimli TV",
-      "country": "UZ",
-      "languages": [
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "family"
-      ],
-      "logo": "https://i.imgur.com/iMwzRlr.png",
-      "website": "https://www.sevimlitv.uz/"
     },
     {
       "id": "Sextavision.cl",
@@ -85657,17 +84961,6 @@
       "website": "http://www.corporacionsolar.com/"
     },
     {
-      "id": "SolidariaTV.es",
-      "name": "Solidaria TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/Bgm2iZY.png",
-      "website": null
-    },
-    {
       "id": "SoliveTV.ar",
       "name": "Solive TV",
       "country": "AR",
@@ -86903,19 +86196,6 @@
       ],
       "logo": "https://i.imgur.com/ORCu0w0.png",
       "website": "https://www.utrk.kg/kg/live/tv?channel=51"
-    },
-    {
-      "id": "Sport.uz",
-      "name": "Sport",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/2WJE9CM.png",
-      "website": "https://www.mtrk.uz/uz/tv/sport/"
     },
     {
       "id": "Sport1.de",
@@ -90329,20 +89609,6 @@
       "website": "https://www.tarangplus.in/all-channels/tarang-tv"
     },
     {
-      "id": "TaraqqiyotTV.uz",
-      "name": "Taraqqiyot TV",
-      "country": "UZ",
-      "languages": [
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/V3rtPEl.jpg",
-      "website": "https://taraqqiyot.tv/"
-    },
-    {
       "id": "TaraTV.in",
       "name": "Tara TV",
       "country": "IN",
@@ -91133,6 +90399,19 @@
       "website": "https://www.teleamazonas.com/"
     },
     {
+      "id": "TeleAndes.co",
+      "name": "TeleAndes",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/0kZrwD3.png",
+      "website": "https://teleandes.co/"
+    },
+    {
       "id": "Teleangol.cl",
       "name": "Teleangol",
       "country": "CL",
@@ -91236,6 +90515,19 @@
       ],
       "logo": "https://i.imgur.com/YDE4Jsi.jpg",
       "website": null
+    },
+    {
+      "id": "Telebolivar.co",
+      "name": "Telebolivar",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/dYhnVoV.png",
+      "website": "https://www.telebolivar.com.co"
     },
     {
       "id": "TeleBoston.us",
@@ -92419,6 +91711,19 @@
       "website": null
     },
     {
+      "id": "Telepetroleo.co",
+      "name": "Telepetroleo",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/lvlzOCs.png",
+      "website": "https://telepetroleo.com/"
+    },
+    {
       "id": "TelePeyi.gf",
       "name": "Tele Peyi",
       "country": "GF",
@@ -92740,6 +92045,19 @@
       ],
       "logo": "https://i.imgur.com/E3ZVcJ3.png",
       "website": "https://www.telestense.it/"
+    },
+    {
+      "id": "TeleSucre.co",
+      "name": "TeleSucre",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/ho52xUP.jpeg",
+      "website": "https://telesucre.com/"
     },
     {
       "id": "TelesudTrapani.it",
@@ -96086,19 +95404,6 @@
       "website": "https://pluto.tv/en/live-tv/tosh-1"
     },
     {
-      "id": "Toshkent.uz",
-      "name": "Toshkent",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/Z9R4nZg.png",
-      "website": "https://www.mtrk.uz/uz/tv/toshkent/"
-    },
-    {
       "id": "TotalBhakti.in",
       "name": "Total Bhakti",
       "country": "IN",
@@ -96299,6 +95604,17 @@
       ],
       "logo": "https://i.ibb.co/fQrBY1M/tr24-telepack.jpg",
       "website": null
+    },
+    {
+      "id": "TrabzonBuyuksehirBelediyesiTV.tr",
+      "name": "Trabzon Buyuksehir Belediyesi TV",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [],
+      "logo": "https://tbbweb.tv/img/logo.png",
+      "website": "https://tbbweb.tv/"
     },
     {
       "id": "TraceBrazuca.fr",
@@ -99085,17 +98401,6 @@
       "website": "http://cetv.sk/"
     },
     {
-      "id": "TVCentrInternational.ru",
-      "name": "TV Centr International",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/tsCOnBW.png",
-      "website": "http://www.tvc.ru/"
-    },
-    {
       "id": "TVCentro272HD.hn",
       "name": "TV Centro 27.2 HD",
       "country": "HN",
@@ -99953,17 +99258,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/8PErNBT.png",
       "website": "https://www.redemassa.com.br/"
-    },
-    {
-      "id": "TVHellin.es",
-      "name": "TV Hellin",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://televisionhellin.com/wp-content/uploads/2021/08/logotipo-tvhellinonline.png",
-      "website": "https://televisionhellin.com/tv-en-directo/"
     },
     {
       "id": "TVHigueyDigital.do",
@@ -101024,6 +100318,19 @@
       "categories": [],
       "logo": "https://i.imgur.com/mQo8yWQ.png",
       "website": "https://www.tvnet.com.tr/"
+    },
+    {
+      "id": "TVNGlobal.co",
+      "name": "TVN Global",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/1TcZUzH.png",
+      "website": "http://tvnglobal.tv/"
     },
     {
       "id": "TVNiksic.me",
@@ -104283,17 +103590,6 @@
       "website": "https://www.urolatelebista.com/"
     },
     {
-      "id": "Usadba.ru",
-      "name": "Usadba",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/mf13haG.png",
-      "website": "http://usadba.tv/"
-    },
-    {
       "id": "USANetworkLatinAmerica.us",
       "name": "USA Network Latin America",
       "country": "US",
@@ -104496,21 +103792,6 @@
       ],
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3918-294x165-FFFFFF.jpg",
       "website": "https://www.vivalivetv.com/channel/uva-tv"
-    },
-    {
-      "id": "UzReportTV.uz",
-      "name": "UzReport TV",
-      "country": "UZ",
-      "languages": [
-        "eng",
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/Bch2RHc.jpg",
-      "website": "https://uzreport.news/"
     },
     {
       "id": "V6News.in",
@@ -105206,6 +104487,17 @@
       "website": "https://www.venevisionplay.com/"
     },
     {
+      "id": "VentdelnordTV.es",
+      "name": "Ventdelnord TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/6sUkVOd.png",
+      "website": "https://www.ventdelnord.tv/"
+    },
+    {
       "id": "VenusMedia.py",
       "name": "Venus Media",
       "country": "PY",
@@ -105217,6 +104509,19 @@
       ],
       "logo": "https://i.imgur.com/XwmUbfp.png",
       "website": "https://www.venus.com.py/"
+    },
+    {
+      "id": "VeoTelevision.co",
+      "name": "Veo Television",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/9tZae88.png",
+      "website": "https://veotelevision.webnode.com.co/"
     },
     {
       "id": "VepacoTV.ve",
@@ -105589,20 +104894,6 @@
       "website": null
     },
     {
-      "id": "ViasatExplore.ro",
-      "name": "Viasat Explore",
-      "country": "RO",
-      "languages": [
-        "eng",
-        "ron"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
-      "website": "https://viasatexplore.ro"
-    },
-    {
       "id": "ViasatExploreClassic.pl",
       "name": "Viasat Explore Classic",
       "country": "PL",
@@ -105612,20 +104903,6 @@
       "categories": [],
       "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/1f51bd5f-5c9a-486d-8720-800de7f73129-width200-quality90.jpeg",
       "website": "https://www.rakuten.tv/"
-    },
-    {
-      "id": "ViasatHistory.ro",
-      "name": "Viasat History",
-      "country": "RO",
-      "languages": [
-        "eng",
-        "ron"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
-      "website": "https://viasathistory.ro"
     },
     {
       "id": "ViasatKino.ro",
@@ -105640,20 +104917,6 @@
       ],
       "logo": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",
       "website": "https://viasatkino.ro/"
-    },
-    {
-      "id": "ViasatNature.ro",
-      "name": "Viasat Nature",
-      "country": "RO",
-      "languages": [
-        "eng",
-        "ron"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
-      "website": "https://viasatnature.ro"
     },
     {
       "id": "viaTelePaese.fr",
@@ -109096,19 +108359,6 @@
       "website": "https://pluto.tv/en/live-tv/yo-mtv"
     },
     {
-      "id": "Yoshlar.uz",
-      "name": "Yoshlar",
-      "country": "UZ",
-      "languages": [
-        "uzb"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/s4xfUSx.png",
-      "website": "https://www.mtrk.uz/uz/tv/yoshlar/"
-    },
-    {
       "id": "YouDotGov.us",
       "name": "YouDotGov",
       "country": "US",
@@ -109408,17 +108658,6 @@
       "website": "http://www.zabbtv.com/"
     },
     {
-      "id": "ZagorodnayaZhizn.ru",
-      "name": "Zagorodnaya Zhizn",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/RoYd5pz.png",
-      "website": "https://www.zagorod-tv.ru/"
-    },
-    {
       "id": "ZagrosTV.iq",
       "name": "Zagros TV",
       "country": "IQ",
@@ -109659,19 +108898,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/1JIIGgL.png",
       "website": "https://www.zdf.de/sender/zdfneo"
-    },
-    {
-      "id": "ZdorovoeTV.ru",
-      "name": "Zdorovoe TV",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [
-        "lifestyle"
-      ],
-      "logo": "https://i.imgur.com/jedtE5l.png",
-      "website": "https://zdorovoetv.ru/"
     },
     {
       "id": "ZeceTV.ro",
@@ -110110,17 +109336,6 @@
       "website": "http://www.zjstv.com/"
     },
     {
-      "id": "ZhivayaPlaneta.ru",
-      "name": "Zhivaya Planeta",
-      "country": "RU",
-      "languages": [
-        "rus"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/onNv1tM.png",
-      "website": "https://moya-planeta.ru/tv?channel=live-planet"
-    },
-    {
       "id": "Zhivi.ru",
       "name": "Zhivi!",
       "country": "RU",
@@ -110365,21 +109580,6 @@
       "categories": [],
       "logo": "https://tv-stream.ru/uploads/Zoopark_300h300_zelenyj_vert_0f85755619.svg",
       "website": "http://telekanalzoopark.ru/"
-    },
-    {
-      "id": "ZorTV.uz",
-      "name": "Zo'r TV",
-      "country": "UZ",
-      "languages": [
-        "rus",
-        "uzb"
-      ],
-      "categories": [
-        "entertainment",
-        "music"
-      ],
-      "logo": "https://i.imgur.com/NuzyhVM.png",
-      "website": "https://zortv.uz/"
     },
     {
       "id": "ZouglaTV.gr",
