@@ -1535,19 +1535,6 @@
       "website": "https://www.yirmidort.tv/"
     },
     {
-      "id": "28kanala.es",
-      "name": "28 kanala",
-      "country": "ES",
-      "languages": [
-        "eus"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/DyvK28q.png",
-      "website": "https://28kanala.eus/"
-    },
-    {
       "id": "2900Happiness.se",
       "name": "2900 Happiness",
       "country": "SE",
@@ -4313,7 +4300,7 @@
         "religious"
       ],
       "logo": "https://cdn.m3u.cl/logo/1638_ADA_TV.png",
-      "website": null
+      "website": "https://alasdeaguilalota.com/tv/"
     },
     {
       "id": "AdaTV.cy",
@@ -4873,7 +4860,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/geVZYUA.png",
       "website": "https://afortunadastv.com/"
     },
@@ -5228,7 +5217,7 @@
         "outdoor"
       ],
       "logo": "https://i.imgur.com/1uLGa3w.png",
-      "website": "http://agrotv.pe/"
+      "website": "https://teleagrotv.com/"
     },
     {
       "id": "AgroTV.ro",
@@ -5362,19 +5351,6 @@
       ],
       "logo": "https://i.imgur.com/dyJyuXc.png",
       "website": "https://www.ahoratv.com/"
-    },
-    {
-      "id": "AhoraTV.es",
-      "name": "Ahora TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/pJjzVb2.png",
-      "website": "https://www.ahoratelevision.es/"
     },
     {
       "id": "AhsanTV.id",
@@ -6004,19 +5980,6 @@
       ],
       "logo": "https://i.imgur.com/qPRQZMI.png",
       "website": "https://alephnews.ro/"
-    },
-    {
-      "id": "AlertaBogota.co",
-      "name": "Alerta Bogota",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://static.mytuner.mobi/media/tvos_radios/664/fantastica-bogota-1044-fm.953b1280.png",
-      "website": "https://alerta.com.co/"
     },
     {
       "id": "AlerteaMalibu.us",
@@ -7444,17 +7407,17 @@
       "website": "https://alzahra.tv/"
     },
     {
-      "id": "AmagaTelevision.co",
-      "name": "Amaga Television",
-      "country": "CO",
+      "id": "AlzargaTV.sd",
+      "name": "Alzarga TV",
+      "country": "SD",
       "languages": [
-        "spa"
+        "ara"
       ],
       "categories": [
-        "general"
+        "news"
       ],
-      "logo": "https://i.imgur.com/hvpbfzG.png",
-      "website": "https://amagatelevision.com/"
+      "logo": "https://i.imgur.com/aMxID9Q.png",
+      "website": "https://alzargatv.com/"
     },
     {
       "id": "AmaniTV.sn",
@@ -7651,58 +7614,6 @@
       ],
       "logo": "https://i.imgur.com/dnnwFvd.png",
       "website": "https://amenuveve.online/"
-    },
-    {
-      "id": "AmericaEstereoGuayaquil.ec",
-      "name": "America Estereo Guayaquil",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/gUqKymM.png",
-      "website": "https://www.americaestereo.com/"
-    },
-    {
-      "id": "AmericaEstereoIbarra.ec",
-      "name": "America Estereo Ibarra",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/gUqKymM.png",
-      "website": "https://www.americaestereo.com/"
-    },
-    {
-      "id": "AmericaEstereoQuito.ec",
-      "name": "America Estereo Quito",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/gUqKymM.png",
-      "website": "https://www.americaestereo.com/"
-    },
-    {
-      "id": "AmericaEstereoTulcan.ec",
-      "name": "America Estereo Tulcan",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/gUqKymM.png",
-      "website": "https://www.americaestereo.com/"
     },
     {
       "id": "AmericaInternacional.pe",
@@ -8728,17 +8639,6 @@
       "website": "http://www.antenatele.com.mx/"
     },
     {
-      "id": "AntenaUnoRadiovideo.ec",
-      "name": "Antena Uno Radiovideo",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/PCN6iZJ.png",
-      "website": "https://www.antenauno.com/"
-    },
-    {
       "id": "ANTENNA2000sMovies.ru",
       "name": "ANTENNA 2000s Movies",
       "country": "RU",
@@ -9511,19 +9411,6 @@
       ],
       "logo": "https://i.imgur.com/csKl1z6.png",
       "website": "http://aktobetv.kz/"
-    },
-    {
-      "id": "ArabiTV.es",
-      "name": "Arabi TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png",
-      "website": "https://www.arabitv.es/"
     },
     {
       "id": "AradanaTV.in",
@@ -11584,7 +11471,7 @@
         "general"
       ],
       "logo": "https://i.imgur.com/DmdBf9S.png",
-      "website": "https://www.aysen.tv/"
+      "website": "https://www.aysentv.cl/"
     },
     {
       "id": "AyushNextCommunicationNetwork.in",
@@ -13609,7 +13496,9 @@
       "languages": [
         "cat"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png",
       "website": "http://beteve.cat/"
     },
@@ -16443,19 +16332,6 @@
       "website": "http://www.cadenaa.tv/"
     },
     {
-      "id": "CadenaElite.es",
-      "name": "Cadena Elite",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/3yeGDTP.png",
-      "website": "https://www.cadenaelite.es/"
-    },
-    {
       "id": "CadenaTV.pe",
       "name": "Cadena TV",
       "country": "PE",
@@ -16874,7 +16750,9 @@
       "languages": [
         "cat"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/ojQ6wzX.png",
       "website": "https://www.canal10.cat/"
     },
@@ -17170,19 +17048,6 @@
       "website": "https://www.canal13mexico.com/"
     },
     {
-      "id": "Canal14Codazzi.co",
-      "name": "Canal 14 Codazzi",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/wNSUMhJ.png",
-      "website": "http://www.canal14codazzi.co/"
-    },
-    {
       "id": "Canal14ValleAltoTelevision.bo",
       "name": "Canal 14 Valle Alto Television",
       "country": "BO",
@@ -17354,17 +17219,6 @@
       ],
       "categories": [],
       "logo": "https://i.imgur.com/7igGMwH.png",
-      "website": null
-    },
-    {
-      "id": "Canal25TV.es",
-      "name": "Canal 25 TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/p6YA5k0.png",
       "website": null
     },
     {
@@ -17576,7 +17430,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Logo_Canal_33_Madrid_2025.jpg/960px-Logo_Canal_33_Madrid_2025.jpg",
       "website": null
     },
@@ -17704,15 +17560,18 @@
       "website": "https://canal44.com/"
     },
     {
-      "id": "Canal45.es",
-      "name": "Canal 45",
+      "id": "Canal4Catalunya.es",
+      "name": "Canal 4 Catalunya",
       "country": "ES",
       "languages": [
+        "cat",
         "spa"
       ],
-      "categories": [],
-      "logo": "https://i.imgur.com/yEfSnGt.png",
-      "website": "https://www.canal45tv.com/"
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/tQh8C3s.png",
+      "website": "https://www.grup4.com/?page_id=14675&lang=ca"
     },
     {
       "id": "Canal4Esquel.ar",
@@ -17737,13 +17596,29 @@
       "website": "https://www.elcuatro.com/"
     },
     {
+      "id": "Canal4Mallorca.es",
+      "name": "Canal 4 Mallorca",
+      "country": "ES",
+      "languages": [
+        "cat",
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/tQh8C3s.png",
+      "website": "https://www.grup4.com/?page_id=14505"
+    },
+    {
       "id": "Canal4ManchaCentro.es",
       "name": "Canal 4 Mancha Centro",
       "country": "ES",
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/t3O3O9M.png",
       "website": "https://villarrobledonoticias.com/canal-4-mancha/"
     },
@@ -17802,7 +17677,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/Egymir4.png",
       "website": "https://www.canal4tenerife.tv/"
     },
@@ -17844,15 +17721,17 @@
       "website": "https://cn51hn.com/"
     },
     {
-      "id": "Canal56.es",
-      "name": "Canal 56",
-      "country": "ES",
+      "id": "Canal55TelemoriscoTV.co",
+      "name": "Canal 55 Telemorisco TV",
+      "country": "CO",
       "languages": [
         "spa"
       ],
-      "categories": [],
-      "logo": "https://i.imgur.com/pwRVbCz.png",
-      "website": "https://canal56.com/"
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/9BwZyhM.jpg",
+      "website": "https://55telemoriscotv.com/"
     },
     {
       "id": "Canal5DelPueblo.ar",
@@ -18463,17 +18342,6 @@
       "website": "https://canalcoin.com/tv-directo/"
     },
     {
-      "id": "CanalCosta.es",
-      "name": "CanalCosta",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/ap4FmYb.png",
-      "website": "https://www.canalcostatv.es/"
-    },
-    {
       "id": "CanalCvision.ni",
       "name": "Canal Cvision",
       "country": "NI",
@@ -18545,7 +18413,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "religious"
+      ],
       "logo": "https://i.imgur.com/uWhVKL3.png",
       "website": null
     },
@@ -18595,7 +18465,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/0WrKIxm.png",
       "website": "http://www.canaldonana.com/"
     },
@@ -18937,19 +18809,6 @@
       ],
       "logo": "https://i.imgur.com/puOrL7B.jpg",
       "website": "https://canalmultivision.com/"
-    },
-    {
-      "id": "CanalMundoVision.co",
-      "name": "Canal Mundo Vision",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/zRqfJuj.png",
-      "website": "https://www.canalmundovision.com/"
     },
     {
       "id": "CanalNets.co",
@@ -19679,19 +19538,6 @@
       ],
       "logo": "https://i.imgur.com/EICHpGd.png",
       "website": "https://www.capitaltvhd.com/"
-    },
-    {
-      "id": "CaprichoTV.ec",
-      "name": "Capricho TV",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/eUoj9bG.png",
-      "website": "https://www.caprichotvradio.com/"
     },
     {
       "id": "CapuchinTV.ke",
@@ -20453,7 +20299,7 @@
       "name": "CBS en espanol",
       "country": "US",
       "languages": [
-        "eng"
+        "spa"
       ],
       "categories": [
         "entertainment"
@@ -20982,7 +20828,7 @@
         "entertainment",
         "music"
       ],
-      "logo": "https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png",
+      "logo": "https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png",
       "website": "https://phil.rocks/celeb-tv-uk/"
     },
     {
@@ -22502,7 +22348,7 @@
       "name": "Cine en espanol",
       "country": "US",
       "languages": [
-        "eng"
+        "spa"
       ],
       "categories": [
         "entertainment"
@@ -24451,7 +24297,7 @@
         "entertainment"
       ],
       "logo": "https://i.imgur.com/CnAc7jU.png",
-      "website": "https://canalesdominicanos.live/coco-tv/"
+      "website": "http://www.cocotvdigital.com/"
     },
     {
       "id": "CodeFashionTV.bg",
@@ -25501,19 +25347,6 @@
       "website": "https://coosmovision.com/"
     },
     {
-      "id": "CostaNoroesteTV.es",
-      "name": "Costa Noroeste TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/iM9AN6Z.png",
-      "website": "https://costanoroestetv.net/"
-    },
-    {
       "id": "CostaRicaChannel.cr",
       "name": "Costa Rica Channel",
       "country": "CR",
@@ -26067,7 +25900,7 @@
       "name": "CSI: Miami en espanol",
       "country": "US",
       "languages": [
-        "eng"
+        "spa"
       ],
       "categories": [
         "entertainment"
@@ -26093,7 +25926,7 @@
       "name": "CSI: NY en espanol",
       "country": "US",
       "languages": [
-        "eng"
+        "spa"
       ],
       "categories": [
         "entertainment"
@@ -26356,6 +26189,19 @@
       ],
       "logo": "https://i.imgur.com/gJ9eMaG.png",
       "website": "https://www.autentic.com/117/Channels.htm#curiosity_now"
+    },
+    {
+      "id": "CuriquingueTV.ec",
+      "name": "Curiquingue TV",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/oukGx28.png",
+      "website": "https://curiquinguetv.com/"
     },
     {
       "id": "CurrentTimeTV.cz",
@@ -30994,19 +30840,6 @@
       "website": "https://ecuadortv.ec/"
     },
     {
-      "id": "EcuaMundoRadioTV.ec",
-      "name": "EcuaMundo Radio TV",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/EMe5oWn.jpg",
-      "website": "https://ecuamundoradiotv.com/"
-    },
-    {
       "id": "EcuaStereoRadioTV.ec",
       "name": "Ecua Stereo Radio TV",
       "country": "EC",
@@ -31331,7 +31164,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/tjI0dLx.png",
       "website": null
     },
@@ -31685,6 +31520,19 @@
       "website": "https://www.elsietetv.com.ar/"
     },
     {
+      "id": "ElSolNetworkTV.ec",
+      "name": "El Sol Network TV",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/TIH3zlP.png",
+      "website": "https://elsolnetworktv.com/"
+    },
+    {
       "id": "ElSonorense.mx",
       "name": "El Sonorense",
       "country": "MX",
@@ -31839,19 +31687,6 @@
       ],
       "logo": "https://i.imgur.com/I9ChVMD.png",
       "website": "https://radiotrujillohn.com/"
-    },
-    {
-      "id": "EmisoraComunitaria1041FM.co",
-      "name": "Emisora Comunitaria 104.1 FM",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/SQ79Wsb.png",
-      "website": "https://104florencia.co/"
     },
     {
       "id": "EMITV.ro",
@@ -32700,7 +32535,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/rMAB720.png",
       "website": "https://television.estepona.es/tvendirecto/"
     },
@@ -34632,19 +34469,6 @@
       "website": "http://www.fieritv.com"
     },
     {
-      "id": "FiestaTV.co",
-      "name": "Fiesta TV",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/42wImV2.png",
-      "website": "https://www.fiestafm.com.co/fiestatv/"
-    },
-    {
       "id": "FIFAPlus.uk",
       "name": "FIFA+",
       "country": "UK",
@@ -34905,7 +34729,7 @@
         "movies"
       ],
       "logo": "https://i.imgur.com/sSoRvGz.png",
-      "website": "http://www.digi-film.ro/"
+      "website": "https://www.filmnow.ro/"
     },
     {
       "id": "FilmRiseAnime.us",
@@ -35211,19 +35035,6 @@
       "website": "https://www.radiofmitalia.it/"
     },
     {
-      "id": "FMMundo.ec",
-      "name": "FM Mundo",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/1nNnYQO.png",
-      "website": "https://fmmundo.com/fm-mundo-live/"
-    },
-    {
       "id": "FMPlusTV.cl",
       "name": "FM Plus TV",
       "country": "CL",
@@ -35414,9 +35225,11 @@
       "languages": [
         "heb"
       ],
-      "categories": [],
+      "categories": [
+        "cooking"
+      ],
       "logo": "https://images.open-epg.com/18748363.png",
-      "website": null
+      "website": "https://foody.co.il/"
     },
     {
       "id": "ForensicFiles.us",
@@ -36362,6 +36175,19 @@
       ],
       "logo": "https://static.wikia.nocookie.net/logopedia/images/d/db/Galaxy4_2026.svg/revision/latest?cb=20260903131001",
       "website": "https://galaxy4.network4.hu/"
+    },
+    {
+      "id": "GalaxyTV.ng",
+      "name": "Galaxy TV",
+      "country": "NG",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/BV0JuyX.png",
+      "website": "https://www.galaxytvonline.com/"
     },
     {
       "id": "GaliciaTVEuropa.es",
@@ -37794,7 +37620,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/eaLIJzK.png",
       "website": "https://goiena.eus/"
     },
@@ -39827,19 +39655,6 @@
       ],
       "logo": "https://i.imgur.com/EjjzjF9.png",
       "website": "https://pluto.tv/en/live-tv/helene-et-les-garcons-fr"
-    },
-    {
-      "id": "HeliconiaRadioTV.co",
-      "name": "Heliconia Radio TV",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/AJ182BG.png",
-      "website": "https://heliconiaradio.com/"
     },
     {
       "id": "HellenicParliamentTV.gr",
@@ -41933,7 +41748,6 @@
       "name": "Ici Radio-Canada Tele",
       "country": "CA",
       "languages": [
-        "eng",
         "fra"
       ],
       "categories": [],
@@ -42371,19 +42185,6 @@
       "website": "https://imaitv.com/"
     },
     {
-      "id": "ImamHusseinTV1.iq",
-      "name": "Imam Hussein TV 1",
-      "country": "IQ",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/pDdUvz7.png",
-      "website": "https://imamhussein1.tv/"
-    },
-    {
       "id": "ImamHusseinTV2.iq",
       "name": "Imam Hussein TV 2",
       "country": "IQ",
@@ -42434,19 +42235,6 @@
       ],
       "logo": "https://i.imgur.com/Vo6cEYi.png",
       "website": "https://iman-tv.com/"
-    },
-    {
-      "id": "ImasTV.es",
-      "name": "Imas TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/a9hgTmM.png",
-      "website": "http://imastv.es/ver-imastv-en-directo"
     },
     {
       "id": "ImediTV.ge",
@@ -43135,19 +42923,6 @@
       ],
       "logo": "https://i.imgur.com/ulSkAjZ.png",
       "website": "https://www.interalmeria.tv/directo/"
-    },
-    {
-      "id": "IntercomarcalTV.es",
-      "name": "Intercomarcal TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/KLPSnAT.png",
-      "website": "https://www.intercomarcal.com/"
     },
     {
       "id": "IntermediaTV.ro",
@@ -46190,7 +45965,8 @@
       "name": "Kanal D2",
       "country": "RO",
       "languages": [
-        "rom"
+        "rom",
+        "ron"
       ],
       "categories": [],
       "logo": "https://i.imgur.com/0SMSIm9.png",
@@ -48967,19 +48743,6 @@
       "website": "https://dominicanchannels.com/laguna-tv/"
     },
     {
-      "id": "LaHermandadSalsera.co",
-      "name": "La Hermandad Salsera",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/7Wlt6bc.png",
-      "website": "https://lahermandadsalsera.com/"
-    },
-    {
       "id": "LaHoraTV.do",
       "name": "La Hora TV",
       "country": "DO",
@@ -49004,19 +48767,6 @@
       ],
       "logo": "https://i.imgur.com/bQfQeEA.jpeg",
       "website": "https://lahorenews.tv/"
-    },
-    {
-      "id": "LaKalle.co",
-      "name": "La Kalle",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",
-      "website": "https://lakalle.bluradio.com/"
     },
     {
       "id": "LakeFrontTV.us",
@@ -49160,19 +48910,6 @@
       "website": "https://ltv.com.lb/"
     },
     {
-      "id": "LancelotTV.es",
-      "name": "Lancelot TV",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/RlzVIJP.png",
-      "website": "https://www.lancelot.tv/"
-    },
-    {
       "id": "LandleTV.at",
       "name": "Landle TV",
       "country": "AT",
@@ -49261,19 +48998,6 @@
       ],
       "logo": "https://i.imgur.com/WExojSG.png",
       "website": "https://www.lanuestra.cl/"
-    },
-    {
-      "id": "LaNuevaRadioTV977.ec",
-      "name": "La Nueva Radio TV 97.7",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/19FN4Lp.png",
-      "website": "http://www.lanuevaradiotv.com/"
     },
     {
       "id": "LaNuovaTV.it",
@@ -51416,7 +51140,7 @@
       "name": "Love Nature en Espanol",
       "country": "US",
       "languages": [
-        "eng"
+        "spa"
       ],
       "categories": [],
       "logo": "https://i.imgur.com/7uNdcWB.png",
@@ -52506,6 +52230,19 @@
       "website": "https://www.maimontv.com/"
     },
     {
+      "id": "MajestadTelevision.ec",
+      "name": "Majestad Television",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/d1GWRnm.png",
+      "website": "https://majestadtv.ec/"
+    },
+    {
       "id": "MajestadTV.us",
       "name": "Majestad TV",
       "country": "US",
@@ -53305,19 +53042,6 @@
       ],
       "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
       "website": "https://masnetworktv.blogspot.com/"
-    },
-    {
-      "id": "MasNorteTV.co",
-      "name": "Mas Norte TV",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/NmsWlj6.jpeg",
-      "website": "https://arnoproducciones.com/"
     },
     {
       "id": "MasNoticiasTelevision.hn",
@@ -54539,7 +54263,6 @@
       "name": "Mega TV",
       "country": "US",
       "languages": [
-        "eng",
         "spa"
       ],
       "categories": [
@@ -54677,6 +54400,19 @@
       ],
       "logo": "https://i.imgur.com/J8omcNz.png",
       "website": "https://melody-fm.com/"
+    },
+    {
+      "id": "MelRadioTV.ec",
+      "name": "Mel Radio TV",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/uu8Clh2.png",
+      "website": "https://melradioytv.com/"
     },
     {
       "id": "MeltemTV.tr",
@@ -55034,6 +54770,19 @@
       "website": null
     },
     {
+      "id": "MGGTV.fr",
+      "name": "MGG TV",
+      "country": "FR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/TFXXcIB.png",
+      "website": "https://www.millenium.gg/"
+    },
+    {
       "id": "MGITV.id",
       "name": "MGI TV",
       "country": "ID",
@@ -55355,6 +55104,19 @@
       ],
       "logo": "https://i.imgur.com/TG1T5Oh.png",
       "website": "https://www.milenio.com/mileniotv"
+    },
+    {
+      "id": "MileniumTvi.ec",
+      "name": "Milenium Tvi",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/5aj9LXp.jpeg",
+      "website": "https://mileniumtvi.com/"
     },
     {
       "id": "Millenium109FM.pe",
@@ -61003,19 +60765,6 @@
       "website": "https://crichurch.org/"
     },
     {
-      "id": "NexoTV.co",
-      "name": "Nexo TV",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/tkEFZWo.png",
-      "website": "https://nexotv.com.co/"
-    },
-    {
       "id": "NextHD.py",
       "name": "Next HD",
       "country": "PY",
@@ -61080,19 +60829,6 @@
       ],
       "logo": "https://i.imgur.com/mPGtwAP.png",
       "website": "https://pluto.tv/en/live-tv/nfl-channel"
-    },
-    {
-      "id": "NFLNetwork.us",
-      "name": "NFL Network",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-      "website": "https://www.nfl.com/network"
     },
     {
       "id": "NGFederal.ar",
@@ -61313,7 +61049,7 @@
       "name": "Nickelodeon en espanol",
       "country": "US",
       "languages": [
-        "eng"
+        "spa"
       ],
       "categories": [
         "kids"
@@ -63554,6 +63290,20 @@
       "website": "https://www.occidentaltv.com.py/"
     },
     {
+      "id": "OcioNewsTV.es",
+      "name": "OcioNews TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general",
+        "news"
+      ],
+      "logo": "https://tv.ocionews.com/core/modules/ocionews-tv-platform/assets/channel-logos-cwv/OcioNews-TV-150i.webp?v=20261022",
+      "website": "https://tv.ocionews.com/"
+    },
+    {
       "id": "Ocko.cz",
       "name": "Ocko",
       "country": "CZ",
@@ -63852,6 +63602,19 @@
       ],
       "logo": "https://i.imgur.com/c5TI2DT.jpg",
       "website": null
+    },
+    {
+      "id": "OizmendiTelebista.es",
+      "name": "Oizmendi Telebista",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "culture"
+      ],
+      "logo": "https://i.imgur.com/qEJsVal.png",
+      "website": "https://www.oizmendi.eus/"
     },
     {
       "id": "OK4.de",
@@ -64583,6 +64346,19 @@
       "website": "https://www.OndaDigital.pe"
     },
     {
+      "id": "OndaMadrid.es",
+      "name": "Onda Madrid",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/Q1YwYsR.png",
+      "website": "https://www.telemadrid.es/onda-madrid/"
+    },
+    {
       "id": "OndambientalTV.co",
       "name": "Ondambiental TV",
       "country": "CO",
@@ -64608,19 +64384,6 @@
       ],
       "logo": "https://i.imgur.com/DTxhOhT.png",
       "website": "https://www.ondanovara.it/"
-    },
-    {
-      "id": "OndasQuevedenasTV.ec",
-      "name": "Ondas Quevedenas TV",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/K9pW0LA.jpeg",
-      "website": null
     },
     {
       "id": "OndaTV.do",
@@ -66164,20 +65927,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Panorama_logo.svg/960px-Panorama_logo.svg.png",
       "website": "https://www.panorama.com.al/panoramatv/"
-    },
-    {
-      "id": "PantallaClasicaEC.ec",
-      "name": "Pantalla Clasica EC",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "movies",
-        "series"
-      ],
-      "logo": "https://i.imgur.com/mhbERF9.jpg",
-      "website": "https://www.radiopasionecuador.com/"
     },
     {
       "id": "Paradise.se",
@@ -72065,7 +71814,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/amgBFmH.png",
       "website": "https://populartvcantabria.com/"
     },
@@ -73194,7 +72945,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/4eZYIX1.png",
       "website": "https://ptvtelecom.com/canales/malaga.html"
     },
@@ -73434,7 +73187,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/i9tsnhD.png",
       "website": "https://www.punt3.es/"
     },
@@ -74511,6 +74266,19 @@
       "website": null
     },
     {
+      "id": "RadioAlegria985FM.ec",
+      "name": "Radio Alegria 98.5 FM",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/N00aS3x.png",
+      "website": "https://radioalegriafm.com/"
+    },
+    {
       "id": "RadioAmericaTV.cl",
       "name": "Radio America TV",
       "country": "CL",
@@ -74583,19 +74351,6 @@
       ],
       "logo": "https://cdn.m3u.cl/logo/1776_Radio_Bohemia_TV.png",
       "website": null
-    },
-    {
-      "id": "RadioBonita1067.ec",
-      "name": "Radio Bonita 106.7",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/IvZtqyz.png",
-      "website": "https://www.bonitalamana.com/"
     },
     {
       "id": "RadioBremenFernsehen.de",
@@ -74972,17 +74727,6 @@
       "website": null
     },
     {
-      "id": "RadioImpacto2.ec",
-      "name": "Radio Impacto 2",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/YvK1hm7.png",
-      "website": "http://impactosatelital.com/"
-    },
-    {
       "id": "RadioIslaTV.pr",
       "name": "Radio Isla TV",
       "country": "PR",
@@ -75179,17 +74923,17 @@
       "website": "https://radiomoldova.md/tineret"
     },
     {
-      "id": "RadioMonumentalTV.ec",
-      "name": "Radio Monumental TV",
-      "country": "EC",
+      "id": "Radionica.co",
+      "name": "Radionica",
+      "country": "CO",
       "languages": [
         "spa"
       ],
       "categories": [
         "music"
       ],
-      "logo": "https://i.imgur.com/a97MaV2.png",
-      "website": "https://www.radiomonumental1510.com/"
+      "logo": "https://i.imgur.com/fMThEZ2.png",
+      "website": "https://www.radionica.rocks/en-vivo/video"
     },
     {
       "id": "RadioNLTV.nl",
@@ -75731,7 +75475,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/o9Ro8TR.png",
       "website": null
     },
@@ -76996,8 +76742,7 @@
       "name": "Real Madrid TV English",
       "country": "ES",
       "languages": [
-        "eng",
-        "spa"
+        "eng"
       ],
       "categories": [
         "sports"
@@ -78456,6 +78201,17 @@
       "website": null
     },
     {
+      "id": "RioniTV2.ge",
+      "name": "Rioni TV 2",
+      "country": "GE",
+      "languages": [
+        "kat"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/ogMqmth.png",
+      "website": "https://www.rionitv.com/"
+    },
+    {
       "id": "RitmuTV.kw",
       "name": "Ritmu TV",
       "country": "KW",
@@ -79591,17 +79347,6 @@
       ],
       "logo": "https://i.imgur.com/fkW5Gbl.png",
       "website": "https://www.rtl.lu/tele"
-    },
-    {
-      "id": "RTLTVI.be",
-      "name": "RTL-TVI",
-      "country": "BE",
-      "languages": [
-        "fra"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/2CimAAN.png",
-      "website": "http://www.rtl.be/tv/rtltvi"
     },
     {
       "id": "RTLup.de",
@@ -81318,17 +81063,6 @@
       "website": "https://salsalatinafm.com/"
     },
     {
-      "id": "SalTelevision.es",
-      "name": "Sal Television",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/7ewYJ4Y.jpg",
-      "website": "https://saltv.es/"
-    },
-    {
       "id": "Salto1.nl",
       "name": "Salto 1",
       "country": "NL",
@@ -82491,6 +82225,19 @@
       "categories": [],
       "logo": "https://i.imgur.com/HFmkjiR.png",
       "website": "https://www.scientology.tv/"
+    },
+    {
+      "id": "SciFi.fr",
+      "name": "SciFi",
+      "country": "FR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
+      "website": "https://scifi.fr/schedule/"
     },
     {
       "id": "ScorchTV.tt",
@@ -85216,6 +84963,19 @@
       "website": "https://sonoonda.com/tv-online/"
     },
     {
+      "id": "Sonovision.ec",
+      "name": "Sonovision",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/W5eOKif.png",
+      "website": "https://miasonovision.ec/"
+    },
+    {
       "id": "SonusFM.de",
       "name": "Sonus FM",
       "country": "DE",
@@ -85706,7 +85466,7 @@
       "name": "South Park En Francais",
       "country": "US",
       "languages": [
-        "eng"
+        "fra"
       ],
       "categories": [
         "animation",
@@ -87708,7 +87468,7 @@
       ],
       "categories": [],
       "logo": "https://i.imgur.com/kBlGH1K.png",
-      "website": null
+      "website": "https://sud1ere.com/#/direct-tv"
     },
     {
       "id": "SudanTV.sd",
@@ -89196,17 +88956,6 @@
       "website": null
     },
     {
-      "id": "Tac12.es",
-      "name": "Tac12",
-      "country": "ES",
-      "languages": [
-        "cat"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/XHOVbSu.png",
-      "website": "https://www.tac12.tv/directe/index.html"
-    },
-    {
       "id": "TaevasTV7.fi",
       "name": "Taevas TV7",
       "country": "FI",
@@ -89998,6 +89747,19 @@
       "website": "http://www.tct.tv/"
     },
     {
+      "id": "TDIColombia.co",
+      "name": "TDI Colombia",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/svNeBNv.png",
+      "website": "https://tdicolombia.com.co/"
+    },
+    {
       "id": "TDIRadioTV.rs",
       "name": "TDI Radio TV",
       "country": "RS",
@@ -90225,18 +89987,6 @@
       ],
       "logo": "https://i.imgur.com/8o3ClCV.png",
       "website": "https://pluto.tv/en/live-tv/teen-mom"
-    },
-    {
-      "id": "TEF.es",
-      "name": "TEF",
-      "country": "ES",
-      "languages": [
-        "cat",
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/WVVIDoA.png",
-      "website": "https://teftv.com/la-tef-en-directe/"
     },
     {
       "id": "TegarTVLampung.id",
@@ -90907,7 +90657,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/BXyplMX.png",
       "website": "https://www.teleganes.com/en-directo/"
     },
@@ -91110,9 +90862,25 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general",
+        "public"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png",
       "website": null
+    },
+    {
+      "id": "TelemadridINT.es",
+      "name": "Telemadrid INT",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/TeleMadrid_INT_Logo.jpg/960px-TeleMadrid_INT_Logo.jpg",
+      "website": "https://telemadrid.es"
     },
     {
       "id": "TeleMajg.it",
@@ -91363,6 +91131,17 @@
       "website": "https://www.telemoldovaplus.ro/"
     },
     {
+      "id": "Telemotril.es",
+      "name": "Telemotril",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/4nspLHb.png",
+      "website": "https://telemotril.com/"
+    },
+    {
       "id": "TelemundoAlDia.us",
       "name": "Telemundo Al Dia",
       "country": "US",
@@ -91583,7 +91362,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/cHMfmO7.png",
       "website": "https://teleonuba.es/en-directo/"
     },
@@ -91871,7 +91652,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://pbs.twimg.com/profile_images/780539549239902208/g2MfVVuY_400x400.jpg",
       "website": null
     },
@@ -91906,7 +91689,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/EowJfr0.png",
       "website": null
     },
@@ -91973,6 +91758,19 @@
       ],
       "logo": "https://i.ibb.co/27Pzdvw/cropped-TELESANGIL-LOGO-1.png",
       "website": "http://telesangil.com/"
+    },
+    {
+      "id": "TeleSanJacinto.co",
+      "name": "Tele San Jacinto",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/t8aT4eT.png",
+      "website": "https://www.telesanjacinto.com/"
     },
     {
       "id": "Teleselva.pe",
@@ -92284,24 +92082,16 @@
       "website": "https://rtvam.co.mz/"
     },
     {
-      "id": "TelevisionAranda.es",
-      "name": "Television Aranda",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/FwIIdKG.png",
-      "website": "http://www.telearanda.es/"
-    },
-    {
       "id": "TelevisionCanaria.es",
       "name": "Television Canaria",
       "country": "ES",
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general",
+        "public"
+      ],
       "logo": "https://rtvc.es/archivos/2020/03/logo-mobilretina.png",
       "website": "https://rtvc.es"
     },
@@ -93843,6 +93633,19 @@
       "website": "https://www.thepetcollective.com/streaming/"
     },
     {
+      "id": "ThePOINT.gu",
+      "name": "ThePOINT",
+      "country": "GU",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/68I7TWw.png",
+      "website": "https://thepoint.gu/"
+    },
+    {
       "id": "ThePointTelevsionNetwork.us",
       "name": "The Point Televsion Network",
       "country": "US",
@@ -94429,7 +94232,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "music"
+      ],
       "logo": "https://tvomix.com/Logos/Titotv.png",
       "website": "https://tvomix.com/"
     },
@@ -95365,17 +95170,6 @@
       ],
       "logo": "https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png",
       "website": "http://mitorococo.blogspot.com/"
-    },
-    {
-      "id": "Torrevision.es",
-      "name": "Torrevision",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/3Kb01OO.png",
-      "website": "https://www.torrevisiontelevision.es/"
     },
     {
       "id": "TortuesNinjaTV.us",
@@ -96815,7 +96609,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png",
       "website": "https://tuyatv.com/"
     },
@@ -97031,7 +96827,10 @@
       "languages": [
         "cat"
       ],
-      "categories": [],
+      "categories": [
+        "general",
+        "public"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TV3.svg/960px-TV3.svg.png",
       "website": "https://www.ccma.cat/tv3/directe-avancat/tv3"
     },
@@ -97091,7 +96890,10 @@
       "languages": [
         "cat"
       ],
-      "categories": [],
+      "categories": [
+        "general",
+        "public"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/960px-TV3CAT.svg.png",
       "website": "http://www.ccma.cat/tv3/directe/tv3cat/"
     },
@@ -97211,7 +97013,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/NqjFVHp.png",
       "website": "https://teve4lavall.com/"
     },
@@ -97721,6 +97525,19 @@
       ],
       "logo": "https://i.imgur.com/syeJXGh.png",
       "website": "https://www.tvalmassora.com/"
+    },
+    {
+      "id": "TVAlsace.fr",
+      "name": "TV Alsace",
+      "country": "FR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://academie.kasumay.international/ico/radioalsace.png",
+      "website": "http://tvalsace.fr/"
     },
     {
       "id": "TVAlternativa.br",
@@ -98823,7 +98640,10 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general",
+        "public"
+      ],
       "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
       "website": "https://www.rtve.es/play/tve-internacional/"
     },
@@ -98834,7 +98654,10 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general",
+        "public"
+      ],
       "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
       "website": "https://www.rtve.es/play/tve-internacional/"
     },
@@ -98846,7 +98669,10 @@
         "eng",
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general",
+        "public"
+      ],
       "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
       "website": "https://www.rtve.es/play/tve-internacional/"
     },
@@ -99147,6 +98973,19 @@
       "website": "https://www.gideoes.com.br/tv/"
     },
     {
+      "id": "TVGInfantil.es",
+      "name": "TVG Infantil",
+      "country": "ES",
+      "languages": [
+        "glg"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://i.imgur.com/brsE5Ow.png",
+      "website": "https://www.crtvg.es/infantil"
+    },
+    {
       "id": "TVGloboSaoPaulo.br",
       "name": "TV Globo Sao Paulo",
       "country": "BR",
@@ -99382,6 +99221,19 @@
       "categories": [],
       "logo": "https://i.imgur.com/iuQVDpq.jpg",
       "website": null
+    },
+    {
+      "id": "TVIpiales.co",
+      "name": "TV Ipiales",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/ONkLzdn.jpg",
+      "website": "https://diocesisdeipiales.org/"
     },
     {
       "id": "TVIReality.pt",
@@ -100220,6 +100072,19 @@
       "website": "http://tvmu.tv/"
     },
     {
+      "id": "TVMulhouse.fr",
+      "name": "TV Mulhouse",
+      "country": "FR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://academie.kasumay.international/ico/radiomulhouse.png",
+      "website": "http://tvmulhouse.fr/"
+    },
+    {
       "id": "TVMuslimThailand.th",
       "name": "TV Muslim Thailand",
       "country": "TH",
@@ -100544,7 +100409,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "religious"
+      ],
       "logo": "https://tvomix.com/Logos/Tvojesus.png",
       "website": null
     },
@@ -100999,19 +100866,6 @@
       "categories": [],
       "logo": "https://i.postimg.cc/prDRDZw3/TVR-Logo.png",
       "website": "https://www.tvr.cl/"
-    },
-    {
-      "id": "TVR.es",
-      "name": "TVR",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png",
-      "website": "https://www.tvr.es/"
     },
     {
       "id": "TVR.fr",
@@ -102778,6 +102632,19 @@
       "website": "https://www.ucltelevision.com/"
     },
     {
+      "id": "UCSGTV.ec",
+      "name": "UCSG TV",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "education"
+      ],
+      "logo": "https://i.imgur.com/ligysaM.jpg",
+      "website": "https://catomedia.net/"
+    },
+    {
       "id": "UCTV.us",
       "name": "UCTV",
       "country": "US",
@@ -102863,19 +102730,6 @@
       ],
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/utvtamil.png",
       "website": null
-    },
-    {
-      "id": "UltraCasanareTV.co",
-      "name": "Ultra Casanare TV",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/1voWgLI.png",
-      "website": "https://ultracasanare.com.co/"
     },
     {
       "id": "UltraTVPuebla.mx",
@@ -103061,7 +102915,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/WpGR7RQ.png",
       "website": "https://www.unevinalopo.es/directo/"
     },
@@ -103187,7 +103043,6 @@
       "name": "UniMas",
       "country": "US",
       "languages": [
-        "eng",
         "spa"
       ],
       "categories": [],
@@ -103435,7 +103290,6 @@
       "name": "Univision",
       "country": "US",
       "languages": [
-        "eng",
         "spa"
       ],
       "categories": [],
@@ -103705,6 +103559,19 @@
       "categories": [],
       "logo": "https://i.imgur.com/ulfeIwM.png",
       "website": "https://www.televizeutv.cz/"
+    },
+    {
+      "id": "UTV.ec",
+      "name": "UTV",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "education"
+      ],
+      "logo": "https://i.imgur.com/KcdrOFh.jpg",
+      "website": "https://www.utn.edu.ec/"
     },
     {
       "id": "UTV.iq",
@@ -104493,7 +104360,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/6sUkVOd.png",
       "website": "https://www.ventdelnord.tv/"
     },
@@ -107697,17 +107566,6 @@
       "website": "https://www.wsoctv.com/video/"
     },
     {
-      "id": "WTV.be",
-      "name": "WTV",
-      "country": "BE",
-      "languages": [
-        "nld"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/wvKe8mi.png",
-      "website": "https://www.focus-wtv.be/"
-    },
-    {
       "id": "Wtv.pe",
       "name": "Wtv",
       "country": "PE",
@@ -107833,6 +107691,19 @@
       ],
       "logo": "https://i.imgur.com/28b810Y.png",
       "website": "https://xfmaruba.com/"
+    },
+    {
+      "id": "XaloaTelebista.es",
+      "name": "Xaloa Telebista",
+      "country": "ES",
+      "languages": [
+        "eus"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/buitZQD.png",
+      "website": "https://xaloatelebista.eus/"
     },
     {
       "id": "XEJTDT.mx",
@@ -108509,7 +108380,7 @@
       "name": "Yu-Gi-Oh! en espanol",
       "country": "US",
       "languages": [
-        "eng"
+        "spa"
       ],
       "categories": [],
       "logo": "https://i.imgur.com/VH8RiHg.png",
