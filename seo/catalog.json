@@ -18212,19 +18212,6 @@
       "website": null
     },
     {
-      "id": "CanalC.co",
-      "name": "Canal C",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/0ff3XdX.png",
-      "website": "https://www.canalccali.co/"
-    },
-    {
       "id": "CanalCalimaTV.co",
       "name": "Canal Calima TV",
       "country": "CO",
@@ -18249,19 +18236,6 @@
       ],
       "logo": "https://i.imgur.com/zAYtbYi.png",
       "website": "https://www.canalcapital.gov.co/"
-    },
-    {
-      "id": "CanalCartagena.co",
-      "name": "Canal Cartagena",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/1GSOBQO.png",
-      "website": "https://canalcartagena.com/"
     },
     {
       "id": "CanalCatorce.do",
@@ -25685,19 +25659,6 @@
       "website": "http://www.citvasia.com/"
     },
     {
-      "id": "CristiaccionPlus.co",
-      "name": "Cristiaccion Plus",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/bfVfNsw.png",
-      "website": "https://cristiaccion.org/"
-    },
-    {
       "id": "CristoTV.gt",
       "name": "Cristo TV",
       "country": "GT",
@@ -31117,19 +31078,6 @@
       ],
       "logo": "https://i.imgur.com/ZSktjGB.png",
       "website": "http://www.iglesiadelcamino.org/tv/"
-    },
-    {
-      "id": "ElCanalco.co",
-      "name": "ElCanal.co",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/gSZcZO5.png",
-      "website": "https://elcanal.co/"
     },
     {
       "id": "ElCentroTV.cl",
@@ -40271,6 +40219,19 @@
       ],
       "logo": "https://i.imgur.com/3VSuYsn.png",
       "website": "http://www.ysmbc.co.kr/"
+    },
+    {
+      "id": "HLCGDTV.kr",
+      "name": "HLCG-DTV",
+      "country": "KR",
+      "languages": [
+        "kor"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/ABdmZMc.png",
+      "website": "https://www.g1tv.co.kr/"
     },
     {
       "id": "HLCNDTV.kr",
@@ -67503,19 +67464,6 @@
       "website": "http://www.lolotv.lv/"
     },
     {
-      "id": "PirineusTV.es",
-      "name": "Pirineus TV",
-      "country": "ES",
-      "languages": [
-        "cat"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/8b5znGY.png",
-      "website": "https://www.pirineustv.cat/"
-    },
-    {
       "id": "Pitaara.in",
       "name": "Pitaara",
       "country": "IN",
@@ -83807,19 +83755,6 @@
       "website": null
     },
     {
-      "id": "Sintetasnohayparaiso.us",
-      "name": "Sin tetas no hay paraiso",
-      "country": "US",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "series"
-      ],
-      "logo": "https://i.imgur.com/fpwU2IQ.png",
-      "website": "https://pluto.tv/en/live-tv/sin-tetas-no-hay-paraiso-es"
-    },
-    {
       "id": "SionTV.ar",
       "name": "Sion TV",
       "country": "AR",
@@ -91492,19 +91427,6 @@
       "website": null
     },
     {
-      "id": "Telepetroleo.co",
-      "name": "Telepetroleo",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/lvlzOCs.png",
-      "website": "https://telepetroleo.com/"
-    },
-    {
       "id": "TelePeyi.gf",
       "name": "Tele Peyi",
       "country": "GF",
@@ -91843,19 +91765,6 @@
       ],
       "logo": "https://i.imgur.com/E3ZVcJ3.png",
       "website": "https://www.telestense.it/"
-    },
-    {
-      "id": "TeleSucre.co",
-      "name": "TeleSucre",
-      "country": "CO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/ho52xUP.jpeg",
-      "website": "https://telesucre.com/"
     },
     {
       "id": "TelesudTrapani.it",
@@ -97982,19 +97891,6 @@
       ],
       "logo": "https://i.imgur.com/uPWWtCA.png",
       "website": "https://tvcaelsalvador.org/"
-    },
-    {
-      "id": "TVCAJUIWEB.br",
-      "name": "TV CAJUI WEB",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891",
-      "website": null
     },
     {
       "id": "TVCamara.br",
