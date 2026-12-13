@@ -1535,6 +1535,19 @@
       "website": "https://www.yirmidort.tv/"
     },
     {
+      "id": "28KanalaTolosa.es",
+      "name": "28 Kanala Tolosa",
+      "country": "ES",
+      "languages": [
+        "eus"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/DyvK28q.png",
+      "website": "https://28kanala.eus/"
+    },
+    {
       "id": "2900Happiness.se",
       "name": "2900 Happiness",
       "country": "SE",
@@ -5353,6 +5366,19 @@
       "website": "https://www.ahoratv.com/"
     },
     {
+      "id": "AhoraTVTenerife.es",
+      "name": "Ahora TV Tenerife",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/pJjzVb2.png",
+      "website": "https://www.ahoratelevision.es/"
+    },
+    {
       "id": "AhsanTV.id",
       "name": "Ahsan TV",
       "country": "ID",
@@ -6420,6 +6446,19 @@
       ],
       "logo": "https://i.imgur.com/DfJI4t5.png",
       "website": "https://www.aljazeeramubasher.net/"
+    },
+    {
+      "id": "AlkalemaTV.us",
+      "name": "Alkalema TV",
+      "country": "US",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/dtXLXiI.jpg",
+      "website": "https://www.alkalema.tv/"
     },
     {
       "id": "AlkarmaTVAustralia.us",
@@ -9253,6 +9292,19 @@
       "website": "https://www.apart-tv.lu/"
     },
     {
+      "id": "APlusKids.il",
+      "name": "A+ Kids",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://imgur.com/ZUVvwC0.png",
+      "website": "https://www.apluskids.co.il"
+    },
+    {
       "id": "APlusTV.pk",
       "name": "A-Plus TV",
       "country": "PK",
@@ -9411,6 +9463,19 @@
       ],
       "logo": "https://i.imgur.com/csKl1z6.png",
       "website": "http://aktobetv.kz/"
+    },
+    {
+      "id": "ArabiTVYecla.es",
+      "name": "Arabi TV Yecla",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png",
+      "website": "https://www.arabitv.es/"
     },
     {
       "id": "AradanaTV.in",
@@ -12896,6 +12961,19 @@
       "website": "http://www.bltv.tv/"
     },
     {
+      "id": "Beautyz.il",
+      "name": "Beautyz",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "lifestyle"
+      ],
+      "logo": "https://cbilling-tv.app/logos/d1ac0595dc05.webp",
+      "website": null
+    },
+    {
       "id": "BeavisandButtHead.se",
       "name": "Beavis and Butt-Head",
       "country": "SE",
@@ -16332,6 +16410,19 @@
       "website": "http://www.cadenaa.tv/"
     },
     {
+      "id": "CadenaEliteGranada.es",
+      "name": "Cadena Elite Granada",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/3yeGDTP.png",
+      "website": "https://www.cadenaelite.es/"
+    },
+    {
       "id": "CadenaTV.pe",
       "name": "Cadena TV",
       "country": "PE",
@@ -17222,6 +17313,19 @@
       "website": null
     },
     {
+      "id": "Canal25TVBarbastro.es",
+      "name": "Canal 25 TV Barbastro",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/p6YA5k0.png",
+      "website": null
+    },
+    {
       "id": "Canal26.ar",
       "name": "Canal 26",
       "country": "AR",
@@ -17560,6 +17664,19 @@
       "website": "https://canal44.com/"
     },
     {
+      "id": "Canal45Andujar.es",
+      "name": "Canal 45 Andujar",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/yEfSnGt.png",
+      "website": "https://www.canal45tv.com/"
+    },
+    {
       "id": "Canal4Catalunya.es",
       "name": "Canal 4 Catalunya",
       "country": "ES",
@@ -17732,6 +17849,19 @@
       ],
       "logo": "https://i.imgur.com/9BwZyhM.jpg",
       "website": "https://55telemoriscotv.com/"
+    },
+    {
+      "id": "Canal56Castellon.es",
+      "name": "Canal 56 Castellon",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/pwRVbCz.png",
+      "website": "https://canal56.com/"
     },
     {
       "id": "Canal5DelPueblo.ar",
@@ -18314,6 +18444,19 @@
       ],
       "logo": "https://i.imgur.com/3QPJIpa.png",
       "website": "https://canalcoin.com/tv-directo/"
+    },
+    {
+      "id": "CanalCostaHuelva.es",
+      "name": "CanalCosta Huelva",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/ap4FmYb.png",
+      "website": "https://www.canalcostatv.es/"
     },
     {
       "id": "CanalCvision.ni",
@@ -21207,6 +21350,19 @@
       ],
       "logo": "https://i.imgur.com/gAebu4q.png",
       "website": "https://ch200.co.nz/watch-live/"
+    },
+    {
+      "id": "Channel24.il",
+      "name": "Channel 24",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/WLs67QI.png",
+      "website": "https://www.mako.co.il/24tv"
     },
     {
       "id": "Channel24.ua",
@@ -25321,6 +25477,19 @@
       "website": "https://coosmovision.com/"
     },
     {
+      "id": "CostaNoroesteTVSanlucardeBarrameda.es",
+      "name": "Costa Noroeste TV Sanlucar de Barrameda",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/iM9AN6Z.png",
+      "website": "https://costanoroestetv.net/"
+    },
+    {
       "id": "CostaRicaChannel.cr",
       "name": "Costa Rica Channel",
       "country": "CR",
@@ -26499,6 +26668,20 @@
       "categories": [],
       "logo": "https://i.imgur.com/jumkRvc.png",
       "website": "https://www.rgvktv.ru/"
+    },
+    {
+      "id": "DailyDramaChannel.il",
+      "name": "Daily Drama Channel",
+      "country": "IL",
+      "languages": [
+        "eng",
+        "heb"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/KwiMqHN.png",
+      "website": null
     },
     {
       "id": "DailyPostTV.in",
@@ -35087,6 +35270,19 @@
       "website": "https://folx.network/folx-slovenija-music-television/"
     },
     {
+      "id": "FOMO.il",
+      "name": "FOMO",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png",
+      "website": "https://www.kidstv.co.il/fomo/"
+    },
+    {
       "id": "FonteTV.br",
       "name": "Fonte TV",
       "country": "BR",
@@ -35715,6 +35911,21 @@
       ],
       "logo": "https://31u.duckdns.org/logo",
       "website": "https://378833.xyz"
+    },
+    {
+      "id": "FreeTVMoviesFeelGood.il",
+      "name": "FreeTV Movies Feel Good",
+      "country": "IL",
+      "languages": [
+        "eng",
+        "fra",
+        "heb"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png",
+      "website": "https://freetv.tv/tvchannels/free-tv-movies-feel-good/"
     },
     {
       "id": "FrequenceNovelas.fr",
@@ -40208,6 +40419,19 @@
       "website": "http://chmbc.co.kr/"
     },
     {
+      "id": "HLAODTV.kr",
+      "name": "HLAO-DTV",
+      "country": "KR",
+      "languages": [
+        "kor"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/uR0gScb.png",
+      "website": "http://www.mbccb.co.kr/rb/"
+    },
+    {
       "id": "HLATDTV.kr",
       "name": "HLAT-DTV",
       "country": "KR",
@@ -40336,6 +40560,19 @@
       ],
       "logo": "https://i.imgur.com/BBCoqIf.png",
       "website": "http://web.ubc.co.kr/wp/tv"
+    },
+    {
+      "id": "HLKJDTV.kr",
+      "name": "HLKJ-DTV",
+      "country": "KR",
+      "languages": [
+        "kor"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/iAz0Psw.png",
+      "website": "https://www.jibs.co.kr/"
     },
     {
       "id": "HLKUDTV.kr",
@@ -42198,6 +42435,19 @@
       "website": "https://iman-tv.com/"
     },
     {
+      "id": "ImasTVCiudadReal.es",
+      "name": "Imas TV Ciudad Real",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/a9hgTmM.png",
+      "website": "http://imastv.es/ver-imastv-en-directo"
+    },
+    {
       "id": "ImediTV.ge",
       "name": "Imedi TV",
       "country": "GE",
@@ -42884,6 +43134,19 @@
       ],
       "logo": "https://i.imgur.com/ulSkAjZ.png",
       "website": "https://www.interalmeria.tv/directo/"
+    },
+    {
+      "id": "IntercomarcalTVAlicante.es",
+      "name": "Intercomarcal TV Alicante",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/KLPSnAT.png",
+      "website": "https://www.intercomarcal.com/"
     },
     {
       "id": "IntermediaTV.ro",
@@ -44076,19 +44339,6 @@
       ],
       "logo": "https://i.imgur.com/N4meE8I.png",
       "website": "https://jaliscotv.com/"
-    },
-    {
-      "id": "JalshaMovies.in",
-      "name": "Jalsha Movies",
-      "country": "IN",
-      "languages": [
-        "ben"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1445/1782291521445-h.jpg",
-      "website": "http://www.jalshamovies.com/"
     },
     {
       "id": "JalwaTV.pk",
@@ -46133,6 +46383,20 @@
       ],
       "logo": "https://i.imgur.com/e9qTjgB.png",
       "website": "http://kappatv.co.in/"
+    },
+    {
+      "id": "KaraokeChannel.il",
+      "name": "Karaoke Channel",
+      "country": "IL",
+      "languages": [
+        "eng",
+        "heb"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://www.karaoketv.co.il/images/logo.png",
+      "website": "https://www.karaoketv.co.il/"
     },
     {
       "id": "KarbalaDocumentary.iq",
@@ -48871,6 +49135,19 @@
       "website": "https://ltv.com.lb/"
     },
     {
+      "id": "LancelotTVLanzarote.es",
+      "name": "Lancelot TV Lanzarote",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/RlzVIJP.png",
+      "website": "https://www.lancelot.tv/"
+    },
+    {
       "id": "LandleTV.at",
       "name": "Landle TV",
       "country": "AT",
@@ -50722,6 +50999,19 @@
       ],
       "logo": "https://i.imgur.com/8i6OwaS.png",
       "website": "https://loemedia.nl/contact"
+    },
+    {
+      "id": "Logi.il",
+      "name": "Logi",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png",
+      "website": "https://www.kidstv.co.il/LOGI"
     },
     {
       "id": "LogoPlutoTV.us",
@@ -60270,19 +60560,6 @@
       "website": null
     },
     {
-      "id": "NewsCapitalMarket.in",
-      "name": "News Capital Market",
-      "country": "IN",
-      "languages": [
-        "guj"
-      ],
-      "categories": [
-        "business"
-      ],
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png",
-      "website": null
-    },
-    {
       "id": "NewsCentral.ng",
       "name": "News Central",
       "country": "NG",
@@ -61666,6 +61943,19 @@
       ],
       "logo": "https://images.pluto.tv/channels/64eca23c9c1e390008524ae6/colorLogoPNG.png",
       "website": "https://pluto.tv/live-tv/nordisk-krim-fra-viaplay-no/details"
+    },
+    {
+      "id": "NordTV24.de",
+      "name": "NordTV24",
+      "country": "DE",
+      "languages": [
+        "deu"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg",
+      "website": "https://mvstream.nordtv24.eu/livestream/"
     },
     {
       "id": "NorocTV.md",
@@ -63210,6 +63500,17 @@
       ],
       "logo": "https://i.imgur.com/u9umNKp.jpeg",
       "website": null
+    },
+    {
+      "id": "OBBTV.tr",
+      "name": "OBB TV",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [],
+      "logo": "https://obbtv.com/obbtv-yeni/assets/logo.png",
+      "website": "https://obbtv.com/"
     },
     {
       "id": "OberpfalzTV.de",
@@ -64960,6 +65261,19 @@
       ],
       "logo": "https://i.imgur.com/4IjhXKm.png",
       "website": "https://opinionsur.cl/"
+    },
+    {
+      "id": "OptiradioFM.ve",
+      "name": "Optiradio FM",
+      "country": "VE",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png",
+      "website": "https://optiradiofm.oplustv.com/"
     },
     {
       "id": "OraNews.al",
@@ -66729,6 +67043,19 @@
       ],
       "logo": "https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png",
       "website": "https://www.peer.tv/"
+    },
+    {
+      "id": "Pele.il",
+      "name": "Pele",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png",
+      "website": "https://pele.tv"
     },
     {
       "id": "PellaTV.gr",
@@ -73632,6 +73959,22 @@
       "website": "https://quanticaradio.com.ar/"
     },
     {
+      "id": "Quantum.sv",
+      "name": "Quantum",
+      "country": "SV",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "animation",
+        "entertainment",
+        "general",
+        "series"
+      ],
+      "logo": "https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png",
+      "website": "https://tlmas.kift.live/quantum"
+    },
+    {
       "id": "QuantumTV.ro",
       "name": "Quantum TV",
       "country": "RO",
@@ -74227,6 +74570,58 @@
       "website": "https://radioalegriafm.com/"
     },
     {
+      "id": "RadioAmericaEstereoGuayaquil.ec",
+      "name": "Radio America Estereo Guayaquil",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "website": "https://www.americaestereo.com/"
+    },
+    {
+      "id": "RadioAmericaEstereoIbarra.ec",
+      "name": "Radio America Estereo Ibarra",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "website": "https://www.americaestereo.com/"
+    },
+    {
+      "id": "RadioAmericaEstereoQuito.ec",
+      "name": "Radio America Estereo Quito",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "website": "https://www.americaestereo.com/"
+    },
+    {
+      "id": "RadioAmericaEstereoTulcan.ec",
+      "name": "Radio America Estereo Tulcan",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/gUqKymM.png",
+      "website": "https://www.americaestereo.com/"
+    },
+    {
       "id": "RadioAmericaTV.cl",
       "name": "Radio America TV",
       "country": "CL",
@@ -74264,6 +74659,17 @@
       "website": "https://radioancon.com/"
     },
     {
+      "id": "RadioAntenaUnoCuenca.ec",
+      "name": "Radio Antena Uno Cuenca",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/PCN6iZJ.png",
+      "website": "https://www.antenauno.com/"
+    },
+    {
       "id": "RadioArmoniaTV.cl",
       "name": "Radio Armonia TV",
       "country": "CL",
@@ -74299,6 +74705,19 @@
       ],
       "logo": "https://cdn.m3u.cl/logo/1776_Radio_Bohemia_TV.png",
       "website": null
+    },
+    {
+      "id": "RadioBonita1067FMLaMana.ec",
+      "name": "Radio Bonita 106.7 FM La Mana",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/IvZtqyz.png",
+      "website": "https://www.bonitalamana.com/"
     },
     {
       "id": "RadioBremenFernsehen.de",
@@ -74561,6 +74980,19 @@
       "website": "https://radiofiestademilagros.com/"
     },
     {
+      "id": "RadioFMMundoQuito.ec",
+      "name": "Radio FM Mundo Quito",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/1nNnYQO.png",
+      "website": "https://fmmundo.com/fm-mundo-live/"
+    },
+    {
       "id": "Radiofreccia.it",
       "name": "Radiofreccia",
       "country": "IT",
@@ -74738,6 +75170,32 @@
       ],
       "logo": "https://kollasuyobucket.s3.amazonaws.com/wp_files/2022/08/01/rk-white-500.png",
       "website": "https://radiokollasuyo.bo/"
+    },
+    {
+      "id": "RadioLaKalle969FMBogota.co",
+      "name": "Radio La Kalle 96.9 FM Bogota",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",
+      "website": "https://lakalle.bluradio.com/"
+    },
+    {
+      "id": "RadioLaNueva977FMTulcan.ec",
+      "name": "Radio La Nueva 97.7 FM Tulcan",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/19FN4Lp.png",
+      "website": "http://www.lanuevaradiotv.com/"
     },
     {
       "id": "RadioLaSerenaTV.cl",
@@ -75021,6 +75479,19 @@
       ],
       "logo": "https://cdn.m3u.cl/logo/429_Pudahuel_FM.png",
       "website": null
+    },
+    {
+      "id": "RadioPuntoRojo897FMGuayaquil.ec",
+      "name": "Radio Punto Rojo 89.7 FM Guayaquil",
+      "country": "EC",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/x98pulH.png",
+      "website": "https://www.radiopuntorojo.com/"
     },
     {
       "id": "RadioRAM.pl",
@@ -81011,6 +81482,19 @@
       "website": "https://salsalatinafm.com/"
     },
     {
+      "id": "SalTelevisionCadiz.es",
+      "name": "Sal Television Cadiz",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/7ewYJ4Y.jpg",
+      "website": "https://saltv.es/"
+    },
+    {
       "id": "Salto1.nl",
       "name": "Salto 1",
       "country": "NL",
@@ -84512,6 +84996,17 @@
         "entertainment"
       ],
       "logo": "https://i.imgur.com/NEcqFse.png",
+      "website": null
+    },
+    {
+      "id": "Smotrim100Serial.ru",
+      "name": "Smotrim 100% Serial",
+      "country": "RU",
+      "languages": [
+        "rus"
+      ],
+      "categories": [],
+      "logo": "https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg",
       "website": null
     },
     {
@@ -88891,6 +89386,19 @@
       "website": null
     },
     {
+      "id": "Tac12CampdeTarragona.es",
+      "name": "Tac12 Camp de Tarragona",
+      "country": "ES",
+      "languages": [
+        "cat"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/XHOVbSu.png",
+      "website": "https://www.tac12.tv/directe/index.html"
+    },
+    {
       "id": "TaevasTV7.fi",
       "name": "Taevas TV7",
       "country": "FI",
@@ -89922,6 +90430,20 @@
       ],
       "logo": "https://i.imgur.com/8o3ClCV.png",
       "website": "https://pluto.tv/en/live-tv/teen-mom"
+    },
+    {
+      "id": "TEFEivissaiFormentera.es",
+      "name": "TEF Eivissa i Formentera",
+      "country": "ES",
+      "languages": [
+        "cat",
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/WVVIDoA.png",
+      "website": "https://teftv.com/la-tef-en-directe/"
     },
     {
       "id": "TegarTVLampung.id",
@@ -91989,6 +92511,19 @@
       ],
       "logo": "https://i.imgur.com/YmxGoPW.png",
       "website": "https://rtvam.co.mz/"
+    },
+    {
+      "id": "TelevisionArandadeDuero.es",
+      "name": "Television Aranda de Duero",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/FwIIdKG.png",
+      "website": "http://www.telearanda.es/"
     },
     {
       "id": "TelevisionCanaria.es",
@@ -95081,6 +95616,19 @@
       "website": "http://mitorococo.blogspot.com/"
     },
     {
+      "id": "TorrevisionAlhaurindelaTorre.es",
+      "name": "Torrevision Alhaurin de la Torre",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/3Kb01OO.png",
+      "website": "https://www.torrevisiontelevision.es/"
+    },
+    {
       "id": "TortuesNinjaTV.us",
       "name": "Tortues Ninja TV",
       "country": "US",
@@ -97396,6 +97944,19 @@
       "website": "https://video.hostingcaaguazu.com:2020/public/tvairepy"
     },
     {
+      "id": "TVAlBayane.ci",
+      "name": "TV Al Bayane",
+      "country": "CI",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/Xs9oEG8.png",
+      "website": "http://albayane.ci/"
+    },
+    {
       "id": "TVAldeia.br",
       "name": "TV Aldeia",
       "country": "BR",
@@ -97447,6 +98008,19 @@
       ],
       "logo": "https://academie.kasumay.international/ico/radioalsace.png",
       "website": "http://tvalsace.fr/"
+    },
+    {
+      "id": "TVAlsaceInternational.fr",
+      "name": "TV Alsace International",
+      "country": "FR",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/Xk7g2bW.png",
+      "website": "http://tvalsace.international/"
     },
     {
       "id": "TVAlternativa.br",
@@ -100990,6 +101564,19 @@
       "website": null
     },
     {
+      "id": "TVRLaRioja.es",
+      "name": "TVR La Rioja",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png",
+      "website": "https://www.tvr.es/"
+    },
+    {
       "id": "TVRMoldova.md",
       "name": "TVR Moldova",
       "country": "MD",
@@ -102777,6 +103364,19 @@
       ],
       "logo": "https://i.imgur.com/LmkNt3v.png",
       "website": null
+    },
+    {
+      "id": "UncionTV.us",
+      "name": "Uncion TV",
+      "country": "US",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/quWwELa.png",
+      "website": "https://unciontv.net/"
     },
     {
       "id": "UndercoverBossGlobal.us",
@@ -107110,17 +107710,6 @@
       "website": "https://www.winewatcheswhiskey.com/"
     },
     {
-      "id": "WinTV.in",
-      "name": "Win TV",
-      "country": "IN",
-      "languages": [
-        "tam"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/xQutJMq.png",
-      "website": "http://www.wintvindia.com/"
-    },
-    {
       "id": "WION.in",
       "name": "WION",
       "country": "IN",
@@ -107355,22 +107944,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/L7MUBIo.png",
       "website": null
-    },
-    {
-      "id": "WOWKidz.in",
-      "name": "WOW Kidz",
-      "country": "IN",
-      "languages": [
-        "hin",
-        "tam",
-        "tel"
-      ],
-      "categories": [
-        "animation",
-        "kids"
-      ],
-      "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
-      "website": "http://wowkidztv.blogspot.com/"
     },
     {
       "id": "WOWTV.sv",
@@ -107926,6 +108499,32 @@
       "website": "https://pluto.tv/en/live-tv/yahoo-finance"
     },
     {
+      "id": "Yalduti.il",
+      "name": "Yalduti",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://i.imgur.com/gzEiHXT.png",
+      "website": null
+    },
+    {
+      "id": "YaldutiSongs.il",
+      "name": "Yalduti Songs",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://i.imgur.com/cAo4Npm.png",
+      "website": null
+    },
+    {
       "id": "YanbianCineseComprehensiveChannel.cn",
       "name": "Yanbian Cinese Comprehensive Channel",
       "country": "CN",
@@ -108218,6 +108817,19 @@
       ],
       "logo": "https://hosting.renderforestsites.com/35126779/1657983/media/3ed50b4273b16759c16450206bec0196.png",
       "website": "https://yoyinternational.renderforestsites.com/"
+    },
+    {
+      "id": "Yoyo.il",
+      "name": "Yoyo",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png",
+      "website": "https://www.kidstv.co.il/yoyo/"
     },
     {
       "id": "YRFMusic.in",
