@@ -13047,19 +13047,6 @@
       "website": "https://pluto.tv/live-tv/becker-se/details"
     },
     {
-      "id": "beINSportsUSA.us",
-      "name": "beIN Sports USA",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg",
-      "website": "http://www.beinsports.com/us/"
-    },
-    {
       "id": "beINSPORTSXTRA.us",
       "name": "beIN SPORTS XTRA",
       "country": "US",
@@ -50306,6 +50293,20 @@
       "website": "https://www.lexmedia.org/programming/live-streams/"
     },
     {
+      "id": "LibelulaChileTV.cl",
+      "name": "LibelulaChile TV",
+      "country": "CL",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment",
+        "music"
+      ],
+      "logo": "https://libelulachile.cl/logoTV.png",
+      "website": "https://tv.libelulachile.cl"
+    },
+    {
       "id": "LibertasTV.hr",
       "name": "Libertas TV",
       "country": "HR",
@@ -76368,6 +76369,19 @@
       ],
       "logo": "https://i.imgur.com/n2u57y3.png",
       "website": "https://www.rainews.it/"
+    },
+    {
+      "id": "RaiYoyo.it",
+      "name": "Rai Yoyo",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://i.imgur.com/9gCxiDy.png",
+      "website": "http://www.raiyoyo.rai.it/"
     },
     {
       "id": "RajdhaniTV.bd",
