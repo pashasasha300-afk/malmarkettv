@@ -2782,6 +2782,19 @@
       "website": "https://www.ntv.com.mx/envivo/"
     },
     {
+      "id": "8TVCadiz.es",
+      "name": "8 TV Cadiz",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/WGh5ULv.png",
+      "website": "https://www.8cadiz.es/directo/"
+    },
+    {
       "id": "8XM.pk",
       "name": "8XM",
       "country": "PK",
@@ -11424,6 +11437,19 @@
       "website": "https://pluto.tv/live-tv/awkward-dk/details"
     },
     {
+      "id": "AXN.br",
+      "name": "AXN",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "website": "https://br.axn.com/"
+    },
+    {
       "id": "AXNCEE.es",
       "name": "AXN CEE",
       "country": "ES",
@@ -11894,6 +11920,7 @@
       "name": "BabyTV",
       "country": "UK",
       "languages": [
+        "ara",
         "eng",
         "fra",
         "heb",
@@ -19122,19 +19149,6 @@
       "website": "https://canalshowsport.com.ar/"
     },
     {
-      "id": "CanalSierradeCadiz.es",
-      "name": "Canal Sierra de Cadiz",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/94rn7pb.png",
-      "website": "https://www.canalsierradecadiz.com/"
-    },
-    {
       "id": "CanalSur.ec",
       "name": "Canal Sur",
       "country": "EC",
@@ -19981,6 +19995,21 @@
       ],
       "logo": "https://i.imgur.com/9MrzLb1.png",
       "website": "http://www.boomerangtv.co.uk/"
+    },
+    {
+      "id": "CartoonitoLatinAmerica.us",
+      "name": "Cartoonito Latin America",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "website": "https://cartoonitola.com/"
     },
     {
       "id": "CartoonNetwork.pk",
@@ -22526,6 +22555,19 @@
       "website": "https://www.cinemaraton.ro/cinemaraton-plus/"
     },
     {
+      "id": "Cinemax.br",
+      "name": "Cinemax",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://i.imgur.com/cZWoJWD.png",
+      "website": "https://br.cinemax.tv/"
+    },
+    {
       "id": "Cinemax.cz",
       "name": "Cinemax",
       "country": "CZ",
@@ -23282,6 +23324,19 @@
       ],
       "logo": "https://i.imgur.com/NY4fOLy.png",
       "website": "https://www.smgov.net/Departments/CityTV/content.aspx?id=4292#20playback"
+    },
+    {
+      "id": "CitytvBogota.co",
+      "name": "Citytv Bogota",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/h7K9EW9.png",
+      "website": "https://www.citytv.com.co/"
     },
     {
       "id": "CityTVCarlsbad.us",
@@ -28803,6 +28858,17 @@
       "website": "https://www.latamwbd.com/index/pt"
     },
     {
+      "id": "DiscoveryTheater.br",
+      "name": "Discovery Theater",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/T07gvEb.png",
+      "website": "https://www.discoverybrasil.com/programacao/7805"
+    },
+    {
       "id": "DiscoveryTurbo.it",
       "name": "Discovery Turbo",
       "country": "IT",
@@ -28841,6 +28907,20 @@
       ],
       "logo": "https://i.imgur.com/1pQPxu3.png",
       "website": "http://www.tudiscovery.com/turbo"
+    },
+    {
+      "id": "DiscoveryWorld.us",
+      "name": "Discovery World",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/yNFmUkE.png",
+      "website": "http://www.latam.discovery.com/"
     },
     {
       "id": "DishaTV.in",
@@ -31508,6 +31588,19 @@
       "website": "https://elmundodelcampo.tv/"
     },
     {
+      "id": "ElPaisTV.es",
+      "name": "El Pais TV",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/JzAzsft.png",
+      "website": "https://elpais.com/"
+    },
+    {
       "id": "ElPinguinoTV.cl",
       "name": "El Pinguino TV",
       "country": "CL",
@@ -32320,6 +32413,19 @@
       "website": "https://www.equidia.fr/"
     },
     {
+      "id": "EretzNehederet.il",
+      "name": "Eretz Nehederet",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png",
+      "website": null
+    },
+    {
       "id": "ErfanHalghehTV.ca",
       "name": "Erfan Halgheh TV",
       "country": "CA",
@@ -32542,6 +32648,45 @@
       ],
       "logo": "https://i.imgur.com/8mdSWO4.jpg",
       "website": "http://www.espiritusantoyfuego.tv/"
+    },
+    {
+      "id": "ESPN.br",
+      "name": "ESPN",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "website": "http://www.espn.com.br/"
+    },
+    {
+      "id": "ESPN3.br",
+      "name": "ESPN 3",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+      "website": "http://www.espn.com.br/"
+    },
+    {
+      "id": "ESPN4.br",
+      "name": "ESPN 4",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+      "website": "http://www.espn.com.br/"
     },
     {
       "id": "ESPN7LatinAmerica.us",
@@ -35898,6 +36043,20 @@
       ],
       "logo": "https://31u.duckdns.org/logo",
       "website": "https://378833.xyz"
+    },
+    {
+      "id": "FreeTVMovies10Stars.il",
+      "name": "FreeTV Movies 10 Stars",
+      "country": "IL",
+      "languages": [
+        "eng",
+        "heb"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png",
+      "website": null
     },
     {
       "id": "FreeTVMoviesFeelGood.il",
@@ -39567,6 +39726,20 @@
       "website": "https://hbcugo.tv/"
     },
     {
+      "id": "HBO.br",
+      "name": "HBO",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "movies",
+        "series"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "website": "http://hbobrasil.com/"
+    },
+    {
       "id": "HBO.ro",
       "name": "HBO",
       "country": "RO",
@@ -39579,6 +39752,20 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
       "website": "http://www.hbo.ro/"
+    },
+    {
+      "id": "HBO2.br",
+      "name": "HBO 2",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "movies",
+        "series"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+      "website": "https://br.hbomax.tv/hbo2"
     },
     {
       "id": "HBO2.ro",
@@ -39604,6 +39791,69 @@
       "categories": [],
       "logo": "https://i.imgur.com/3QIHh2V.png",
       "website": "http://www.hbo.ro/"
+    },
+    {
+      "id": "HBOFamily.br",
+      "name": "HBO Family",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "family"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",
+      "website": "https://br.hbomax.tv/hbofamily"
+    },
+    {
+      "id": "HBOMundi.br",
+      "name": "HBO Mundi",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
+      "website": "https://www.hbobrasil.com/"
+    },
+    {
+      "id": "HBOPlus.br",
+      "name": "HBO+",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
+      "website": "https://www.hbobrasil.com/"
+    },
+    {
+      "id": "HBOPop.br",
+      "name": "HBO Pop",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
+      "website": "https://www.hbobrasil.com/"
+    },
+    {
+      "id": "HBOSignature.br",
+      "name": "HBO Signature",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
+      "website": "https://br.hbomax.tv/hbosignature"
     },
     {
       "id": "HBTV.us",
@@ -40232,6 +40482,19 @@
       ],
       "logo": "https://i.imgur.com/3lbh2X6.png",
       "website": "https://lovetvchannels.com/en/our-channels/#historia"
+    },
+    {
+      "id": "History.br",
+      "name": "History",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+      "website": "https://www.historyplay.tv/br/"
     },
     {
       "id": "History.si",
@@ -41703,6 +41966,22 @@
       ],
       "logo": "https://i.imgur.com/reHjjRZ.png",
       "website": "http://www.hyder.tv/"
+    },
+    {
+      "id": "HypeRadioTV.cw",
+      "name": "Hype Radio TV",
+      "country": "CW",
+      "languages": [
+        "eng",
+        "nld",
+        "pap",
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/yYAW34T.png",
+      "website": "https://hyperadio.nl/"
     },
     {
       "id": "HypeVisualRadio.nl",
@@ -43319,6 +43598,19 @@
       ],
       "logo": "https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png",
       "website": "https://pluto.tv/live-tv/investigation-by-pluto-tv-fr/details"
+    },
+    {
+      "id": "InvestigationDiscovery.br",
+      "name": "Investigation Discovery",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "website": "http://id.discoverybrasil.uol.com.br/"
     },
     {
       "id": "INWILD.nl",
@@ -48531,19 +48823,6 @@
       ],
       "logo": "https://i.imgur.com/TVuCY4N.png",
       "website": "https://tv.kyiv.media/"
-    },
-    {
-      "id": "L1Max.pe",
-      "name": "L1 Max",
-      "country": "PE",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/2fziU2B.png",
-      "website": "https://www.l1max.com/"
     },
     {
       "id": "L1TV.nl",
@@ -67163,6 +67442,19 @@
       "website": "http://pepperstv.com/"
     },
     {
+      "id": "Pequeradio.es",
+      "name": "Pequeradio",
+      "country": "ES",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/BNqZwxS.png",
+      "website": "https://www.pequeradio.es/"
+    },
+    {
       "id": "PequesTV.pe",
       "name": "Peques TV",
       "country": "PE",
@@ -80578,6 +80870,19 @@
       "website": "https://www.radiorumbamixtv.com/"
     },
     {
+      "id": "RumbaTV.co",
+      "name": "Rumba TV",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/WtVpWwI.png",
+      "website": "http://www.canalrumbatv.com/"
+    },
+    {
       "id": "RumboMineroTV.pe",
       "name": "Rumbo Minero TV",
       "country": "PE",
@@ -82390,6 +82695,19 @@
       "categories": [],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",
       "website": "https://savoir.media/"
+    },
+    {
+      "id": "SavriMaranan.il",
+      "name": "Savri Maranan",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png",
+      "website": null
     },
     {
       "id": "SayareTV.ke",
@@ -85466,6 +85784,17 @@
       "categories": [],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
       "website": "https://br.sonychannel.com/"
+    },
+    {
+      "id": "SonyChannel.mx",
+      "name": "Sony Channel",
+      "country": "MX",
+      "languages": [
+        "spa"
+      ],
+      "categories": [],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+      "website": "https://la.sonychannel.com/"
     },
     {
       "id": "SonyChannelAndes.us",
@@ -94884,6 +95213,19 @@
       "website": "https://www.tlnmedia.com/san-francisco-live"
     },
     {
+      "id": "TlnovelasLatinAmerica.mx",
+      "name": "Tlnovelas Latin America",
+      "country": "MX",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://i.imgur.com/Rvm38Mu.png",
+      "website": "https://www.televisa.com/tlnovelas"
+    },
+    {
       "id": "TLPlus.sv",
       "name": "TL+",
       "country": "SV",
@@ -95188,6 +95530,20 @@
       "categories": [],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "website": "http://www.tntla.com/"
+    },
+    {
+      "id": "TNTNovelas.us",
+      "name": "TNT Novelas",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png",
+      "website": null
     },
     {
       "id": "TNTSeriesLatinAmerica.us",
@@ -103857,6 +104213,19 @@
       "website": null
     },
     {
+      "id": "UpinIpinChannel.my",
+      "name": "Upin & Ipin Channel",
+      "country": "MY",
+      "languages": [
+        "msa"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800",
+      "website": null
+    },
+    {
       "id": "UpNetwork.cz",
       "name": "Up Network",
       "country": "CZ",
@@ -104286,6 +104655,19 @@
       ],
       "logo": "https://i.imgur.com/FdEyI96.png",
       "website": "https://www.value24.tv/"
+    },
+    {
+      "id": "Vamos.il",
+      "name": "Vamos",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://antifriz.tv/storage/images/channel_logos/111d3098412cb6a5441bd9357cd16802.png",
+      "website": null
     },
     {
       "id": "VAMTV.cw",
@@ -104862,6 +105244,19 @@
       ],
       "logo": "https://i.imgur.com/vtGED07.jpg",
       "website": "https://www.venevisionplay.com/"
+    },
+    {
+      "id": "VenezolanadeTelevision.ve",
+      "name": "Venezolana de Television",
+      "country": "VE",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/FeRTDqz.png",
+      "website": "https://www.vtv.gob.ve/"
     },
     {
       "id": "VentdelnordTV.es",
