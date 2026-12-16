@@ -8281,6 +8281,19 @@
       "website": null
     },
     {
+      "id": "AnimalPlanet.br",
+      "name": "Animal Planet",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+      "website": "http://www.animalplanetbrasil.com/"
+    },
+    {
       "id": "AnimalPlanetLatinAmerica.us",
       "name": "Animal Planet Latin America",
       "country": "US",
@@ -9262,6 +9275,19 @@
       ],
       "logo": "https://i.imgur.com/XIQr0fs.png",
       "website": "https://www.antofagasta.tv/"
+    },
+    {
+      "id": "ANTV.ve",
+      "name": "ANTV",
+      "country": "VE",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "legislative"
+      ],
+      "logo": "https://i.imgur.com/Qm88HT0.png",
+      "website": "http://www.asambleanacional.gob.ve/"
     },
     {
       "id": "AnzoateguiTV.ve",
@@ -35169,6 +35195,19 @@
       "website": "https://www.firstlight.org.nz/"
     },
     {
+      "id": "FishTV.br",
+      "name": "Fish TV",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "outdoor"
+      ],
+      "logo": "https://www.fishtv.com/public/site/images/logos/fishtv.svg",
+      "website": "https://www.fishtv.com/"
+    },
+    {
       "id": "FITE247.us",
       "name": "FITE 24/7",
       "country": "US",
@@ -39788,7 +39827,9 @@
       "languages": [
         "ron"
       ],
-      "categories": [],
+      "categories": [
+        "movies"
+      ],
       "logo": "https://i.imgur.com/3QIHh2V.png",
       "website": "http://www.hbo.ro/"
     },
@@ -82986,7 +83027,9 @@
       "languages": [
         "eng"
       ],
-      "categories": [],
+      "categories": [
+        "religious"
+      ],
       "logo": "https://i.imgur.com/HFmkjiR.png",
       "website": "https://www.scientology.tv/"
     },
@@ -95790,19 +95833,6 @@
       "website": "http://www.tooncast.tv/"
     },
     {
-      "id": "TooncastBrasil.br",
-      "name": "Tooncast Brasil",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
-      "website": null
-    },
-    {
       "id": "ToonGoggles.us",
       "name": "ToonGoggles",
       "country": "US",
@@ -99607,6 +99637,17 @@
       "website": "https://www.tves.gob.ve/"
     },
     {
+      "id": "TVEscola.br",
+      "name": "TV Escola",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/OF6aGQj.png",
+      "website": null
+    },
+    {
       "id": "TVEStar.es",
       "name": "TVE Star",
       "country": "ES",
@@ -101778,6 +101819,17 @@
       "categories": [],
       "logo": "https://i.imgur.com/CGckMyx.png",
       "website": "https://www.tvraj.sk/"
+    },
+    {
+      "id": "TVRaTimBum.br",
+      "name": "TV Ra Tim Bum",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/JIQwz0w.png",
+      "website": null
     },
     {
       "id": "TVRCluj.ro",
@@ -104259,6 +104311,32 @@
       "categories": [],
       "logo": "https://i.imgur.com/EeNpfIr.png",
       "website": "https://uraniotv.pe/"
+    },
+    {
+      "id": "UrbanDocs.br",
+      "name": "Urban Docs",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://i.imgur.com/hOSHO1T.png",
+      "website": "https://urbantv.com.br/"
+    },
+    {
+      "id": "UrbanKids.br",
+      "name": "Urban Kids",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://i.imgur.com/bDIeiIH.png",
+      "website": "https://urbantv.com.br/"
     },
     {
       "id": "UrbanMix.ar",
