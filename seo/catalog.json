@@ -5722,19 +5722,6 @@
       "website": "https://www.tarangplus.in/all-channels/alankar"
     },
     {
-      "id": "AlanyaPostaTV.tr",
-      "name": "Alanya Posta TV",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/a3w9eFe.png",
-      "website": "https://www.alanyapostatv.com/"
-    },
-    {
       "id": "Alarabiya.ae",
       "name": "Alarabiya",
       "country": "AE",
@@ -7289,19 +7276,6 @@
       ],
       "logo": "https://tv.alterna.ar/alternatv.png",
       "website": "https://tv.alterna.ar/"
-    },
-    {
-      "id": "Althania.sy",
-      "name": "Althania",
-      "country": "SY",
-      "languages": [
-        "ara"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg",
-      "website": "https://www.althania.tv/"
     },
     {
       "id": "AltMediaTV.py",
@@ -10884,17 +10858,6 @@
       "website": "https://www.alanyatelevizyonu.com.tr/iletisim"
     },
     {
-      "id": "ATVAvrupa.tr",
-      "name": "ATV Avrupa",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [],
-      "logo": "https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png",
-      "website": "https://www.atvavrupa.tv/"
-    },
-    {
       "id": "ATVColombia.co",
       "name": "ATV Colombia",
       "country": "CO",
@@ -11888,6 +11851,17 @@
       "website": null
     },
     {
+      "id": "Baby.il",
+      "name": "Baby",
+      "country": "IL",
+      "languages": [
+        "heb"
+      ],
+      "categories": [],
+      "logo": "https://upload.wikimedia.org/wikipedia/he/b/b8/LogoBabyIsrael.png",
+      "website": null
+    },
+    {
       "id": "BabyFirst.us",
       "name": "BabyFirst",
       "country": "US",
@@ -12312,6 +12286,19 @@
       ],
       "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
       "website": "https://bandnewstv.band.uol.com.br/"
+    },
+    {
+      "id": "BandRS.br",
+      "name": "Band RS",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/qgYBM8k.png",
+      "website": "https://www.band.uol.com.br/"
     },
     {
       "id": "BandSports.br",
@@ -16160,17 +16147,6 @@
       "website": "https://www.burrianateve.com/"
     },
     {
-      "id": "BursaTV.tr",
-      "name": "Bursa TV",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/9cl1MR8.png",
-      "website": "https://www.bursatv.com.tr/"
-    },
-    {
       "id": "BusinessRockstars.us",
       "name": "Business Rockstars",
       "country": "US",
@@ -18694,6 +18670,19 @@
       "website": "https://www.gov.br/mec/pt-br/canal-educacao"
     },
     {
+      "id": "CanaleItalia.it",
+      "name": "Canale Italia",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/ZqxOFkN.png",
+      "website": "https://canaleitalia.it/"
+    },
+    {
       "id": "CanalExtremadura.es",
       "name": "Canal Extremadura",
       "country": "ES",
@@ -20938,19 +20927,6 @@
       ],
       "logo": "https://i.imgur.com/hutdRfk.png",
       "website": "https://www.ceacomtv.com"
-    },
-    {
-      "id": "CekmekoyTV.tr",
-      "name": "Cekmekoy TV",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/sjAGFWu.png",
-      "website": "https://www.cekmekoy.bel.tr/web-tv"
     },
     {
       "id": "CelebrityNameGame.us",
@@ -31262,19 +31238,6 @@
       "website": "https://www.ekoturk.com/"
     },
     {
-      "id": "EkranMovies.ir",
-      "name": "Ekran Movies",
-      "country": "IR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.ibb.co/WNyssx28/Screenshot-2025-05-18-211143.png",
-      "website": null
-    },
-    {
       "id": "EkusheyTV.bd",
       "name": "Ekushey TV",
       "country": "BD",
@@ -32439,6 +32402,19 @@
       "website": "https://www.equidia.fr/"
     },
     {
+      "id": "EQUtv.it",
+      "name": "EQUtv",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/qGwFGQ4.png",
+      "website": null
+    },
+    {
       "id": "EretzNehederet.il",
       "name": "Eretz Nehederet",
       "country": "IL",
@@ -32557,19 +32533,6 @@
       ],
       "logo": "https://i.imgur.com/6FHl9B1.png",
       "website": null
-    },
-    {
-      "id": "ErzurumWebTV.tr",
-      "name": "Erzurum Web TV",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/HF7N4Li.png",
-      "website": "https://erzurumwebtv.com/"
     },
     {
       "id": "Esaie45Tele.cg",
@@ -34408,6 +34371,19 @@
       ],
       "logo": "https://i.imgur.com/GvDRZgq.png",
       "website": "https://plus.qvc.com/channels/fashion-finds"
+    },
+    {
+      "id": "FashionTV.br",
+      "name": "FashionTV",
+      "country": "BR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "lifestyle"
+      ],
+      "logo": "https://i.imgur.com/cZWKyuM.png",
+      "website": "https://boxbrazil.tv.br/fashion-tv/"
     },
     {
       "id": "FashionTV.in",
@@ -36849,305 +36825,6 @@
       "website": "https://geekdot.live/"
     },
     {
-      "id": "GEM24B.tr",
-      "name": "GEM 24B",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/8LgdPst.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMBollywood.tr",
-      "name": "GEM Bollywood",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/2XASeBk.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMClassic.tr",
-      "name": "GEM Classic",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "classic"
-      ],
-      "logo": "https://i.imgur.com/25BhuOf.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMComedy.tr",
-      "name": "GEM Comedy",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "comedy"
-      ],
-      "logo": "https://i.imgur.com/FuscfJW.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMDrama.tr",
-      "name": "GEM Drama",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/k2pGyRH.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMDramaPlus.tr",
-      "name": "GEM Drama +",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://gemgroup.tv/assets/images/channels/icon_7.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMEntertainment.tr",
-      "name": "GEM Entertainment",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://www.gemgroup.tv/assets/images/channels/icon_8.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMFilm.tr",
-      "name": "GEM Film",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/nrFz3LU.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMFit.tr",
-      "name": "GEM Fit",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/7FQxaII.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMFood.tr",
-      "name": "GEM Food",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "cooking"
-      ],
-      "logo": "https://i.imgur.com/SMtSinK.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMJunior.tr",
-      "name": "GEM Junior",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/jK8yzj2.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMKids.tr",
-      "name": "GEM Kids",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/ArkjaFk.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMLife.tr",
-      "name": "GEM Life",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "lifestyle"
-      ],
-      "logo": "https://i.imgur.com/gI8qePa.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMMifa.tr",
-      "name": "GEM Mifa",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/qlI7o7V.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMMifaPlus.tr",
-      "name": "GEM Mifa +",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/8FIAqR5.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMNature.tr",
-      "name": "GEM Nature",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://i.imgur.com/ENvOMDQ.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMOnyx.tr",
-      "name": "GEM Onyx",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/gXRIAw4.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMPixel.tr",
-      "name": "GEM Pixel",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.ibb.co/Q3tkbPrn/icon-27.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMRiver.tr",
-      "name": "GEM River",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/yJ6f1B6.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMRiverPlus.tr",
-      "name": "GEM River +",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://gemgroup.tv/assets/images/channels/icon_29.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMRubix.tr",
-      "name": "GEM Rubix",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/cDjOj58.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMRubixPlus.tr",
-      "name": "GEM Rubix +",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://gemgroup.tv/assets/images/channels/icon_31.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMSeriesPlus.tr",
-      "name": "GEM Series +",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "series"
-      ],
-      "logo": "https://gemgroup.tv/assets/images/channels/icon_33.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
       "id": "GemShoppingNetwork.us",
       "name": "Gem Shopping Network",
       "country": "US",
@@ -37172,32 +36849,6 @@
       ],
       "logo": "https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png",
       "website": "https://gemlive.tv/"
-    },
-    {
-      "id": "GEMTV.tr",
-      "name": "GEM TV",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://gemgroup.tv/assets/images/channels/icon_16.png",
-      "website": "https://www.gemgroup.tv/"
-    },
-    {
-      "id": "GEMTVPlus.tr",
-      "name": "GEM TV +",
-      "country": "TR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://gemgroup.tv/assets/images/channels/icon_17.png",
-      "website": "https://www.gemgroup.tv/"
     },
     {
       "id": "GenerationsTV.fr",
@@ -39139,21 +38790,6 @@
       ],
       "logo": "https://i.imgur.com/RHgaPCk.png",
       "website": "https://gyongyostv.hu/"
-    },
-    {
-      "id": "GZT.tr",
-      "name": "GZT",
-      "country": "TR",
-      "languages": [
-        "eng",
-        "tur"
-      ],
-      "categories": [
-        "documentary",
-        "series"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-      "website": "https://www.gzt.com/"
     },
     {
       "id": "Haarlem105TV.nl",
@@ -46323,19 +45959,6 @@
       "website": "http://www.kanal26.tv/"
     },
     {
-      "id": "Kanal3.tr",
-      "name": "Kanal 3",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/eXErSv0.png",
-      "website": "http://kanal3.com.tr/"
-    },
-    {
       "id": "Kanal32.tr",
       "name": "Kanal 32",
       "country": "TR",
@@ -46347,32 +45970,6 @@
       ],
       "logo": null,
       "website": "http://www.kanal32.com.tr/"
-    },
-    {
-      "id": "Kanal33.tr",
-      "name": "Kanal 33",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/5WYaoFZ.png",
-      "website": "http://www.kanal33.com.tr/"
-    },
-    {
-      "id": "Kanal34.tr",
-      "name": "Kanal 34",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/SIaI6Sj.png",
-      "website": "https://kanal34.tv/"
     },
     {
       "id": "Kanal5.mk",
@@ -48377,6 +47974,58 @@
       "website": "http://www.krttv.com.tr/"
     },
     {
+      "id": "KSASports1.sa",
+      "name": "KSA Sports 1",
+      "country": "SA",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/ONKNOAp.png",
+      "website": "https://www.aloula.sa/live/ksa-sports1"
+    },
+    {
+      "id": "KSASports2.sa",
+      "name": "KSA Sports 2",
+      "country": "SA",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/v8ULLqg.png",
+      "website": "https://www.aloula.sa/live/ksa-sports2"
+    },
+    {
+      "id": "KSASports3.sa",
+      "name": "KSA Sports 3",
+      "country": "SA",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/BXfCvez.png",
+      "website": "https://www.aloula.sa/live/ksa-sports3"
+    },
+    {
+      "id": "KSASports4.sa",
+      "name": "KSA Sports 4",
+      "country": "SA",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/TNZEKP6.png",
+      "website": null
+    },
+    {
       "id": "KSCE381.us",
       "name": "KSCE 38.1",
       "country": "US",
@@ -48990,6 +48639,19 @@
       ],
       "logo": "https://i.imgur.com/JxTzUEq.png",
       "website": "http://la36.org/"
+    },
+    {
+      "id": "La5.it",
+      "name": "La5",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/La5_Mediaset.svg/960px-La5_Mediaset.svg.png",
+      "website": "https://www.mediasetplay.mediaset.it/la5"
     },
     {
       "id": "LA7.it",
@@ -59378,19 +59040,6 @@
       "website": "http://www.natgeowild.ro/"
     },
     {
-      "id": "NationalGeographicWild.tr",
-      "name": "National Geographic Wild",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-      "website": "http://natgeotv.com/tr/wild"
-    },
-    {
       "id": "NationalIranianCongressTV.us",
       "name": "National Iranian Congress TV",
       "country": "US",
@@ -59493,20 +59142,6 @@
       ],
       "logo": "https://i.imgur.com/a7tNaD5.png",
       "website": "http://www.nattv.com/"
-    },
-    {
-      "id": "NaturalTV.tr",
-      "name": "Natural TV",
-      "country": "TR",
-      "languages": [
-        "eng",
-        "fra"
-      ],
-      "categories": [
-        "culture"
-      ],
-      "logo": "https://i.imgur.com/rfcJ674.png",
-      "website": null
     },
     {
       "id": "NatureTime.ca",
@@ -72985,19 +72620,6 @@
       "website": "https://www.primantenna.tv/"
     },
     {
-      "id": "PrimaPPV3.ro",
-      "name": "Prima PPV 3",
-      "country": "RO",
-      "languages": [
-        "ron"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": null,
-      "website": "https://www.primaplay.ro/live/ppv3"
-    },
-    {
       "id": "PrimaTV.it",
       "name": "Prima TV",
       "country": "IT",
@@ -73977,17 +73599,6 @@
       ],
       "logo": "https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png",
       "website": "https://pluto.tv/live-tv/puto-tv-classic-tv-crime-drama-ca/details"
-    },
-    {
-      "id": "QafTV.tr",
-      "name": "Qaf TV",
-      "country": "TR",
-      "languages": [
-        "ara"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/hrk7Uce.png",
-      "website": "https://www.qaf.tv/"
     },
     {
       "id": "QatarTelevision.qa",
@@ -75467,6 +75078,19 @@
       "website": "https://www.radioitalia.it/radioitaliatrend.php"
     },
     {
+      "id": "RadioItaliaTV.it",
+      "name": "Radio Italia TV",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/XqNhQp6.png",
+      "website": "https://www.radioitalia.it/info/radio-italia-tv"
+    },
+    {
       "id": "RadioJND.nl",
       "name": "Radio JND",
       "country": "NL",
@@ -75826,6 +75450,17 @@
       ],
       "logo": "https://i.imgur.com/x98pulH.png",
       "website": "https://www.radiopuntorojo.com/"
+    },
+    {
+      "id": "RadioRadioTV.it",
+      "name": "Radio Radio TV",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/ZDHBfdI.png",
+      "website": "https://www.radioradio.it/"
     },
     {
       "id": "RadioRAM.pl",
@@ -77617,6 +77252,19 @@
       "website": "https://noticias.r7.com/record-news/"
     },
     {
+      "id": "RecordTVSaoPaulo.br",
+      "name": "RecordTV Sao Paulo",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
+      "website": "http://recordtv.r7.com/"
+    },
+    {
       "id": "RedADvenirTV.bo",
       "name": "RedADvenir TV",
       "country": "BO",
@@ -78108,6 +77756,19 @@
       ],
       "logo": "https://i.imgur.com/oAygpDw.png",
       "website": "https://reinoinfantil.tv/"
+    },
+    {
+      "id": "ReiTV.it",
+      "name": "Rei TV",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": null,
+      "website": "https://www.reitv.it/live_tv.html"
     },
     {
       "id": "RemontyTV.pl",
@@ -80634,7 +80295,7 @@
       "categories": [
         "general"
       ],
-      "logo": "https://i.imgur.com/1AEhXyS.png",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/dd/RTVi_2026.svg/revision/latest?cb=20260629122342",
       "website": "https://www.rtvi.com/"
     },
     {
@@ -89674,19 +89335,6 @@
       "website": "https://techno24.tv/"
     },
     {
-      "id": "T2Movies.ir",
-      "name": "T2 Movies",
-      "country": "IR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": null,
-      "website": null
-    },
-    {
       "id": "T2TV.ir",
       "name": "T2 TV",
       "country": "IR",
@@ -93611,19 +93259,6 @@
       "website": null
     },
     {
-      "id": "TGRTBelgesel.tr",
-      "name": "TGRT Belgesel",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/VwWTnf0.png",
-      "website": "https://www.tgrtbelgesel.com.tr/"
-    },
-    {
       "id": "TGRTHaber.tr",
       "name": "TGRT Haber",
       "country": "TR",
@@ -95281,7 +94916,7 @@
         "series"
       ],
       "logo": "https://tlmas.elektamedia.com/assets/imgs/logo.png",
-      "website": "https://tlmas.elektamedia.com/"
+      "website": "https://tlmas.kift.live/"
     },
     {
       "id": "TLPlusSantaAna.sv",
@@ -95831,6 +95466,19 @@
       ],
       "logo": "https://i.imgur.com/3yXRbQy.png",
       "website": "http://www.tooncast.tv/"
+    },
+    {
+      "id": "TooncastBrasil.br",
+      "name": "Tooncast Brasil",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "kids"
+      ],
+      "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+      "website": null
     },
     {
       "id": "ToonGoggles.us",
@@ -96745,17 +96393,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/iOCQdyD.png",
       "website": "https://www.trt2.com.tr/"
-    },
-    {
-      "id": "TRT3.tr",
-      "name": "TRT 3",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/JrWFwBd.png",
-      "website": null
     },
     {
       "id": "TRTArabi.tr",
@@ -98945,6 +98582,17 @@
       "website": "https://tvcanalsur.com.do/en-vivo/"
     },
     {
+      "id": "TVCancaoNova.br",
+      "name": "TV Cancao Nova",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/OaM9hkH.png",
+      "website": null
+    },
+    {
       "id": "TVCanindeyu.py",
       "name": "TV Canindeyu",
       "country": "PY",
@@ -101053,17 +100701,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/jzv1ssE.png",
       "website": null
-    },
-    {
-      "id": "TVNET.tr",
-      "name": "TVNET",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/mQo8yWQ.png",
-      "website": "https://www.tvnet.com.tr/"
     },
     {
       "id": "TVNGlobal.co",
@@ -105832,6 +105469,19 @@
       ],
       "logo": "https://i.imgur.com/lxv1lre.png",
       "website": "https://www.vidanuevaradio.cl/vida-nueva-television/"
+    },
+    {
+      "id": "VideoMediterraneo.it",
+      "name": "Video Mediterraneo",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": null,
+      "website": "https://www.videomediterraneo.it/live/"
     },
     {
       "id": "VideoMixTV.us",
