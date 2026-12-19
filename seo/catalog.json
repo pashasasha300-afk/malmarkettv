@@ -5431,6 +5431,19 @@
       "website": "https://www.aiknewshd.tv/"
     },
     {
+      "id": "AIONTV.do",
+      "name": "AION TV",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/DBvm7YS.png",
+      "website": "https://aiontelevision.com/"
+    },
+    {
       "id": "AirConnectTV.fr",
       "name": "Air Connect TV",
       "country": "FR",
@@ -7263,6 +7276,19 @@
       ],
       "logo": "https://tv.alterna.ar/alternatv.png",
       "website": "https://tv.alterna.ar/"
+    },
+    {
+      "id": "Althania.sy",
+      "name": "Althania",
+      "country": "SY",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
+      "website": "https://www.althania.tv/"
     },
     {
       "id": "AltMediaTV.py",
@@ -12351,6 +12377,19 @@
       "website": "https://www.bvnews24.com/"
     },
     {
+      "id": "BaniVision.do",
+      "name": "Bani Vision",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png",
+      "website": "https://www.banivision.com/"
+    },
+    {
       "id": "BanjarTV.id",
       "name": "Banjar TV",
       "country": "ID",
@@ -13754,7 +13793,9 @@
       "languages": [
         "eng"
       ],
-      "categories": [],
+      "categories": [
+        "series"
+      ],
       "logo": "https://i.imgur.com/3uXQg7Y.png",
       "website": "https://pluto.tv/en/live-tv/beyond-belief-fact-or-fiction-gb"
     },
@@ -16530,7 +16571,9 @@
       "languages": [
         "fra"
       ],
-      "categories": [],
+      "categories": [
+        "kids"
+      ],
       "logo": "https://i.imgur.com/RgKaoe4.png",
       "website": null
     },
@@ -20071,24 +20114,6 @@
       "website": "http://www.cartoonnetworkla.com/"
     },
     {
-      "id": "CartoonNetworkWesternEurope.uk",
-      "name": "Cartoon Network Western Europe",
-      "country": "UK",
-      "languages": [
-        "eng",
-        "nld",
-        "nor",
-        "por",
-        "swe"
-      ],
-      "categories": [
-        "animation",
-        "kids"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "website": null
-    },
-    {
       "id": "CasaItalia53.it",
       "name": "Casa Italia 53",
       "country": "IT",
@@ -20318,7 +20343,9 @@
       "languages": [
         "eng"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/xflShTG.png",
       "website": "https://www.cbc.ca/television"
     },
@@ -23561,6 +23588,19 @@
       ],
       "logo": "https://i.imgur.com/fJD7OxB.png",
       "website": "https://www.vivalivetv.com/channel/claro-tv-dominicana"
+    },
+    {
+      "id": "ClaroVisionTV.do",
+      "name": "Claro Vision TV",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/MpTgJMJ.png",
+      "website": null
     },
     {
       "id": "ClassCNBC.it",
@@ -31809,19 +31849,6 @@
       "website": "https://www.elementalchannel.com.br/"
     },
     {
-      "id": "EmanChannel.uk",
-      "name": "Eman Channel",
-      "country": "UK",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/ugn0DWe.png",
-      "website": "https://www.emanchannel.tv/"
-    },
-    {
       "id": "EmanTv.iq",
       "name": "EmanTv",
       "country": "IQ",
@@ -35141,19 +35168,6 @@
       ],
       "logo": "https://www.fishtv.com/public/site/images/logos/fishtv.svg",
       "website": "https://www.fishtv.com/"
-    },
-    {
-      "id": "FITE247.us",
-      "name": "FITE 24/7",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/ESV6qgH.png",
-      "website": "https://watch.plex.tv/live-tv/channel/fite-24-7"
     },
     {
       "id": "FIXTV.hu",
@@ -40837,6 +40851,19 @@
       "website": "https://pluto.tv/live-tv/hogans-heroes/details"
     },
     {
+      "id": "HogarTV.co",
+      "name": "Hogar TV",
+      "country": "CO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "lifestyle"
+      ],
+      "logo": "https://i.imgur.com/zqovMhf.png",
+      "website": null
+    },
+    {
       "id": "Hogspanning.se",
       "name": "Hogspanning",
       "country": "SE",
@@ -42040,7 +42067,9 @@
       "languages": [
         "fra"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png",
       "website": "https://ici.radio-canada.ca/tele"
     },
@@ -43504,19 +43533,6 @@
       "website": "https://iontelevision.com/"
     },
     {
-      "id": "IonTV.uk",
-      "name": "Ion TV",
-      "country": "UK",
-      "languages": [
-        "ben"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/E8VwnK7.png",
-      "website": "http://www.iontv.co.uk/"
-    },
-    {
       "id": "IONTV.us",
       "name": "ION TV",
       "country": "US",
@@ -43584,32 +43600,6 @@
       ],
       "logo": "https://i.imgur.com/HPVsIa4.png",
       "website": "https://iqraa.com/"
-    },
-    {
-      "id": "IqraBangla.uk",
-      "name": "Iqra Bangla",
-      "country": "UK",
-      "languages": [
-        "ben"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/BZBZAeC.png",
-      "website": "https://iqra.tv/iqra-bangla/"
-    },
-    {
-      "id": "IqraTV.uk",
-      "name": "Iqra TV",
-      "country": "UK",
-      "languages": [
-        "urd"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://iqra.tv/wp-content/uploads/2019/12/IQ-logo-light-120px.png",
-      "website": "https://iqra.tv/"
     },
     {
       "id": "IquiqueTV.cl",
@@ -45939,19 +45929,6 @@
       ],
       "logo": "https://i.imgur.com/XPyOTZF.jpeg",
       "website": "https://www.kaloopy.com/"
-    },
-    {
-      "id": "KalsanTV.uk",
-      "name": "Kalsan TV",
-      "country": "UK",
-      "languages": [
-        "som"
-      ],
-      "categories": [
-        "culture"
-      ],
-      "logo": "https://i.imgur.com/AqyY1bR.png",
-      "website": "http://kalsantv.com/"
     },
     {
       "id": "KaluTV.co",
@@ -51463,7 +51440,7 @@
         "zho"
       ],
       "categories": [
-        "outdoor"
+        "documentary"
       ],
       "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
       "website": "https://tv.lovenature.com/"
@@ -51810,6 +51787,19 @@
       ],
       "logo": "https://images.pluto.tv/channels/61c1e0f1d6d97900076ea16f/colorLogoPNG.png",
       "website": "https://pluto.tv/live-tv/luksusfellen-sverige-no/details"
+    },
+    {
+      "id": "LunaTVCanal53.do",
+      "name": "Luna TV Canal 53",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/EvX5aqI.png",
+      "website": "https://lunatv.do/"
     },
     {
       "id": "LuxembourgGlobalRadioTV.lu",
@@ -56533,6 +56523,19 @@
       "website": "https://montgomerycommunitymediatv.org/CablecastPublicSite/watch/4?channel=2"
     },
     {
+      "id": "MontonesTV.do",
+      "name": "Montones TV",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
+      "website": "https://montonestv.com/"
+    },
+    {
       "id": "MoonbugKids.uk",
       "name": "Moonbug Kids",
       "country": "UK",
@@ -60042,6 +60045,19 @@
       "website": "https://watch.plex.tv/live-tv/channel/new-k-id"
     },
     {
+      "id": "NewMediaTV.uk",
+      "name": "New Media TV",
+      "country": "UK",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/oKPQX1q.png",
+      "website": "https://newmediatvuk.com/"
+    },
+    {
       "id": "News1.th",
       "name": "News1",
       "country": "TH",
@@ -61245,33 +61261,6 @@
       ],
       "logo": "https://i.imgur.com/E84jnP8.png",
       "website": "http://www.nickelodeon.fr/"
-    },
-    {
-      "id": "Nickelodeon.pl",
-      "name": "Nickelodeon",
-      "country": "PL",
-      "languages": [
-        "pol",
-        "ukr"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://i.imgur.com/E84jnP8.png",
-      "website": "http://www.nick.com.pl/"
-    },
-    {
-      "id": "Nickelodeon.pt",
-      "name": "Nickelodeon",
-      "country": "PT",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
-      "website": "https://www.nickelodeon.pt/"
     },
     {
       "id": "NickelodeonClasico.us",
@@ -66669,6 +66658,19 @@
       ],
       "logo": "https://i.imgur.com/A4gqEmG.png",
       "website": "http://www.payvandtv.com/home.html"
+    },
+    {
+      "id": "PBC.uk",
+      "name": "PBC",
+      "country": "UK",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/10000/10000/skychb1011.png",
+      "website": "https://panjabbc.com/"
     },
     {
       "id": "PBCTapeshTV.us",
@@ -72727,9 +72729,11 @@
       "name": "Prime Asia TV",
       "country": "CA",
       "languages": [
-        "eng"
+        "pan"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",
       "website": "http://primeasiatv.com/"
     },
@@ -78237,6 +78241,19 @@
       "website": null
     },
     {
+      "id": "RevelationTV.uk",
+      "name": "Revelation TV",
+      "country": "UK",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/j5VwGmL.png",
+      "website": "https://revelationtv.com/"
+    },
+    {
       "id": "REVNAction.us",
       "name": "REV'N Action",
       "country": "US",
@@ -79487,6 +79504,19 @@
       ],
       "logo": "https://i.imgur.com/aeu5zIC.png",
       "website": "https://rtd.rt.com/"
+    },
+    {
+      "id": "RTelevision.do",
+      "name": "R Television",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
+      "website": "https://www.rteve.com/"
     },
     {
       "id": "RTenEspanol.ru",
@@ -82422,7 +82452,9 @@
       "languages": [
         "fra"
       ],
-      "categories": [],
+      "categories": [
+        "education"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",
       "website": "https://savoir.media/"
     },
@@ -84698,19 +84730,6 @@
       "website": null
     },
     {
-      "id": "SkyNewsWeather.uk",
-      "name": "Sky News Weather",
-      "country": "UK",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "weather"
-      ],
-      "logo": "https://pbs.twimg.com/profile_images/1604994875459518464/lGt2wEqM_400x400.jpg",
-      "website": "https://news.sky.com/weather"
-    },
-    {
       "id": "SkyRacing1.au",
       "name": "Sky Racing 1",
       "country": "AU",
@@ -85514,7 +85533,7 @@
         "por"
       ],
       "categories": [
-        "movies"
+        "entertainment"
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
       "website": "https://br.sonychannel.com/"
@@ -85527,7 +85546,7 @@
         "spa"
       ],
       "categories": [
-        "movies"
+        "entertainment"
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
       "website": "https://la.sonychannel.com/"
@@ -85540,7 +85559,7 @@
         "spa"
       ],
       "categories": [
-        "movies"
+        "entertainment"
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
       "website": "https://la.sonychannel.com/"
@@ -91176,6 +91195,19 @@
       "website": null
     },
     {
+      "id": "Telefuturo.do",
+      "name": "Telefuturo",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/QpnctoU.png",
+      "website": "http://telefuturo.com.do/"
+    },
+    {
       "id": "Teleganes.es",
       "name": "Teleganes",
       "country": "ES",
@@ -92455,6 +92487,19 @@
       "website": "https://dominicanchannels.com/teletur-tv/"
     },
     {
+      "id": "Teleuniverso.do",
+      "name": "Teleuniverso",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/gQev8ST.png",
+      "website": "https://teleuniversotv.com/"
+    },
+    {
       "id": "TeleUno.cr",
       "name": "Tele Uno",
       "country": "CR",
@@ -93659,7 +93704,9 @@
       "languages": [
         "eng"
       ],
-      "categories": [],
+      "categories": [
+        "sports"
+      ],
       "logo": "https://i.imgur.com/xwntWOP.png",
       "website": "https://thecowboychannelcanada.ca/"
     },
@@ -94868,7 +94915,9 @@
       "languages": [
         "eng"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/LgFpfX7.png",
       "website": "http://www.tln.ca/"
     },
@@ -95214,7 +95263,7 @@
         "spa"
       ],
       "categories": [
-        "general"
+        "entertainment"
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "website": "http://www.tntla.com/"
@@ -95332,6 +95381,17 @@
       ],
       "logo": "https://i.imgur.com/NuYwGok.png",
       "website": "http://www.todonovelas.es/"
+    },
+    {
+      "id": "TogetherTV.uk",
+      "name": "Together TV",
+      "country": "UK",
+      "languages": [
+        "eng"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/wf62HhM.png",
+      "website": "https://www.togethertv.com/"
     },
     {
       "id": "TOIGlobal.in",
@@ -96939,6 +96999,19 @@
       "website": "https://gia.tv/watchssh101.php?psid=54"
     },
     {
+      "id": "TurismoRDTV.do",
+      "name": "Turismo RDTV",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "travel"
+      ],
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg",
+      "website": "https://www.vivalivetv.com/channel/turismo-tv"
+    },
+    {
       "id": "TurismoTravelTV.cl",
       "name": "Turismo Travel TV",
       "country": "CL",
@@ -97893,10 +97966,11 @@
       "name": "TVA",
       "country": "CA",
       "languages": [
-        "eng",
         "fra"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/M9WTiBP.png",
       "website": "https://tvaplus.ca/"
     },
@@ -103837,7 +103911,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "general"
+      ],
       "logo": "https://i.imgur.com/NpBJT6P.png",
       "website": "http://www.univision.com/"
     },
@@ -104099,28 +104175,6 @@
       ],
       "logo": "https://i.imgur.com/2AK61FQ.png",
       "website": "https://tv.utalca.cl/"
-    },
-    {
-      "id": "UtsavBharat.uk",
-      "name": "Utsav Bharat",
-      "country": "UK",
-      "languages": [
-        "hin"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/IQ2n0WY.png",
-      "website": "https://www.hotstar.com/"
-    },
-    {
-      "id": "UtsavPlus.uk",
-      "name": "Utsav Plus",
-      "country": "UK",
-      "languages": [
-        "hin"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/TERVtWT.png",
-      "website": "https://www.hotstar.com/"
     },
     {
       "id": "UTV.cl",
@@ -105262,19 +105316,6 @@
       "website": "https://skazka-tv.com/"
     },
     {
-      "id": "VH010.us",
-      "name": "VH010",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
-      "website": "https://botflix.tv/watch/vh010"
-    },
-    {
       "id": "VH1QueensofReality.us",
       "name": "VH1 Queens of Reality",
       "country": "US",
@@ -105430,7 +105471,9 @@
       "languages": [
         "eng"
       ],
-      "categories": [],
+      "categories": [
+        "documentary"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png",
       "website": "https://www.vicetv.com/"
     },
@@ -107757,7 +107800,9 @@
       "languages": [
         "eng"
       ],
-      "categories": [],
+      "categories": [
+        "outdoor"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png",
       "website": "https://wildtv.ca/"
     },
