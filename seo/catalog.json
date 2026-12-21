@@ -38751,6 +38751,19 @@
       "website": "https://guineetv1.com/"
     },
     {
+      "id": "GuizhouTV.cn",
+      "name": "Guizhou TV",
+      "country": "CN",
+      "languages": [
+        "zho"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/nkcKCdr.png",
+      "website": "https://www.gzstv.com/"
+    },
+    {
       "id": "GujaratFirst.in",
       "name": "Gujarat First",
       "country": "IN",
@@ -47877,17 +47890,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/2c/Sanandaj_KORDESTAN.svg/960px-Sanandaj_KORDESTAN.svg.png",
       "website": null
-    },
-    {
-      "id": "KordiaTV.nz",
-      "name": "Kordia TV",
-      "country": "NZ",
-      "languages": [
-        "eng"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/BQ0qWzX.png",
-      "website": "https://www.kordia.co.nz/contact"
     },
     {
       "id": "KoreanCentralTelevision.kp",
@@ -80109,6 +80111,19 @@
       "website": "https://rtv21.tv/"
     },
     {
+      "id": "RTV21Sat.rs",
+      "name": "RTV 21 Sat",
+      "country": "RS",
+      "languages": [
+        "ser"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/RTV%2021%20Sat.jpeg",
+      "website": "https://rtv21.tv/"
+    },
+    {
       "id": "RTV38.it",
       "name": "RTV38",
       "country": "IT",
@@ -82103,7 +82118,9 @@
       "name": "Saraounia TV",
       "country": "NE",
       "languages": [
-        "fra"
+        "dje",
+        "fra",
+        "hau"
       ],
       "categories": [
         "general"
@@ -86803,6 +86820,20 @@
       "website": "https://www.hotstar.com/channels/star-pravah"
     },
     {
+      "id": "STARRADIOSHOWTV.us",
+      "name": "STAR RADIO SHOW TV",
+      "country": "US",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "entertainment",
+        "music"
+      ],
+      "logo": "https://cbox.im/i/kE0Bz.png",
+      "website": "https://starradioshow.com/"
+    },
+    {
       "id": "StarTamilTelevision.lk",
       "name": "Star Tamil Television",
       "country": "LK",
@@ -87021,6 +87052,19 @@
       ],
       "logo": "https://i.imgur.com/bIheNAI.png",
       "website": "https://sterktv1.net/"
+    },
+    {
+      "id": "StingrayAlternative.ca",
+      "name": "Stingray Alternative",
+      "country": "CA",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "website": null
     },
     {
       "id": "StingrayCityscapes.ca",
@@ -87298,19 +87342,6 @@
         "music"
       ],
       "logo": "https://i.imgur.com/duwc8E8.png",
-      "website": null
-    },
-    {
-      "id": "StingrayRockAlternative.ca",
-      "name": "Stingray Rock Alternative",
-      "country": "CA",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.imgur.com/mt8ulVX.png",
       "website": null
     },
     {
