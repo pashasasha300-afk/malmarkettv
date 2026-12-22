@@ -97097,7 +97097,7 @@
         "general"
       ],
       "logo": "https://i.imgur.com/nQNOHJx.png",
-      "website": "https://www.tv1.rw/"
+      "website": "https://prime.tv1.rw/"
     },
     {
       "id": "TV1.tr",
@@ -100924,6 +100924,28 @@
       "website": "https://www.tvoplay.no/"
     },
     {
+      "id": "TVP1.pl",
+      "name": "TVP1",
+      "country": "PL",
+      "languages": [
+        "pol"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/ewpSjBs.png",
+      "website": "https://tvp1.tvp.pl/"
+    },
+    {
+      "id": "TVP2.pl",
+      "name": "TVP2",
+      "country": "PL",
+      "languages": [
+        "pol"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/XxCc32B.png",
+      "website": "https://tvp2.tvp.pl/"
+    },
+    {
       "id": "TVPadreCicero.br",
       "name": "TV Padre Cicero",
       "country": "BR",
@@ -101028,6 +101050,17 @@
       "website": "https://tvpacifico.mx/"
     },
     {
+      "id": "TVPDokument.pl",
+      "name": "TVP Dokument",
+      "country": "PL",
+      "languages": [
+        "pol"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/oQUNtzs.png",
+      "website": "https://www.tvp.pl/50782031/tvpdokument"
+    },
+    {
       "id": "TVPeru.pe",
       "name": "TV Peru",
       "country": "PE",
@@ -101067,6 +101100,17 @@
       ],
       "logo": "https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png",
       "website": null
+    },
+    {
+      "id": "TVPHistoria.pl",
+      "name": "TVP Historia",
+      "country": "PL",
+      "languages": [
+        "pol"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/Bc4QZiy.png",
+      "website": "https://historia.tvp.pl/"
     },
     {
       "id": "TVPiKanal.rs",
@@ -101184,6 +101228,17 @@
       "website": "https://tvpacifico.mx/"
     },
     {
+      "id": "TVPNauka.pl",
+      "name": "TVP Nauka",
+      "country": "PL",
+      "languages": [
+        "pol"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/ga5Z8jf.png",
+      "website": "https://nauka.tvp.pl/"
+    },
+    {
       "id": "TVPObregon.mx",
       "name": "TVP Obregon",
       "country": "MX",
@@ -101239,6 +101294,30 @@
       "categories": [],
       "logo": "https://i.imgur.com/c33suOT.png",
       "website": null
+    },
+    {
+      "id": "TVPRozrywka.pl",
+      "name": "TVP Rozrywka",
+      "country": "PL",
+      "languages": [
+        "pol"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/05Vx5px.png",
+      "website": "https://tvprozrywka.tvp.pl/"
+    },
+    {
+      "id": "TVPSport.pl",
+      "name": "TVP Sport",
+      "country": "PL",
+      "languages": [
+        "pol"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/JUZDOCO.png",
+      "website": "https://sport.tvp.pl/"
     },
     {
       "id": "TVPublicaFueguina.ar",
