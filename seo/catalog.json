@@ -5125,19 +5125,6 @@
       "website": "https://www.radioagricultura.cl/agricultura-tv/"
     },
     {
-      "id": "AgroBrasilTV.br",
-      "name": "AgroBrasil TV",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "outdoor"
-      ],
-      "logo": "https://i.imgur.com/aNkP7Zd.png",
-      "website": "http://agrobrasiltv.com.br/"
-    },
-    {
       "id": "AgroCanal.br",
       "name": "AgroCanal",
       "country": "BR",
@@ -5745,17 +5732,6 @@
       ],
       "logo": "https://i.imgur.com/vBPmUQA.png",
       "website": "https://www.utrk.kg/kg/live/tv?channel=42"
-    },
-    {
-      "id": "AlauTV.kz",
-      "name": "Alau TV",
-      "country": "KZ",
-      "languages": [
-        "kaz"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/gK6ZRzp.png",
-      "website": null
     },
     {
       "id": "AlawlaTV.iq",
@@ -9449,19 +9425,6 @@
       "website": "http://arb24.az/"
     },
     {
-      "id": "ArboldeVidaTV.sv",
-      "name": "Arbol de Vida TV",
-      "country": "SV",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/4sGDc4X.jpg",
-      "website": "https://www.iglesiaarboldevida.org/"
-    },
-    {
       "id": "ArchivosForenses.us",
       "name": "Archivos Forenses",
       "country": "US",
@@ -11821,19 +11784,6 @@
       ],
       "logo": "https://i.imgur.com/L6vE9Bz.png",
       "website": "https://baden-tv.com/"
-    },
-    {
-      "id": "BaharTV.af",
-      "name": "Bahar TV",
-      "country": "AF",
-      "languages": [
-        "prd"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_nErN-N8qBYQy7YZnf-eAS2A97TFf1Ljs7yv2nxsc6T3A=s160-c-k-c0x00ffffff-no-rj",
-      "website": "https://bahartv-af.com/"
     },
     {
       "id": "BahrainInternational.bh",
@@ -16934,19 +16884,6 @@
       "website": "https://sanluismas.com/"
     },
     {
-      "id": "Canal13Tabasco.mx",
-      "name": "Canal 13 Tabasco",
-      "country": "MX",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/SlycKgZ.png",
-      "website": "https://www.canal13mexico.com/"
-    },
-    {
       "id": "Canal13Tapachula.mx",
       "name": "Canal 13 Tapachula",
       "country": "MX",
@@ -17118,19 +17055,6 @@
       ],
       "categories": [],
       "logo": "https://i.imgur.com/7igGMwH.png",
-      "website": null
-    },
-    {
-      "id": "Canal25TVBarbastro.es",
-      "name": "Canal 25 TV Barbastro",
-      "country": "ES",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/p6YA5k0.png",
       "website": null
     },
     {
@@ -19202,19 +19126,6 @@
       ],
       "logo": "https://i.imgur.com/k8jxt12.png",
       "website": "https://canatvdigital.com/"
-    },
-    {
-      "id": "CandelariaTV.gt",
-      "name": "Candelaria TV",
-      "country": "GT",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/Mq1yoUQ.png",
-      "website": null
     },
     {
       "id": "CandelitaTV.pr",
@@ -21461,20 +21372,6 @@
       ],
       "logo": "https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoPNG.png",
       "website": "https://pluto.tv/live-tv/chappelles-show-se/details"
-    },
-    {
-      "id": "CharanaTV.lk",
-      "name": "Charana TV",
-      "country": "LK",
-      "languages": [
-        "sin"
-      ],
-      "categories": [
-        "education",
-        "entertainment"
-      ],
-      "logo": null,
-      "website": "https://charanatv.lk"
     },
     {
       "id": "CharapaTV.pe",
@@ -25093,20 +24990,6 @@
       "website": "https://www.13maxtv.com/en-vivo/"
     },
     {
-      "id": "CortsValencianes.es",
-      "name": "Corts Valencianes",
-      "country": "ES",
-      "languages": [
-        "cat",
-        "spa"
-      ],
-      "categories": [
-        "legislative"
-      ],
-      "logo": "https://i.imgur.com/bVkRBg5.png",
-      "website": "https://mediateca.cortsvalencianes.es/library/lives/"
-    },
-    {
       "id": "CosmosTv.ar",
       "name": "Cosmos Tv",
       "country": "AR",
@@ -26561,19 +26444,6 @@
       ],
       "logo": "https://i.imgur.com/4aTk45R.png",
       "website": "https://www.dangertv.com/about/terms"
-    },
-    {
-      "id": "DaoLaneXangTV.la",
-      "name": "Dao Lane Xang TV",
-      "country": "LA",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/yE7nZ6w.png",
-      "website": null
     },
     {
       "id": "DareToDreamNetwork.us",
@@ -30298,19 +30168,6 @@
       "website": "https://primary.ebs.co.kr/main/primary"
     },
     {
-      "id": "EcclesiaTV.ci",
-      "name": "Ecclesia TV",
-      "country": "CI",
-      "languages": [
-        "fra"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/mgabVFd.png",
-      "website": "http://ecclesiatvci.com/"
-    },
-    {
       "id": "EcclesiaTV.gr",
       "name": "Ecclesia TV",
       "country": "GR",
@@ -33844,19 +33701,6 @@
       "website": "https://www.fehervartv.hu/"
     },
     {
-      "id": "FemeninaTV.do",
-      "name": "Femenina TV",
-      "country": "DO",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3802-294x165-FFFFFF.jpg",
-      "website": "https://www.vivalivetv.com/channel/femenina-tv"
-    },
-    {
       "id": "FernandinaBeachChannel.us",
       "name": "Fernandina Beach Channel",
       "country": "US",
@@ -36712,19 +36556,6 @@
       "website": "https://pluto.tv/en/live-tv/glory-kickboxing"
     },
     {
-      "id": "GM7Digital.ec",
-      "name": "GM7 Digital",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3708-294x165-FFFFFF.jpg",
-      "website": "https://www.vivalivetv.com/channel/gm7-digital"
-    },
-    {
       "id": "GMDTV.gn",
       "name": "GMD TV",
       "country": "GN",
@@ -38461,19 +38292,6 @@
       "website": "https://www.hrbtv.net/folder79/folder81/"
     },
     {
-      "id": "HarbinMovieChannel.cn",
-      "name": "Harbin Movie Channel",
-      "country": "CN",
-      "languages": [
-        "zho"
-      ],
-      "categories": [
-        "movies"
-      ],
-      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-      "website": "https://www.hrbtv.net/folder79/folder87/"
-    },
-    {
       "id": "HardKnocks.ca",
       "name": "Hard Knocks",
       "country": "CA",
@@ -39298,19 +39116,6 @@
       ],
       "logo": "https://i.imgur.com/VTcdAJj.jpeg",
       "website": "https://hisglory.me/"
-    },
-    {
-      "id": "HisGraceTV.ke",
-      "name": "His Grace TV",
-      "country": "KE",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/uIlU5im.jpg",
-      "website": null
     },
     {
       "id": "HispanTV.ir",
@@ -44076,19 +43881,6 @@
       "website": "https://jobtv.ro/"
     },
     {
-      "id": "JoeFM.be",
-      "name": "Joe FM",
-      "country": "BE",
-      "languages": [
-        "nld"
-      ],
-      "categories": [
-        "music"
-      ],
-      "logo": "https://i.ibb.co/k9KJWzN/320px-Joe-radio-logo-2016-svg.png",
-      "website": "https://joe.be/"
-    },
-    {
       "id": "JoelOsteenNetwork.us",
       "name": "Joel Osteen Network",
       "country": "US",
@@ -44999,19 +44791,6 @@
       ],
       "logo": "https://i.imgur.com/51xCkXG.png",
       "website": "https://www.kanal12.net/"
-    },
-    {
-      "id": "Kanal12SprembergTV.de",
-      "name": "Kanal12 Spremberg TV",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.ibb.co/1LzJz7Y/Channels4-profile-7.jpg",
-      "website": "https://www.sprembergtv.de/"
     },
     {
       "id": "Kanal15.tr",
@@ -55060,19 +54839,6 @@
       "website": "https://monacoinfo.com/"
     },
     {
-      "id": "MonagasVision.ve",
-      "name": "Monagas Vision",
-      "country": "VE",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/yfgTa2d.png",
-      "website": "https://monagasvision.com/"
-    },
-    {
       "id": "MonaraTV.lk",
       "name": "Monara TV",
       "country": "LK",
@@ -56979,19 +56745,6 @@
       ],
       "logo": "https://i.imgur.com/TcB37yV.png",
       "website": "https://mvstv.com/"
-    },
-    {
-      "id": "MwangazaTV.ke",
-      "name": "Mwangaza TV",
-      "country": "KE",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/GjXfuSh.png",
-      "website": null
     },
     {
       "id": "MyanmarInternationalTV.mm",
@@ -61236,19 +60989,6 @@
       "website": "http://pr.nsmall.com/"
     },
     {
-      "id": "NSShopPlus.kr",
-      "name": "NS Shop+",
-      "country": "KR",
-      "languages": [
-        "kor"
-      ],
-      "categories": [
-        "shop"
-      ],
-      "logo": "https://i.imgur.com/7KmXNci.png",
-      "website": "http://pr.nsmall.com/"
-    },
-    {
       "id": "NST.ru",
       "name": "NST",
       "country": "RU",
@@ -64920,19 +64660,6 @@
       "website": null
     },
     {
-      "id": "Parlamentsfernsehen4.de",
-      "name": "Parlamentsfernsehen 4",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [
-        "legislative"
-      ],
-      "logo": "https://i.imgur.com/mksEgwx.png",
-      "website": null
-    },
-    {
       "id": "ParliamentTV.nz",
       "name": "Parliament TV",
       "country": "NZ",
@@ -66591,19 +66318,6 @@
       ],
       "logo": "https://static.tildacdn.biz/tild6366-6336-4230-b562-656138633562/___TV-___188-76.webp",
       "website": "https://plustv.by/"
-    },
-    {
-      "id": "PlusTV.ec",
-      "name": "Plus TV",
-      "country": "EC",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/TZqOINg.png",
-      "website": "https://plustv.com.ec/"
     },
     {
       "id": "PlusTV.pa",
@@ -71339,19 +71053,6 @@
       "website": "https://www.probusinesstv.ru/"
     },
     {
-      "id": "ProclamacionTV.ve",
-      "name": "Proclamacion TV",
-      "country": "VE",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/8dt7awY.jpeg",
-      "website": "https://proclamaciontv.com/"
-    },
-    {
       "id": "ProductivaTV.py",
       "name": "Productiva TV",
       "country": "PY",
@@ -74107,20 +73808,6 @@
       ],
       "logo": "https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",
       "website": "https://www.radiooltenia.ro/"
-    },
-    {
-      "id": "RadioRomaniaResita.ro",
-      "name": "Radio Romania Resita",
-      "country": "RO",
-      "languages": [
-        "ron"
-      ],
-      "categories": [
-        "general",
-        "music"
-      ],
-      "logo": "https://www.radioresita.ro/wp-content/themes/radioresita/images/custom/logo-main.svg",
-      "website": "https://www.radioresita.ro/"
     },
     {
       "id": "RadioRomaniaTarguMures.ro",
@@ -78301,17 +77988,6 @@
       "website": "https://www.rtl2.de/"
     },
     {
-      "id": "RTMPlus.cz",
-      "name": "RTM+",
-      "country": "CZ",
-      "languages": [
-        "ces"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/RNdcP2J.png",
-      "website": "http://www.rtmplus.cz/"
-    },
-    {
       "id": "RTMTV.it",
       "name": "RTM TV",
       "country": "IT",
@@ -80854,19 +80530,6 @@
       ],
       "logo": "https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png",
       "website": null
-    },
-    {
-      "id": "SayareTV.ke",
-      "name": "Sayare TV",
-      "country": "KE",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/M2Fnxj7.png",
-      "website": "https://www.sayare.co.ke/"
     },
     {
       "id": "SBBTV.th",
@@ -83846,17 +83509,6 @@
       "website": "https://miasonovision.ec/"
     },
     {
-      "id": "SonusFM.de",
-      "name": "Sonus FM",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/h29rUcG.png",
-      "website": "https://www.sonus.fm/"
-    },
-    {
       "id": "SonyAath.in",
       "name": "Sony Aath",
       "country": "IN",
@@ -85895,19 +85547,6 @@
       ],
       "logo": "https://i.imgur.com/wnB0fWG.png",
       "website": "https://www.stlucie.k12.fl.us/"
-    },
-    {
-      "id": "StocktonGovTV.us",
-      "name": "Stockton Gov TV",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "legislative"
-      ],
-      "logo": "https://i.imgur.com/Ko4m4iw.png",
-      "website": "http://ww1.stocktonca.gov/"
     },
     {
       "id": "StorieCriminali.es",
@@ -88637,19 +88276,6 @@
       "website": "http://tdm.com.mo/"
     },
     {
-      "id": "TDMInformation.mo",
-      "name": "TDM Information",
-      "country": "MO",
-      "languages": [
-        "zho"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/h7HfsLx.png",
-      "website": "http://new.tdm.com.mo/c_tv/?ch=info"
-    },
-    {
       "id": "TDMMacauSatellite.mo",
       "name": "TDM-Macau Satellite",
       "country": "MO",
@@ -88840,17 +88466,6 @@
       ],
       "logo": "https://i.imgur.com/WVVIDoA.png",
       "website": "https://teftv.com/la-tef-en-directe/"
-    },
-    {
-      "id": "TegarTVLampung.id",
-      "name": "Tegar TV Lampung",
-      "country": "ID",
-      "languages": [
-        "ind"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/0Vp3f2J.png",
-      "website": "http://www.tegartv.com/"
     },
     {
       "id": "TehranTV.ir",
@@ -90780,17 +90395,6 @@
       "website": "https://www.televallo.it/"
     },
     {
-      "id": "TeleVenezia.it",
-      "name": "TeleVenezia",
-      "country": "IT",
-      "languages": [
-        "ita"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/RG4o4Ni.png",
-      "website": null
-    },
-    {
       "id": "Telever.do",
       "name": "Telever",
       "country": "DO",
@@ -91060,17 +90664,6 @@
       ],
       "logo": "https://i.imgur.com/jT95ZEI.png",
       "website": "https://tv-m.net/"
-    },
-    {
-      "id": "Televsesvit.ua",
-      "name": "Televsesvit",
-      "country": "UA",
-      "languages": [
-        "ukr"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/ygexoKO.png",
-      "website": "http://www.televsesvit.ua/"
     },
     {
       "id": "TelewizjaBiznesowa.pl",
@@ -91348,19 +90941,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/3CNvYUN.png",
       "website": "https://www.maoritelevision.com/tv/te-reo-channel"
-    },
-    {
-      "id": "Ternopil1.ua",
-      "name": "Ternopil 1",
-      "country": "UA",
-      "languages": [
-        "ukr"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/f5EtIzV.png",
-      "website": "http://ternopil1.com"
     },
     {
       "id": "TerraMaterWILD.de",
@@ -91821,17 +91401,6 @@
       ],
       "logo": "https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg",
       "website": "https://www.amarujalabonus.com/"
-    },
-    {
-      "id": "TheBuddhist.lk",
-      "name": "The Buddhist",
-      "country": "LK",
-      "languages": [
-        "sin"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/DUzOKWM.png",
-      "website": "https://www.thebuddhist.tv/"
     },
     {
       "id": "TheBurbankChannel.us",
@@ -92953,17 +92522,6 @@
       "categories": [],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/TIROL_TV_Logo_2019.png/960px-TIROL_TV_Logo_2019.png",
       "website": "http://www.tiroltv.at/"
-    },
-    {
-      "id": "TISTV.ua",
-      "name": "TIS TV",
-      "country": "UA",
-      "languages": [
-        "ukr"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/jDaoUt5.png",
-      "website": "http://www.tistv.news/"
     },
     {
       "id": "TiszaTV.hu",
@@ -94363,19 +93921,6 @@
       "website": "https://watch.plex.tv/live-tv/channel/tribeca-channel"
     },
     {
-      "id": "TribunaTV.sv",
-      "name": "Tribuna TV",
-      "country": "SV",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/C5vHpd0.png",
-      "website": "https://www.tribunatv.us/"
-    },
-    {
       "id": "Trigger.za",
       "name": "Trigger",
       "country": "ZA",
@@ -95048,17 +94593,6 @@
       ],
       "logo": "https://i.imgur.com/VUzMQ9S.png",
       "website": null
-    },
-    {
-      "id": "Tunevision.gt",
-      "name": "Tunevision",
-      "country": "GT",
-      "languages": [
-        "spa"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/XNiXqgj.png",
-      "website": "https://www.playgt.net/tunevision"
     },
     {
       "id": "Turbo.de",
@@ -97996,19 +97530,6 @@
       ],
       "logo": "https://i.imgur.com/Zo9lJgP.png",
       "website": "https://www.tvjohaniter.com/"
-    },
-    {
-      "id": "TVJurmala.lv",
-      "name": "TV Jurmala",
-      "country": "LV",
-      "languages": [
-        "lav"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/tQHkHD0.png",
-      "website": "https://jurmala.tv/tiesraide/"
     },
     {
       "id": "TVK.kh",
@@ -101347,19 +100868,6 @@
       "website": "https://radiusac.com.pe/"
     },
     {
-      "id": "UchuTV.pe",
-      "name": "Uchu TV",
-      "country": "PE",
-      "languages": [
-        "spa"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/xYGkUR9.png",
-      "website": "https://uchutv.com/"
-    },
-    {
       "id": "UCL.uy",
       "name": "UCL",
       "country": "UY",
@@ -103376,6 +102884,19 @@
       "website": "https://pluto.tv/en/live-tv/vevo-true-school-hip-hop"
     },
     {
+      "id": "VH010RobotMusicTelevision.us",
+      "name": "VH010 Robot Music Television",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "website": "https://botflix.tv/watch/vh010"
+    },
+    {
       "id": "VH1QueensofReality.us",
       "name": "VH1 Queens of Reality",
       "country": "US",
@@ -104396,20 +103917,6 @@
       ],
       "logo": "https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png",
       "website": "https://lovetvchannels.com/en/our-channels/#travel"
-    },
-    {
-      "id": "VozDiBonaireTV.bq",
-      "name": "Voz Di Bonaire TV",
-      "country": "BQ",
-      "languages": [
-        "nld",
-        "pap"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/WOokQmj.png",
-      "website": "https://vozdibonaire.org/"
     },
     {
       "id": "VPlusTVI.pt",
