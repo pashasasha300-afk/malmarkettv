@@ -3357,16 +3357,17 @@
       "website": "https://abaitv.kz/"
     },
     {
-      "id": "AbanteTV.ph",
-      "name": "Abante TV",
+      "id": "AbanteNewsTV.ph",
+      "name": "Abante News TV",
       "country": "PH",
       "languages": [
-        "eng"
+        "eng",
+        "fil"
       ],
       "categories": [
         "news"
       ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Abante_masthead.svg",
+      "logo": "https://i.imgur.com/1h0XQlb.png",
       "website": "https://www.abante.com.ph/"
     },
     {
@@ -23381,6 +23382,20 @@
       "categories": [],
       "logo": "https://i.imgur.com/6fmQLF8.png",
       "website": "https://www.clubtv.cl/"
+    },
+    {
+      "id": "ClubTV.it",
+      "name": "Club TV",
+      "country": "IT",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "news",
+        "sports"
+      ],
+      "logo": null,
+      "website": "https://clubtv.it/"
     },
     {
       "id": "CMAC1.us",
@@ -66248,6 +66263,20 @@
       "categories": [],
       "logo": "https://i.imgur.com/Ikrj3lk.png",
       "website": "http://playtv.com.br/"
+    },
+    {
+      "id": "PleasantProgrammingTheRobotMeditationChannel.us",
+      "name": "Pleasant Programming – The Robot Meditation Channel",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "music",
+        "relax"
+      ],
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "website": "https://botflix.tv/watch/pleasant"
     },
     {
       "id": "PlenaTV.br",
