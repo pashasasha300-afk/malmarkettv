@@ -1110,20 +1110,6 @@
       "website": "https://1001noites.com.br/"
     },
     {
-      "id": "10Bold.au",
-      "name": "10 Bold",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "lifestyle",
-        "relax"
-      ],
-      "logo": "https://i.imgur.com/2xglh33.png",
-      "website": "http://tenplay.com.au/"
-    },
-    {
       "id": "10TV.in",
       "name": "10 TV",
       "country": "IN",
@@ -1546,19 +1532,6 @@
       ],
       "logo": "https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png",
       "website": "https://pluto.tv/live-tv/2900-happiness-dk/details"
-    },
-    {
-      "id": "2GB.au",
-      "name": "2GB",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.ibb.co/jwM8DFG/2GB-1.png",
-      "website": "https://www.2gb.com/"
     },
     {
       "id": "2MMonde.ma",
@@ -2038,19 +2011,6 @@
       "website": "https://avventomedia.org/"
     },
     {
-      "id": "3AW.au",
-      "name": "3AW",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/Z4MdB0S.png",
-      "website": "https://www.3aw.com.au/"
-    },
-    {
       "id": "3CatCameresdeltemps.es",
       "name": "3Cat Cameres del temps",
       "country": "ES",
@@ -2488,19 +2448,6 @@
       ],
       "logo": "https://i.imgur.com/mSn7ACs.png",
       "website": "http://www.tvcinco.com/"
-    },
-    {
-      "id": "6PR.au",
-      "name": "6PR",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/Q9iCxg1.png",
-      "website": "https://www.6pr.com.au/"
     },
     {
       "id": "6ter.fr",
@@ -3095,19 +3042,6 @@
       ],
       "logo": "https://a7tvjarabacoa.netlify.app/IMG_1968.PNG",
       "website": "https://a7tvjarabacoa.netlify.app/#inicio"
-    },
-    {
-      "id": "A7TV.ro",
-      "name": "A7TV",
-      "country": "RO",
-      "languages": [
-        "ron"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/RmFg8BN.png",
-      "website": "https://www.a7tv.ro/"
     },
     {
       "id": "AadinathTV.in",
@@ -7481,6 +7415,24 @@
       ],
       "logo": "https://i.imgur.com/L1h6W5Q.png",
       "website": "https://watch.plex.tv/live-tv/channel/amc-en-espanol"
+    },
+    {
+      "id": "AMCEurope.uk",
+      "name": "AMC Europe",
+      "country": "UK",
+      "languages": [
+        "bul",
+        "eng",
+        "pol",
+        "por",
+        "spa",
+        "ukr"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "website": "https://uk.amc.com/"
     },
     {
       "id": "AMCSeriesLatinAmerica.us",
@@ -11980,6 +11932,19 @@
       "categories": [],
       "logo": "https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",
       "website": "https://balatontelevizio.hu/"
+    },
+    {
+      "id": "BalcanMusicTV.ro",
+      "name": "Balcan Music TV",
+      "country": "RO",
+      "languages": [
+        "ron"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215",
+      "website": null
     },
     {
       "id": "BalchiTV.aw",
@@ -21818,6 +21783,19 @@
       "website": "https://www.tlccrm.org/"
     },
     {
+      "id": "ChristmasMagic.ro",
+      "name": "Christmas Magic",
+      "country": "RO",
+      "languages": [
+        "ron"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": null,
+      "website": "https://antenaplay.ro/live/christmas-magic"
+    },
+    {
       "id": "ChromaTV.br",
       "name": "Chroma TV",
       "country": "BR",
@@ -24366,19 +24344,6 @@
       "website": "https://pluto.tv/it/live-tv/comedy-central-animation"
     },
     {
-      "id": "ComedyCentralBrasil.br",
-      "name": "Comedy Central Brasil",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "comedy"
-      ],
-      "logo": "https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png",
-      "website": null
-    },
-    {
       "id": "ComedyCentralenEspanol.us",
       "name": "Comedy Central en Espanol",
       "country": "US",
@@ -24390,6 +24355,20 @@
       ],
       "logo": "https://i.imgur.com/6xTD3G8.png",
       "website": "https://pluto.tv/en/live-tv/comedy-central-en-espanol"
+    },
+    {
+      "id": "ComedyCentralLatinAmerica.us",
+      "name": "Comedy Central Latin America",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "comedy"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "website": "http://comedycentral.la/"
     },
     {
       "id": "ComedyCentralPlutoTV.us",
@@ -28223,6 +28202,20 @@
       "website": "https://discoverychannel.it/"
     },
     {
+      "id": "DiscoveryChannel.ro",
+      "name": "Discovery Channel",
+      "country": "RO",
+      "languages": [
+        "eng",
+        "ron"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "website": "http://www.discovery.ro/"
+    },
+    {
       "id": "DiscoveryFamily.us",
       "name": "Discovery Family",
       "country": "US",
@@ -28362,7 +28355,7 @@
       "categories": [
         "legislative"
       ],
-      "logo": "https://i.imgur.com/GGZ8BQ8.png",
+      "logo": "https://i.imgur.com/DIau0GB.png",
       "website": "https://entertainment.dc.gov/page/district-columbia-network-dcn"
     },
     {
@@ -28430,6 +28423,20 @@
       ],
       "logo": "https://i.imgur.com/2AqKAMy.png",
       "website": "http://www.di-tv.net/diretta-streaming/ditv-80/"
+    },
+    {
+      "id": "Diva.ro",
+      "name": "Diva",
+      "country": "RO",
+      "languages": [
+        "eng",
+        "ron"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/bgBZgW0.png",
+      "website": "http://www.divaromania.tv/"
     },
     {
       "id": "DivyaDarshanTV.np",
@@ -33906,6 +33913,20 @@
       "website": "https://filinfos.net/"
     },
     {
+      "id": "FilmArts.ar",
+      "name": "Film & Arts",
+      "country": "AR",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://i.imgur.com/ukdmEKD.png",
+      "website": "https://www.filmandarts.tv/"
+    },
+    {
       "id": "Filmax.pk",
       "name": "Filmax",
       "country": "PK",
@@ -38531,6 +38552,20 @@
       "website": "http://www.hbo.ro/"
     },
     {
+      "id": "HBO2LatinAmerica.us",
+      "name": "HBO 2 Latin America",
+      "country": "US",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "movies",
+        "series"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+      "website": "http://www.hbolatam.com/"
+    },
+    {
       "id": "HBO3.ro",
       "name": "HBO 3",
       "country": "RO",
@@ -41352,6 +41387,19 @@
       "website": "https://imaitv.com/"
     },
     {
+      "id": "IMAMHUSSEINTV1.ir",
+      "name": "IMAMHUSSEINTV1",
+      "country": "IR",
+      "languages": [
+        "fas"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://live.imamhussein.tv/streamassest/images/1.png",
+      "website": "https://imamhusseintv.com/"
+    },
+    {
       "id": "ImamHusseinTV2.iq",
       "name": "Imam Hussein TV 2",
       "country": "IQ",
@@ -43575,7 +43623,7 @@
         "culture",
         "religious"
       ],
-      "logo": "https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",
+      "logo": "https://i.imgur.com/0eFt69c.png",
       "website": "http://www.jltv.tv"
     },
     {
@@ -45834,6 +45882,19 @@
       "website": null
     },
     {
+      "id": "KICCTV.uk",
+      "name": "KICC TV",
+      "country": "UK",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/4kU1VNx.png",
+      "website": "https://www.kicc.org.uk/tv-radio/"
+    },
+    {
       "id": "KidoodleTV.ca",
       "name": "Kidoodle.TV",
       "country": "CA",
@@ -46533,6 +46594,17 @@
       ],
       "logo": "https://i.imgur.com/bdJnQ1W.png",
       "website": "https://www.kostv.gr/"
+    },
+    {
+      "id": "KozaTV.tr",
+      "name": "Koza TV",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/jeFTUGp.png",
+      "website": "https://kozatv.com.tr/"
     },
     {
       "id": "KozoomTV.fr",
@@ -58897,6 +58969,45 @@
       ],
       "logo": "https://i.imgur.com/EN45UFX.png",
       "website": "https://news24online.com/"
+    },
+    {
+      "id": "News24OnlineLivestream1.au",
+      "name": "News24 Online Livestream 1",
+      "country": "AU",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/yRni2rT.png",
+      "website": "https://www.news24.com.au/"
+    },
+    {
+      "id": "News24OnlineLivestream2.au",
+      "name": "News24 Online Livestream 2",
+      "country": "AU",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/yRni2rT.png",
+      "website": "https://www.news24.com.au/"
+    },
+    {
+      "id": "News24OnlineLivestream3.au",
+      "name": "News24 Online Livestream 3",
+      "country": "AU",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/yRni2rT.png",
+      "website": "https://www.news24.com.au/"
     },
     {
       "id": "News24Weather.au",
@@ -74155,6 +74266,19 @@
       "website": "https://radiotelewisdom.com/"
     },
     {
+      "id": "RadioTicinoChannel.ch",
+      "name": "Radio Ticino Channel",
+      "country": "CH",
+      "languages": [
+        "ita"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://i.imgur.com/aY715xZ.png",
+      "website": "https://radioticino.com/"
+    },
+    {
       "id": "RadioToppers.nl",
       "name": "RadioToppers",
       "country": "NL",
@@ -74478,6 +74602,19 @@
       ],
       "logo": "https://i.imgur.com/B5FA62o.png",
       "website": "https://radostmoya.ru/"
+    },
+    {
+      "id": "RadyoGunes.tr",
+      "name": "Radyo Gunes",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "music"
+      ],
+      "logo": "https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png",
+      "website": "https://www.radyogunes.com"
     },
     {
       "id": "RaftaarMedia.in",
@@ -75224,7 +75361,7 @@
       "categories": [
         "news"
       ],
-      "logo": "https://i.imgur.com/l7tmTjX.png",
+      "logo": "https://i.imgur.com/C4w0eYC.png",
       "website": "https://americasvoice.news/"
     },
     {
@@ -75615,6 +75752,21 @@
       ],
       "logo": "https://i.imgur.com/ZFN1R4B.png",
       "website": "https://redengt.com.br/"
+    },
+    {
+      "id": "REDESBC.br",
+      "name": "REDE SBC",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "general",
+        "movies",
+        "series"
+      ],
+      "logo": "https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg",
+      "website": "https://redesbc.com"
     },
     {
       "id": "RedeSPTV.br",
@@ -82675,45 +82827,6 @@
       ],
       "logo": "https://i.imgur.com/FjtzQQs.png",
       "website": "https://www.skynewsarabia.com/"
-    },
-    {
-      "id": "SkyNewsExtra1.au",
-      "name": "Sky News Extra 1",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/ZsPb8nL.png",
-      "website": "https://www.skynews.com.au/page/extra"
-    },
-    {
-      "id": "SkyNewsExtra2.au",
-      "name": "Sky News Extra 2",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/ZsPb8nL.png",
-      "website": "https://www.skynews.com.au/page/extra"
-    },
-    {
-      "id": "SkyNewsExtra3.au",
-      "name": "Sky News Extra 3",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/ZsPb8nL.png",
-      "website": "https://www.skynews.com.au/page/extra"
     },
     {
       "id": "SkyNewsUrdu.pk",
@@ -93023,6 +93136,21 @@
       "website": "https://tntkids.tv/"
     },
     {
+      "id": "TNTSeriesLatinAmerica.us",
+      "name": "TNT Series Latin America",
+      "country": "US",
+      "languages": [
+        "eng",
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "series"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
+      "website": "http://www.tntgo.tv/"
+    },
+    {
       "id": "TNTSportsPremium.cl",
       "name": "TNT Sports Premium",
       "country": "CL",
@@ -99705,19 +99833,6 @@
       "website": null
     },
     {
-      "id": "TVSNBeauty.au",
-      "name": "TVSN Beauty",
-      "country": "AU",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "shop"
-      ],
-      "logo": "https://i.imgur.com/lmoAFm3.png",
-      "website": "https://www.itvsn.com.au/"
-    },
-    {
       "id": "TVSNostalgia.us",
       "name": "TVS Nostalgia",
       "country": "US",
@@ -102830,6 +102945,20 @@
       "website": null
     },
     {
+      "id": "ViasatExplore.ro",
+      "name": "Viasat Explore",
+      "country": "RO",
+      "languages": [
+        "eng",
+        "ron"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
+      "website": "https://viasatexplore.ro"
+    },
+    {
       "id": "ViasatExploreClassic.pl",
       "name": "Viasat Explore Classic",
       "country": "PL",
@@ -102839,6 +102968,20 @@
       "categories": [],
       "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/1f51bd5f-5c9a-486d-8720-800de7f73129-width200-quality90.jpeg",
       "website": "https://www.rakuten.tv/"
+    },
+    {
+      "id": "ViasatHistory.ro",
+      "name": "Viasat History",
+      "country": "RO",
+      "languages": [
+        "eng",
+        "ron"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
+      "website": "https://viasathistory.ro"
     },
     {
       "id": "ViasatKino.ro",
@@ -102853,6 +102996,20 @@
       ],
       "logo": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",
       "website": "https://viasatkino.ro/"
+    },
+    {
+      "id": "ViasatNature.ro",
+      "name": "Viasat Nature",
+      "country": "RO",
+      "languages": [
+        "eng",
+        "ron"
+      ],
+      "categories": [
+        "documentary"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+      "website": "https://viasatnature.ro"
     },
     {
       "id": "viaTelePaese.fr",
