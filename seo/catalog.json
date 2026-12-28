@@ -7262,19 +7262,6 @@
       "website": null
     },
     {
-      "id": "AlZahraTVTurkic.tr",
-      "name": "Al-Zahra TV Turkic",
-      "country": "TR",
-      "languages": [
-        "tur"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/QEHKGnG.png",
-      "website": "https://alzahra.tv/"
-    },
-    {
       "id": "AlzargaTV.sd",
       "name": "Alzarga TV",
       "country": "SD",
@@ -7564,33 +7551,6 @@
       ],
       "logo": "https://i.imgur.com/prMkTsZ.png",
       "website": "https://www.americastestkitchen.com/"
-    },
-    {
-      "id": "AmericasVoice.us",
-      "name": "America's Voice",
-      "country": "US",
-      "languages": [
-        "eng",
-        "vie"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": null,
-      "website": "https://americasvoice.org/"
-    },
-    {
-      "id": "AmericasVoiceNews.us",
-      "name": "America's Voice News",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/C4w0eYC.png",
-      "website": "https://pluto.tv/en/live-tv/americas-voice"
     },
     {
       "id": "AmericaTeVe.us",
@@ -14070,6 +14030,17 @@
       "website": "https://www.biobiochile.cl/biobiotv/"
     },
     {
+      "id": "BIPTV.fr",
+      "name": "BIP TV",
+      "country": "FR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/YQjm4U5.png",
+      "website": null
+    },
+    {
       "id": "BirTV.tr",
       "name": "Bir TV",
       "country": "TR",
@@ -17214,6 +17185,19 @@
       "website": "https://canal30tvbethel.blogspot.com/"
     },
     {
+      "id": "Canal32.fr",
+      "name": "Canal 32",
+      "country": "FR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/lAsE6kN.png",
+      "website": "https://www.canal32.fr/"
+    },
+    {
       "id": "Canal32STO.hn",
       "name": "Canal 32 STO",
       "country": "HN",
@@ -18659,7 +18643,10 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "culture",
+        "education"
+      ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png",
       "website": "http://canalonce.mx/"
     },
@@ -21915,6 +21902,19 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cine34_logo.svg/960px-Cine34_logo.svg.png",
       "website": "https://www.mediasetplay.mediaset.it/cine34"
+    },
+    {
+      "id": "Cine5TV.tr",
+      "name": "Cine 5 TV",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png",
+      "website": "https://www.cine5tv.com/"
     },
     {
       "id": "Cine666byPlutoTV.de",
@@ -28331,19 +28331,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
       "website": "http://www.disney.ro/disney-junior/"
-    },
-    {
-      "id": "DisneyTV.de",
-      "name": "Disney TV",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [
-        "kids"
-      ],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217",
-      "website": null
     },
     {
       "id": "DistrictofColumbiaNetwork.us",
@@ -36758,19 +36745,6 @@
       "website": "http://www.gitb.eus/"
     },
     {
-      "id": "GolazoNetwork.us",
-      "name": "Golazo Network",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png",
-      "website": "https://pluto.tv/live-tv/golazo-network/details"
-    },
-    {
       "id": "Golden.mx",
       "name": "Golden",
       "country": "MX",
@@ -41387,58 +41361,6 @@
       "website": "https://imaitv.com/"
     },
     {
-      "id": "IMAMHUSSEINTV1.ir",
-      "name": "IMAMHUSSEINTV1",
-      "country": "IR",
-      "languages": [
-        "fas"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://live.imamhussein.tv/streamassest/images/1.png",
-      "website": "https://imamhusseintv.com/"
-    },
-    {
-      "id": "ImamHusseinTV2.iq",
-      "name": "Imam Hussein TV 2",
-      "country": "IQ",
-      "languages": [
-        "ara"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/IXVSPdJ.png",
-      "website": "https://imamhussein2.tv/"
-    },
-    {
-      "id": "ImamHusseinTV3.iq",
-      "name": "Imam Hussein TV 3",
-      "country": "IQ",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/emQRHQZ.png",
-      "website": "https://imamhussein3.tv/"
-    },
-    {
-      "id": "ImamHusseinTV4.iq",
-      "name": "Imam Hussein TV 4",
-      "country": "IQ",
-      "languages": [
-        "urd"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/0UYcylY.png",
-      "website": "https://imamhussein4.tv/"
-    },
-    {
       "id": "ImanTV.us",
       "name": "Iman TV",
       "country": "US",
@@ -44553,19 +44475,6 @@
       "website": "http://www.kabeleins.de/"
     },
     {
-      "id": "kabeleinsDoku.de",
-      "name": "kabel eins Doku",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kabel_eins_Doku_Logo_2016.svg/960px-Kabel_eins_Doku_Logo_2016.svg.png",
-      "website": "https://www.kabeleinsdoku.de/"
-    },
-    {
       "id": "Kadak.in",
       "name": "Kadak",
       "country": "IN",
@@ -46603,7 +46512,7 @@
         "tur"
       ],
       "categories": [],
-      "logo": "https://i.imgur.com/jeFTUGp.png",
+      "logo": "https://i.imgur.com/1NoidcM.png",
       "website": "https://kozatv.com.tr/"
     },
     {
@@ -58540,8 +58449,8 @@
       "website": "https://brooklyn.news12.com/"
     },
     {
-      "id": "News12Conneticut.us",
-      "name": "News12 Conneticut",
+      "id": "News12Connecticut.us",
+      "name": "News12 Connecticut",
       "country": "US",
       "languages": [
         "eng"
@@ -63515,19 +63424,6 @@
       ],
       "logo": "https://i.ibb.co/JFw65Mtk/IMG-2529.webp",
       "website": "https://vtvcab.vn"
-    },
-    {
-      "id": "OntarioParliamentaryNetwork.ca",
-      "name": "Ontario Parliamentary Network",
-      "country": "CA",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "legislative"
-      ],
-      "logo": "https://i.imgur.com/xKXs6ER.png",
-      "website": null
     },
     {
       "id": "OntarioPublicAccessChannel.us",
@@ -71306,17 +71202,6 @@
       "website": "https://www.prosieben.de/"
     },
     {
-      "id": "ProSiebenMaxx.de",
-      "name": "ProSieben Maxx",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png",
-      "website": "https://www.prosiebenmaxx.de/"
-    },
-    {
       "id": "Prosveshchenie.ru",
       "name": "Prosveshchenie",
       "country": "RU",
@@ -75356,7 +75241,8 @@
       "name": "Real America's Voice",
       "country": "US",
       "languages": [
-        "eng"
+        "eng",
+        "vie"
       ],
       "categories": [
         "news"
@@ -88619,18 +88505,6 @@
       "website": null
     },
     {
-      "id": "TELE5.de",
-      "name": "TELE 5",
-      "country": "DE",
-      "languages": [
-        "deu",
-        "eng"
-      ],
-      "categories": [],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
-      "website": "https://www.tele5.de/"
-    },
-    {
       "id": "TELE6.bo",
       "name": "TELE 6",
       "country": "BO",
@@ -90133,7 +90007,9 @@
       "languages": [
         "spa"
       ],
-      "categories": [],
+      "categories": [
+        "music"
+      ],
       "logo": "https://i.imgur.com/AAlSJfz.png",
       "website": "https://www.multimedios.com/television"
     },
@@ -92764,19 +92640,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/5vaEhfy.png",
       "website": "https://www.tlaxcalatelevision.tv/"
-    },
-    {
-      "id": "TLC.de",
-      "name": "TLC",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [
-        "lifestyle"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-      "website": "http://www.tlc.de/"
     },
     {
       "id": "TLCLatinAmerica.us",
@@ -100498,6 +100361,19 @@
       "website": null
     },
     {
+      "id": "TVZagora.bg",
+      "name": "TV Zagora",
+      "country": "BG",
+      "languages": [
+        "bul"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/DvBboqe.png",
+      "website": "https://zagoranews.bg/category/%D1%82%D0%B2-%D0%B7%D0%B0%D0%B3%D0%BE%D1%80%D0%B0/"
+    },
+    {
       "id": "TVZimbo.ao",
       "name": "TV Zimbo",
       "country": "AO",
@@ -103884,17 +103760,6 @@
       "categories": [],
       "logo": "https://i.imgur.com/QPcmfZb.png",
       "website": "https://www.vox.de/"
-    },
-    {
-      "id": "Voxup.de",
-      "name": "Voxup",
-      "country": "DE",
-      "languages": [
-        "deu"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/tUTspbW.png",
-      "website": "https://www.vox.de/cms/voxup.html"
     },
     {
       "id": "VoyagesSaveurs.es",
