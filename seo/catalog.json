@@ -7262,6 +7262,19 @@
       "website": null
     },
     {
+      "id": "AlZahraTVTurkish.tr",
+      "name": "Al Zahra TV Turkish",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/QEHKGnG.png",
+      "website": "https://alzahra.tv/"
+    },
+    {
       "id": "AlzargaTV.sd",
       "name": "Alzarga TV",
       "country": "SD",
@@ -10169,6 +10182,21 @@
       "website": "https://www.aspor.com.tr/"
     },
     {
+      "id": "ASports.pk",
+      "name": "A Sports",
+      "country": "PK",
+      "languages": [
+        "eng",
+        "hin",
+        "urd"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/EVJuFRs.png",
+      "website": "https://a-sports.tv/"
+    },
+    {
       "id": "AssamTalks.in",
       "name": "Assam Talks",
       "country": "IN",
@@ -11044,6 +11072,19 @@
       "website": "https://avivahn.com/"
     },
     {
+      "id": "AVTKhyber.pk",
+      "name": "AVT Khyber",
+      "country": "PK",
+      "languages": [
+        "pus"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/FqkABWT.png",
+      "website": "https://www.avtchannels.com/"
+    },
+    {
       "id": "AwaazIndiaTV.in",
       "name": "Awaaz India TV",
       "country": "IN",
@@ -11147,6 +11188,28 @@
       ],
       "logo": "https://images.pluto.tv/channels/61c0925c738ecd000882450a/colorLogoPNG.png",
       "website": "https://pluto.tv/live-tv/awkward-dk/details"
+    },
+    {
+      "id": "AXNAsia.sg",
+      "name": "AXN Asia",
+      "country": "SG",
+      "languages": [
+        "cmn",
+        "eng",
+        "fil",
+        "ind",
+        "mal",
+        "mon",
+        "tha",
+        "vie",
+        "zho"
+      ],
+      "categories": [
+        "movies",
+        "series"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "website": "https://www.axn-asia.com/"
     },
     {
       "id": "AXNCEE.es",
@@ -15488,19 +15551,6 @@
         "general"
       ],
       "logo": "https://i.imgur.com/C5g0ejM.png",
-      "website": null
-    },
-    {
-      "id": "BTB3.pl",
-      "name": "BTB 3",
-      "country": "PL",
-      "languages": [
-        "pol"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/Z193940.png",
       "website": null
     },
     {
@@ -24301,6 +24351,19 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
       "website": "https://www.comedycentral.fr/"
+    },
+    {
+      "id": "ComedyCentral.ro",
+      "name": "Comedy Central",
+      "country": "RO",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "comedy"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "website": "http://www.comedycentral.com.ro/"
     },
     {
       "id": "ComedyCentral.se",
@@ -34251,6 +34314,19 @@
       "website": "https://www.firstlight.org.nz/"
     },
     {
+      "id": "Fite.us",
+      "name": "Fite",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/4w95NZQ.png",
+      "website": "https://www.fite.tv/"
+    },
+    {
       "id": "FIXTV.hu",
       "name": "FIX TV",
       "country": "HU",
@@ -36048,6 +36124,19 @@
       ],
       "logo": "https://i.imgur.com/iH2Lx6E.png",
       "website": "https://geniostv.pe/"
+    },
+    {
+      "id": "GeoNews.pk",
+      "name": "Geo News",
+      "country": "PK",
+      "languages": [
+        "urd"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/Op4EsaB.png",
+      "website": "https://www.geo.tv/"
     },
     {
       "id": "GeordieShore.de",
@@ -40560,6 +40649,19 @@
       "website": null
     },
     {
+      "id": "HumSitaray.pk",
+      "name": "Hum Sitaray",
+      "country": "PK",
+      "languages": [
+        "urd"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/D0A0eUJ.png",
+      "website": "http://www.humsitaray.tv/"
+    },
+    {
       "id": "HumTV.pk",
       "name": "Hum TV",
       "country": "PK",
@@ -41359,6 +41461,58 @@
       ],
       "logo": "https://i.imgur.com/9tODclu.png",
       "website": "https://imaitv.com/"
+    },
+    {
+      "id": "ImamHusseinTV1Farsi.ir",
+      "name": "Imam Hussein TV1 Farsi",
+      "country": "IR",
+      "languages": [
+        "fas"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://live.imamhussein.tv/streamassest/images/1.png",
+      "website": "https://imamhusseintv.com/"
+    },
+    {
+      "id": "ImamHusseinTV2Arabic.iq",
+      "name": "Imam Hussein TV2 Arabic",
+      "country": "IQ",
+      "languages": [
+        "ara"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "website": "https://imamhussein2.tv/"
+    },
+    {
+      "id": "ImamHusseinTV3English.iq",
+      "name": "Imam Hussein TV3 English",
+      "country": "IQ",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/emQRHQZ.png",
+      "website": "https://imamhussein3.tv/"
+    },
+    {
+      "id": "ImamHusseinTV4Urdu.iq",
+      "name": "Imam Hussein TV4 Urdu",
+      "country": "IQ",
+      "languages": [
+        "urd"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/0UYcylY.png",
+      "website": "https://imamhussein4.tv/"
     },
     {
       "id": "ImanTV.us",
@@ -44306,6 +44460,19 @@
       "website": null
     },
     {
+      "id": "JustGospelTV.za",
+      "name": "JustGospel TV",
+      "country": "ZA",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://tv.justgospelrtv.co.za/logo",
+      "website": "https://justgospelrtv.co.za"
+    },
+    {
       "id": "JusticeCentralTV.us",
       "name": "Justice Central.TV",
       "country": "US",
@@ -45303,6 +45470,19 @@
       ],
       "logo": "https://i.imgur.com/DyJw1Pi.png",
       "website": "https://kavkaz24.tv/"
+    },
+    {
+      "id": "Kay2HD.pk",
+      "name": "Kay2 HD",
+      "country": "PK",
+      "languages": [
+        "urd"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/CRKk0iP.png",
+      "website": "http://kay2.tv/"
     },
     {
       "id": "KayhanTV.af",
@@ -71089,6 +71269,19 @@
       "website": "https://www.probusinesstv.ru/"
     },
     {
+      "id": "ProCinema.ro",
+      "name": "Pro Cinema",
+      "country": "RO",
+      "languages": [
+        "ron"
+      ],
+      "categories": [
+        "movies"
+      ],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+      "website": "https://procinema.protv.ro/"
+    },
+    {
       "id": "ProductivaTV.py",
       "name": "Productiva TV",
       "country": "PY",
@@ -71447,6 +71640,19 @@
       "website": "https://ptvtelecom.com/canales/cordoba.html"
     },
     {
+      "id": "PTVGlobal.pk",
+      "name": "PTV Global",
+      "country": "PK",
+      "languages": [
+        "urd"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/CWFI3wg.png",
+      "website": "http://global.ptv.com.pk/"
+    },
+    {
       "id": "PTVGranada.es",
       "name": "PTV Granada",
       "country": "ES",
@@ -71458,6 +71664,17 @@
       ],
       "logo": "https://i.imgur.com/eOcAakM.png",
       "website": "https://ptvtelecom.com/canales/granada.html"
+    },
+    {
+      "id": "PTVHome.pk",
+      "name": "PTV Home",
+      "country": "PK",
+      "languages": [
+        "urd"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/O1Bavlz.png",
+      "website": null
     },
     {
       "id": "PTVLinares.es",
@@ -71486,6 +71703,19 @@
       "website": "https://ptvtelecom.com/canales/malaga.html"
     },
     {
+      "id": "PTVNews.pk",
+      "name": "PTV News",
+      "country": "PK",
+      "languages": [
+        "urd"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/Fpn8VU7.png",
+      "website": null
+    },
+    {
       "id": "PTVSevilla.es",
       "name": "PTV Sevilla",
       "country": "ES",
@@ -71497,6 +71727,19 @@
       ],
       "logo": "https://i.imgur.com/EcinFGu.png",
       "website": "https://ptvtelecom.com/canales/sevilla.html"
+    },
+    {
+      "id": "PTVSports.pk",
+      "name": "PTV Sports",
+      "country": "PK",
+      "languages": [
+        "urd"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/CPm6GHA.png",
+      "website": null
     },
     {
       "id": "PublicFirst.in",
@@ -90885,6 +91128,19 @@
       ],
       "logo": "https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png",
       "website": "https://www.tennischannel.app/"
+    },
+    {
+      "id": "TenSportsPakistan.pk",
+      "name": "Ten Sports Pakistan",
+      "country": "PK",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/58dIRkS.jpeg",
+      "website": null
     },
     {
       "id": "TequilaMusicTV.ro",
