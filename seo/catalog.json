@@ -22450,6 +22450,19 @@
       "website": "http://cira.tv/"
     },
     {
+      "id": "CircleCountry.us",
+      "name": "Circle Country",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Circle_Country_logo.webp/1280px-Circle_Country_logo.webp.png",
+      "website": "https://www.circlecountry.com"
+    },
+    {
       "id": "CitricoTV.do",
       "name": "Citrico TV",
       "country": "DO",
@@ -23974,6 +23987,19 @@
       "website": "https://edition.cnn.com/videos/fast/cnn-headlines"
     },
     {
+      "id": "CNNHeadlinesInternational.us",
+      "name": "CNN Headlines International",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/VgnnsuF.png",
+      "website": "https://edition.cnn.com/videos/fast/cnni-fast"
+    },
+    {
       "id": "CNNInternational.us",
       "name": "CNN International",
       "country": "US",
@@ -25190,19 +25216,6 @@
       ],
       "logo": "https://i.imgur.com/QVBdpuF.png",
       "website": "https://coza.org.ng/"
-    },
-    {
-      "id": "CP24.ca",
-      "name": "CP24",
-      "country": "CA",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/YzjZUEl.png",
-      "website": "http://www.cp24.com/"
     },
     {
       "id": "CPACEnglish.ca",
@@ -28306,6 +28319,20 @@
       "website": "http://www.discoverykidsplus.com/"
     },
     {
+      "id": "DiscoveryScienceLatinAmerica.us",
+      "name": "Discovery Science Latin America",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "science"
+      ],
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "website": "https://www.latamwbd.com/index/pt"
+    },
+    {
       "id": "DiscoveryTurbo.it",
       "name": "Discovery Turbo",
       "country": "IT",
@@ -28330,6 +28357,20 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png",
       "website": null
+    },
+    {
+      "id": "DiscoveryTurboLatinAmerica.us",
+      "name": "Discovery Turbo Latin America",
+      "country": "US",
+      "languages": [
+        "por",
+        "spa"
+      ],
+      "categories": [
+        "auto"
+      ],
+      "logo": "https://i.imgur.com/1pQPxu3.png",
+      "website": "http://www.tudiscovery.com/turbo"
     },
     {
       "id": "DishaTV.in",
@@ -46949,6 +46990,19 @@
       "website": "https://www.k-tv.org/"
     },
     {
+      "id": "KTV.de",
+      "name": "K-TV",
+      "country": "DE",
+      "languages": [
+        "deu"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/2Fhbmdk.png",
+      "website": "https://www.k-tv.org/"
+    },
+    {
       "id": "KTV.kr",
       "name": "KTV",
       "country": "KR",
@@ -47055,6 +47109,19 @@
       ],
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png",
       "website": "https://ktvbangla.com/"
+    },
+    {
+      "id": "KTVEnglish.de",
+      "name": "K-TV English",
+      "country": "DE",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "religious"
+      ],
+      "logo": "https://i.imgur.com/CkC7nPS.png",
+      "website": "https://www.k-tv.org/en/"
     },
     {
       "id": "KTVEthraa.kw",
@@ -57924,6 +57991,17 @@
       "website": "https://www.nbc.com.pg/"
     },
     {
+      "id": "NBN.lb",
+      "name": "NBN",
+      "country": "LB",
+      "languages": [
+        "ara"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/EefFcIk.png",
+      "website": "https://nbntv.me/"
+    },
+    {
       "id": "NBS.kr",
       "name": "NBS",
       "country": "KR",
@@ -58397,6 +58475,20 @@
       ],
       "logo": "https://dtil.tmsimg.com/assets/s143584_ld_h15_aa.png?lock=720x540",
       "website": "http://www.nepal1tv.net/"
+    },
+    {
+      "id": "NERYTV.br",
+      "name": "NERY TV",
+      "country": "BR",
+      "languages": [
+        "por"
+      ],
+      "categories": [
+        "general",
+        "news"
+      ],
+      "logo": "https://nerytv.pages.dev/logo.png",
+      "website": "https://www.neryfm.com.br/"
     },
     {
       "id": "NesihaTV.et",
@@ -80363,6 +80455,19 @@
       "website": "http://sanvito-television.com/"
     },
     {
+      "id": "SapteTV.ro",
+      "name": "Sapte TV",
+      "country": "RO",
+      "languages": [
+        "ron"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a3/Sapte_TV.svg/revision/latest?cb=20261224192551",
+      "website": "https://saptetv.ro/"
+    },
+    {
       "id": "SaraouniaTV.ne",
       "name": "Saraounia TV",
       "country": "NE",
@@ -82897,20 +83002,6 @@
       "website": "https://www.smashradiott.com"
     },
     {
-      "id": "SmashTV.mt",
-      "name": "Smash TV",
-      "country": "MT",
-      "languages": [
-        "eng",
-        "mlt"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/Yg6ZWKu.png",
-      "website": "https://smashmalta.com/"
-    },
-    {
       "id": "SMCTVChannel23.us",
       "name": "SMCTV Channel 23",
       "country": "US",
@@ -84225,7 +84316,7 @@
         "spa"
       ],
       "categories": [],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/39/Space_logo_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
       "website": "https://canalspacela.com/"
     },
     {
@@ -97765,6 +97856,20 @@
       "website": "https://tvluzrd.com/"
     },
     {
+      "id": "TVM.mt",
+      "name": "TVM",
+      "country": "MT",
+      "languages": [
+        "eng",
+        "mlt"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/V0iMsED.png",
+      "website": "https://tvmi.mt/live/2"
+    },
+    {
       "id": "TVM.mz",
       "name": "TVM",
       "country": "MZ",
@@ -98126,6 +98231,19 @@
       "website": "https://www.tvmistral.sk/"
     },
     {
+      "id": "TVMnewsPlus.mt",
+      "name": "TVMnews+",
+      "country": "MT",
+      "languages": [
+        "mlt"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/CFcst4g.png",
+      "website": "https://tvmi.mt/live/3"
+    },
+    {
       "id": "TVModum.no",
       "name": "TVModum",
       "country": "NO",
@@ -98176,6 +98294,20 @@
       ],
       "logo": "https://intervenhosting.net/imagenes/tvmparati.jpg",
       "website": "https://tvmparati.com.ve/"
+    },
+    {
+      "id": "TVMsportPlus.mt",
+      "name": "TVMsport+",
+      "country": "MT",
+      "languages": [
+        "eng",
+        "mlt"
+      ],
+      "categories": [
+        "sports"
+      ],
+      "logo": "https://i.imgur.com/YIreFti.png",
+      "website": "https://tvmi.mt/live/4"
     },
     {
       "id": "TVMu.id",
@@ -107190,21 +107322,6 @@
       "website": "https://zelevesuperradio.com.pe/"
     },
     {
-      "id": "zenith.fr",
-      "name": "zenith",
-      "country": "FR",
-      "languages": [
-        "eng",
-        "fra"
-      ],
-      "categories": [
-        "culture",
-        "general"
-      ],
-      "logo": "https://znth.tv/images/logo.png",
-      "website": "https://www.znth.tv"
-    },
-    {
       "id": "ZenLIFEbyStingray.ca",
       "name": "ZenLIFE by Stingray",
       "country": "CA",
@@ -107253,6 +107370,21 @@
       ],
       "logo": "https://i.imgur.com/8wbTnNW.png",
       "website": "https://zico.tv/"
+    },
+    {
+      "id": "ZikaTV.fr",
+      "name": "ZikaTV",
+      "country": "FR",
+      "languages": [
+        "fra"
+      ],
+      "categories": [
+        "entertainment",
+        "general",
+        "music"
+      ],
+      "logo": "https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg",
+      "website": "https://tv.zikamansle.fr"
     },
     {
       "id": "ZillarBartaNews.in",
