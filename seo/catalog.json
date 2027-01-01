@@ -12049,32 +12049,6 @@
       "website": "http://www.bandamax.tv/"
     },
     {
-      "id": "BandNews.br",
-      "name": "BandNews",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
-      "website": "https://bandnewstv.band.uol.com.br/"
-    },
-    {
-      "id": "BandSports.br",
-      "name": "Band Sports",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/EuPvzJe.png",
-      "website": "http://bandsports.band.uol.com.br/"
-    },
-    {
       "id": "BanglaJago.in",
       "name": "Bangla Jago",
       "country": "IN",
@@ -19683,6 +19657,20 @@
       "website": "http://www.cartoonnetwork.com.pk/"
     },
     {
+      "id": "CartoonNetwork.tr",
+      "name": "Cartoon Network",
+      "country": "TR",
+      "languages": [
+        "tur"
+      ],
+      "categories": [
+        "animation",
+        "kids"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "website": "http://www.cartoonnetwork.com.tr/"
+    },
+    {
       "id": "CartoonNetwork.us",
       "name": "Cartoon Network",
       "country": "US",
@@ -23699,19 +23687,6 @@
       "website": "https://www.cnbcarabia.com/"
     },
     {
-      "id": "CNBCAsia.sg",
-      "name": "CNBC Asia",
-      "country": "SG",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "business"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/CNBC_2025.svg",
-      "website": "https://www.cnbc.com/id/15838789"
-    },
-    {
       "id": "CNBCAwaaz.in",
       "name": "CNBC Awaaz",
       "country": "IN",
@@ -26661,22 +26636,6 @@
       "website": null
     },
     {
-      "id": "DaVinciAsia.de",
-      "name": "Da Vinci Asia",
-      "country": "DE",
-      "languages": [
-        "eng",
-        "ind",
-        "tha",
-        "vie"
-      ],
-      "categories": [
-        "education"
-      ],
-      "logo": "https://i.imgur.com/iBx7K1M.png",
-      "website": "https://www.davincikids.tv/"
-    },
-    {
       "id": "DaystarTV.us",
       "name": "Daystar TV",
       "country": "US",
@@ -29137,17 +29096,6 @@
         "sports"
       ],
       "logo": "https://i.imgur.com/tNKPSkO.png",
-      "website": "http://dnrtv.org.vn/"
-    },
-    {
-      "id": "DongNaiTV3.vn",
-      "name": "Dong Nai TV 3",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [],
-      "logo": "https://i.imgur.com/6P39BiA.png",
       "website": "http://dnrtv.org.vn/"
     },
     {
@@ -34866,6 +34814,19 @@
       "website": "https://www.fox.com/"
     },
     {
+      "id": "FOX11LocalLosAngeles.us",
+      "name": "FOX 11 Local Los Angeles",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": null,
+      "website": "https://www.foxla.com/"
+    },
+    {
       "id": "FoxBusinessNetwork.us",
       "name": "Fox Business Network",
       "country": "US",
@@ -35581,19 +35542,6 @@
       ],
       "logo": "https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png",
       "website": "https://www.fuerteventuratv.net/"
-    },
-    {
-      "id": "FujairahTV.ae",
-      "name": "Fujairah TV",
-      "country": "AE",
-      "languages": [
-        "ara"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/D2tOhbE.png",
-      "website": "https://www.fujairahtv.ae/"
     },
     {
       "id": "FunnyAF.us",
@@ -39026,19 +38974,6 @@
       "website": null
     },
     {
-      "id": "HGTVAsia.us",
-      "name": "HGTV Asia",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "lifestyle"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
-      "website": "http://www.hgtv.asia/"
-    },
-    {
       "id": "HGTVLatinAmerica.us",
       "name": "HGTV Latin America",
       "country": "US",
@@ -39338,19 +39273,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
       "website": "http://www.historyplay.tv/history-2"
-    },
-    {
-      "id": "HistoryAsia.us",
-      "name": "History Asia",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "documentary"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
-      "website": "http://www.historyasia.com/"
     },
     {
       "id": "HistoryHit.uk",
@@ -40349,19 +40271,6 @@
       "website": "https://linktr.ee/HTVmusica"
     },
     {
-      "id": "HTV1.vn",
-      "name": "HTV1",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png",
-      "website": "https://htv.com.vn/"
-    },
-    {
       "id": "HTV1HoustonTelevision.us",
       "name": "HTV 1 Houston Television",
       "country": "US",
@@ -40373,20 +40282,6 @@
       ],
       "logo": "https://i.imgur.com/zvj1boM.jpg",
       "website": "https://www.houstontx.gov/htv/"
-    },
-    {
-      "id": "HTV2.vn",
-      "name": "HTV2",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "entertainment",
-        "general"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png",
-      "website": "https://htv.com.vn/"
     },
     {
       "id": "HTV2HoustonTelevision.us",
@@ -40402,34 +40297,6 @@
       "website": "https://www.houstontx.gov/htv/"
     },
     {
-      "id": "HTV3.vn",
-      "name": "HTV3",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "entertainment",
-        "general",
-        "series"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png",
-      "website": "https://htv.com.vn/"
-    },
-    {
-      "id": "HTV4.vn",
-      "name": "HTV4",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "education"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png",
-      "website": "https://htv.com.vn/"
-    },
-    {
       "id": "HTV7.vn",
       "name": "HTV7",
       "country": "VN",
@@ -40443,60 +40310,6 @@
       "website": "https://htv.com.vn/"
     },
     {
-      "id": "HTV9.vn",
-      "name": "HTV9",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "general",
-        "news"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",
-      "website": "https://htv.com.vn/"
-    },
-    {
-      "id": "HTVCFamily.vn",
-      "name": "HTVC Family",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "family"
-      ],
-      "logo": "https://i.ibb.co/BVQtkHgF/IMG-2899.png",
-      "website": "http://htvc.vn"
-    },
-    {
-      "id": "HTVCMovies.vn",
-      "name": "HTVC Movies",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "movies",
-        "series"
-      ],
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png",
-      "website": "http://htvc.vn"
-    },
-    {
-      "id": "HTVCWomen.vn",
-      "name": "HTVC Women",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "lifestyle"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/vi/a/a9/HTVC_PHUNU.png",
-      "website": "http://htvc.vn"
-    },
-    {
       "id": "HTVLive.do",
       "name": "HTV Live",
       "country": "DO",
@@ -40508,19 +40321,6 @@
       ],
       "logo": "https://i.imgur.com/0WBsAin.png",
       "website": "https://canalhtvlive.com/"
-    },
-    {
-      "id": "HTVSports.vn",
-      "name": "HTV Sports",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
-      "website": "https://htv.com.vn/"
     },
     {
       "id": "HuachoPeruTV.pe",
@@ -46200,22 +46000,6 @@
       "website": "https://www.kit-tv.at/"
     },
     {
-      "id": "KIX.hk",
-      "name": "KIX",
-      "country": "HK",
-      "languages": [
-        "eng",
-        "ind",
-        "msa",
-        "zho"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "logo": "https://i.imgur.com/zWcUAdb.png",
-      "website": "http://www.kix-tv.com/"
-    },
-    {
       "id": "KKTV.ao",
       "name": "KK TV",
       "country": "AO",
@@ -46424,19 +46208,6 @@
       ],
       "logo": "https://i.imgur.com/VfofmZZ.png",
       "website": "https://www.knowledge.ca/"
-    },
-    {
-      "id": "KNXVTV611.us",
-      "name": "KNXV-TV 61.1",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/43s7KXt.png",
-      "website": "http://www.abc15.com/"
     },
     {
       "id": "KocaeliTV.tr",
@@ -46820,58 +46591,6 @@
       "website": "http://www.krttv.com.tr/"
     },
     {
-      "id": "KSASports1.sa",
-      "name": "KSA Sports 1",
-      "country": "SA",
-      "languages": [
-        "ara"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/ONKNOAp.png",
-      "website": "https://www.aloula.sa/live/ksa-sports1"
-    },
-    {
-      "id": "KSASports2.sa",
-      "name": "KSA Sports 2",
-      "country": "SA",
-      "languages": [
-        "ara"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/v8ULLqg.png",
-      "website": "https://www.aloula.sa/live/ksa-sports2"
-    },
-    {
-      "id": "KSASports3.sa",
-      "name": "KSA Sports 3",
-      "country": "SA",
-      "languages": [
-        "ara"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/BXfCvez.png",
-      "website": "https://www.aloula.sa/live/ksa-sports3"
-    },
-    {
-      "id": "KSASports4.sa",
-      "name": "KSA Sports 4",
-      "country": "SA",
-      "languages": [
-        "ara"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/TNZEKP6.png",
-      "website": null
-    },
-    {
       "id": "KSCE381.us",
       "name": "KSCE 38.1",
       "country": "US",
@@ -47238,21 +46957,6 @@
       ],
       "logo": "https://i.imgur.com/9QWs2ms.png",
       "website": "https://www.kurdistan24.net/"
-    },
-    {
-      "id": "KurdistanTV.iq",
-      "name": "Kurdistan TV",
-      "country": "IQ",
-      "languages": [
-        "ara",
-        "kur",
-        "tur"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/mjQptpc.png",
-      "website": "https://kurdistantv.net/"
     },
     {
       "id": "Kurdsat.iq",
@@ -51626,6 +51330,19 @@
       "website": "http://www.manoranjantv.com/ManoranjanTv.aspx"
     },
     {
+      "id": "MansudaeTelevision.kp",
+      "name": "Mansudae Television",
+      "country": "KP",
+      "languages": [
+        "kor"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/7xowUs2.png",
+      "website": null
+    },
+    {
       "id": "MantavyaNews.in",
       "name": "Mantavya News",
       "country": "IN",
@@ -51835,6 +51552,19 @@
       ],
       "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3355-294x165-FFFFFF.jpg",
       "website": "https://www.vivalivetv.com/channel/marka-tv"
+    },
+    {
+      "id": "MarlaVision.do",
+      "name": "Marla Vision",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
+      "website": "https://www.vivalivetv.com/channel/merla-vision"
     },
     {
       "id": "MarosvasarhelyiRadioRomania.ro",
@@ -57923,6 +57653,32 @@
       "website": "https://www.nbc.na/"
     },
     {
+      "id": "NBC4LosAngelesNews.us",
+      "name": "NBC 4 Los Angeles News",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": null,
+      "website": "https://www.nbclosangeles.com/"
+    },
+    {
+      "id": "NBC5ChicagoNews.us",
+      "name": "NBC 5 Chicago News",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": null,
+      "website": "https://www.nbcchicago.com/"
+    },
+    {
       "id": "NBCComedyVault.us",
       "name": "NBC Comedy Vault",
       "country": "US",
@@ -61539,19 +61295,6 @@
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG",
       "website": "https://ntv.ca/"
-    },
-    {
-      "id": "NTV.ci",
-      "name": "NTV",
-      "country": "CI",
-      "languages": [
-        "fra"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/qqLXdHz.png",
-      "website": "http://www.notretelevision.org/"
     },
     {
       "id": "ntv.de",
@@ -75838,19 +75581,6 @@
       "website": "https://www.redetvparana.com.br"
     },
     {
-      "id": "RedeVida.br",
-      "name": "Rede Vida",
-      "country": "BR",
-      "languages": [
-        "por"
-      ],
-      "categories": [
-        "religious"
-      ],
-      "logo": "https://i.imgur.com/mP1qfp2.png",
-      "website": "http://www.redevida.com.br/"
-    },
-    {
       "id": "RedInteriorTV.py",
       "name": "Red Interior TV",
       "country": "PY",
@@ -75890,6 +75620,19 @@
       ],
       "logo": "https://i.imgur.com/Y4KOypc.jpeg",
       "website": null
+    },
+    {
+      "id": "RedSocialCodiTV.do",
+      "name": "Red Social Codi TV",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://i.imgur.com/Yb4lhpG.png",
+      "website": "https://redsocialcodi.com/"
     },
     {
       "id": "RedTVEVentanas.ec",
@@ -81019,6 +80762,19 @@
       ],
       "logo": "https://i.imgur.com/lfE6Q9i.png",
       "website": "https://www.scottsdaleaz.gov/scottsdale-video-network"
+    },
+    {
+      "id": "ScreamboxTV.us",
+      "name": "Screambox TV",
+      "country": "US",
+      "languages": [
+        "eng"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "logo": "https://i.imgur.com/MghRT59.png",
+      "website": "https://www.screambox.com/"
     },
     {
       "id": "ScreamIN.fr",
@@ -87603,6 +87359,17 @@
       "website": null
     },
     {
+      "id": "TaiwanPlusTV.tw",
+      "name": "Taiwan Plus TV",
+      "country": "TW",
+      "languages": [
+        "eng"
+      ],
+      "categories": [],
+      "logo": "https://i.imgur.com/SfcZyqm.png",
+      "website": "https://www.taiwanplus.com"
+    },
+    {
       "id": "TakbeerTV.uk",
       "name": "Takbeer TV",
       "country": "UK",
@@ -91608,19 +91375,6 @@
       "website": "https://thecowboychannelcanada.ca/"
     },
     {
-      "id": "TheCW.us",
-      "name": "The CW",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/cloRdgC.png",
-      "website": "https://www.cwtv.com/"
-    },
-    {
       "id": "TheDailyShow.se",
       "name": "The Daily Show",
       "country": "SE",
@@ -92945,6 +92699,19 @@
       ],
       "logo": "https://i.imgur.com/eLIe7Va.png",
       "website": null
+    },
+    {
+      "id": "TN.ar",
+      "name": "TN",
+      "country": "AR",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://i.imgur.com/vFwPhPS.png",
+      "website": "https://tn.com.ar/"
     },
     {
       "id": "TN8.ni",
@@ -96828,6 +96595,19 @@
       "website": "https://www.tvcurucasp.com.br/"
     },
     {
+      "id": "TVDaja.do",
+      "name": "TV Daja",
+      "country": "DO",
+      "languages": [
+        "spa"
+      ],
+      "categories": [
+        "general"
+      ],
+      "logo": "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png",
+      "website": "https://dajatv.com/"
+    },
+    {
       "id": "TVDerana.lk",
       "name": "TV Derana",
       "country": "LK",
@@ -97856,20 +97636,6 @@
       "website": "https://tvluzrd.com/"
     },
     {
-      "id": "TVM.mt",
-      "name": "TVM",
-      "country": "MT",
-      "languages": [
-        "eng",
-        "mlt"
-      ],
-      "categories": [
-        "general"
-      ],
-      "logo": "https://i.imgur.com/V0iMsED.png",
-      "website": "https://tvmi.mt/live/2"
-    },
-    {
       "id": "TVM.mz",
       "name": "TVM",
       "country": "MZ",
@@ -98231,19 +97997,6 @@
       "website": "https://www.tvmistral.sk/"
     },
     {
-      "id": "TVMnewsPlus.mt",
-      "name": "TVMnews+",
-      "country": "MT",
-      "languages": [
-        "mlt"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://i.imgur.com/CFcst4g.png",
-      "website": "https://tvmi.mt/live/3"
-    },
-    {
       "id": "TVModum.no",
       "name": "TVModum",
       "country": "NO",
@@ -98294,20 +98047,6 @@
       ],
       "logo": "https://intervenhosting.net/imagenes/tvmparati.jpg",
       "website": "https://tvmparati.com.ve/"
-    },
-    {
-      "id": "TVMsportPlus.mt",
-      "name": "TVMsport+",
-      "country": "MT",
-      "languages": [
-        "eng",
-        "mlt"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://i.imgur.com/YIreFti.png",
-      "website": "https://tvmi.mt/live/4"
     },
     {
       "id": "TVMu.id",
@@ -103278,20 +103017,6 @@
       "website": "https://tv.villamantero.com.ar/"
     },
     {
-      "id": "VinhLongTV1.vn",
-      "name": "Vinh Long TV 1",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "general",
-        "news"
-      ],
-      "logo": "https://i.imgur.com/5YFsqPx.png",
-      "website": "https://www.thvl.vn/"
-    },
-    {
       "id": "VinhLongTV2.vn",
       "name": "Vinh Long TV 2",
       "country": "VN",
@@ -103304,52 +103029,6 @@
       ],
       "logo": "https://i.imgur.com/iluoazf.png",
       "website": "https://www.thvl.vn/"
-    },
-    {
-      "id": "VinhLongTV3.vn",
-      "name": "Vinh Long TV 3",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "entertainment",
-        "movies"
-      ],
-      "logo": "https://i.imgur.com/OQXEhqu.png",
-      "website": "https://www.thvli.vn/live/thvl3-hd"
-    },
-    {
-      "id": "VinhLongTV4.vn",
-      "name": "Vinh Long TV 4",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "culture",
-        "entertainment",
-        "sports",
-        "travel"
-      ],
-      "logo": "https://i.imgur.com/ARhIkvR.png",
-      "website": "https://www.thvli.vn/live/thvl4-hd"
-    },
-    {
-      "id": "VinhLongTV5.vn",
-      "name": "Vinh Long TV 5",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "culture",
-        "entertainment",
-        "music",
-        "news"
-      ],
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
-      "website": "https://www.thvli.vn/live/thvl5-hd"
     },
     {
       "id": "VintageMusic.cr",
@@ -104059,39 +103738,6 @@
       "website": "https://vtv.vn/"
     },
     {
-      "id": "VTV10.vn",
-      "name": "VTV10",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/VTV10_logo_2026.png/960px-VTV10_logo_2026.png",
-      "website": "https://vtv.vn/"
-    },
-    {
-      "id": "VTV2.vn",
-      "name": "VTV2",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [],
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/VTV2_logo_07-09-2026.png/960px-VTV2_logo_07-09-2026.png",
-      "website": "https://vtv.vn/"
-    },
-    {
-      "id": "VTV3.vn",
-      "name": "VTV3",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [],
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png",
-      "website": "https://vtv.vn/"
-    },
-    {
       "id": "VTV4.vn",
       "name": "VTV4",
       "country": "VN",
@@ -104101,41 +103747,6 @@
       "categories": [],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/VTV4_logo_2026.png",
       "website": "http://vtv4.vtv.vn/"
-    },
-    {
-      "id": "VTV5.vn",
-      "name": "VTV5",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/VTV5_logo_2025.png",
-      "website": "https://vtv.vn/"
-    },
-    {
-      "id": "VTV5TayNamBo.vn",
-      "name": "VTV5 Tay Nam Bo",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/VTV5_T%C3%A2y_Nam_B%E1%BB%99.webp",
-      "website": "https://vtv.vn/"
-    },
-    {
-      "id": "VTV6.vn",
-      "name": "VTV6",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "sports"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp",
-      "website": "https://vtv.vn/"
     },
     {
       "id": "VTV7.vn",
@@ -105102,19 +104713,6 @@
       ],
       "logo": "https://i.imgur.com/nNy9oTx.png",
       "website": "https://pluto.tv/en/live-tv/western-tv"
-    },
-    {
-      "id": "WFTSTV321.us",
-      "name": "WFTS-TV 32.1",
-      "country": "US",
-      "languages": [
-        "eng"
-      ],
-      "categories": [
-        "news"
-      ],
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d6/WFTS_Tampa_Bay_28_%282025%2C_horizontal_version%29.svg/960px-WFTS_Tampa_Bay_28_%282025%2C_horizontal_version%29.svg.png",
-      "website": "https://www.abcactionnews.com/"
     },
     {
       "id": "WGGSTV161.us",
@@ -106459,20 +106057,6 @@
       "website": null
     },
     {
-      "id": "YouTV.vn",
-      "name": "YouTV",
-      "country": "VN",
-      "languages": [
-        "vie"
-      ],
-      "categories": [
-        "entertainment",
-        "family"
-      ],
-      "logo": "https://i.imgur.com/H8is0Qt.png",
-      "website": "https://youtv.vn/"
-    },
-    {
       "id": "YOYInternational.id",
       "name": "YOY International",
       "country": "ID",
@@ -106704,6 +106288,21 @@
       "categories": [],
       "logo": "https://i.imgur.com/4TMtUjW.png",
       "website": "http://www.zabbtv.com/"
+    },
+    {
+      "id": "Zagros24.iq",
+      "name": "Zagros 24",
+      "country": "IQ",
+      "languages": [
+        "ara",
+        "kur",
+        "tur"
+      ],
+      "categories": [
+        "news"
+      ],
+      "logo": "https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png",
+      "website": "https://www.zagros24.net/"
     },
     {
       "id": "ZagrosTV.iq",
